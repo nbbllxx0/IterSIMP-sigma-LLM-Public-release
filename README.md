@@ -1,33 +1,45 @@
 # IterSIMP-sigma
 
-**IterSIMP-sigma: LLM-Assisted Spatial Interventions for Stress-Aware Topology Optimization**
+**LLM-assisted spatial interventions for stress-aware topology optimization**
 
-This repository is reserved for the code release associated with the arXiv preprint. The full code release, including a comprehensive README for the complete experiment implementation, will be uploaded here after the arXiv preprint is online.
+IterSIMP-sigma studies whether a multimodal language model can act as an
+auditable outer-loop proposal module for stress-aware SIMP topology
+optimization. The finite-element solver, stress evaluation, feasibility gates,
+and retained-design selection remain deterministic; the model proposes
+candidate spatial interventions that are checked by the optimization pipeline.
 
-## Planned Release Contents
+## Release Status
 
-The release is planned as a code release rather than a full raw experiment-output archive. It will include:
+The complete code release will be posted here after the arXiv preprint is
+online. The release will include implementation code, experiment orchestration
+scripts, figure-generation utilities, compact paper-reference artifacts,
+environment files, and a comprehensive README for reproducing the reported
+experiment suite.
 
-- runnable implementation code for the stress-gated iterative SIMP controller;
-- benchmark definitions and boundary-condition construction utilities;
+## What Will Be Included
+
+The planned release will include:
+
+- stress-aware SIMP and finite-element solver utilities;
+- benchmark definitions and boundary-condition construction code;
 - deterministic controller baselines and LLM-controller components;
-- full experiment-suite orchestration scripts;
-- fixed-volume attribution-study scripts and analysis utilities;
+- fixed-volume attribution-study scripts;
+- experiment-suite orchestration and resume utilities;
 - figure and summary regeneration scripts;
+- compact paper-reference summaries and selected figure assets for provenance;
 - release-safe smoke tests;
-- environment specifications and computational-environment notes;
-- compact paper-reference summaries and selected figure assets for provenance.
+- dependency and computational-environment documentation.
 
-The release will not include private API credentials, local scratch folders, full raw experiment output trees, or historical raw hosted-model request/response payloads.
+The repository will not include private API credentials, local scratch folders,
+full raw experiment-output trees, or historical raw hosted-model
+request/response payloads.
 
 ## Reproducibility Scope
 
-The release will support code-level replay of the controller and solver implementation under documented settings. Exact provider-level replay of historical hosted-model calls is not expected because the historical traces do not contain complete raw provider payloads or served-model revision metadata.
+The release is intended to support code-level replay of the controller and
+solver under documented settings. Exact provider-level replay of historical
+hosted-model calls is not expected, because the historical traces do not contain
+complete raw provider payloads or served-model revision metadata.
 
-API-backed LLM runs will require users to provide their own model API credentials. No key material will be included in this repository.
-
-## Current Status
-
-- arXiv manuscript: pending online availability.
-- Full code release: prepared locally and scheduled for upload after the arXiv preprint is online.
-- JMD-specific version: to be synchronized later after the arXiv release is online.
+API-backed LLM runs will require users to provide their own model API
+credentials. No key material will be included in this repository.

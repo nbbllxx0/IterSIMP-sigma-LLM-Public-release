@@ -11,7 +11,6 @@ written permission from the corresponding author unless a later public release
 states a different license. Third-party dependencies remain governed by their
 own licenses.
 
-The compact paper-reference summaries and selected figure assets are provided
-to document the reported manuscript results. They are not a full raw data
-release and should not be redistributed as an independent dataset without
-author permission.
+This code release supports reruns, inspection, and extension of the
+implementation. It is not a raw data release or a manuscript-build package, and
+separately shared data archives remain subject to their own reuse terms.

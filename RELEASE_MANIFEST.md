@@ -40,7 +40,7 @@ bundle of local manuscript artifacts or raw experiment outputs.
 - `tests/` release smoke tests.
 - `requirements.txt`, `environment.yml`, and `COMPUTATIONAL_ENVIRONMENT.md`.
 - `.env.example`, which contains only a placeholder variable name.
-- `LICENSE`.
+- `LICENSE`, the BSD 3-Clause code license.
 
 ## Excluded
 

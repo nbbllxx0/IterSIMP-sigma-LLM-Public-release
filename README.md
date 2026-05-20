@@ -55,7 +55,7 @@ Path | Purpose
 `tests/` | Small release-safe smoke tests
 `requirements.txt`, `environment.yml` | Dependency specifications
 `COMPUTATIONAL_ENVIRONMENT.md` | Environment notes for the release verification
-`LICENSE` | Reuse terms
+`LICENSE` | BSD 3-Clause code license
 
 The repository does not include a `results/` directory. Commands below create
 their own result folders under paths you choose.
@@ -133,6 +133,12 @@ Hosted-model behavior can change if the provider changes the served model behind
 the same identifier. Exact provider-level replay of the historical paper runs
 is unavailable because historical raw provider payloads were not retained for a
 public data release.
+
+## License
+
+The code in this repository is released under the BSD 3-Clause License; see
+`LICENSE`. Separately shared data archives, if any are created later, should
+state their own reuse terms and checksums.
 
 ## Quick Verification
 

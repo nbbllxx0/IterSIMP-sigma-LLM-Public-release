@@ -5,7 +5,7 @@ Run from anywhere on Windows:
     python compose_paper_figures.py
 
 Or specify your results root explicitly:
-    python compose_paper_figures.py --results C:\\AI\\LLM4\\results --out C:\\AI\\LLM4\\paper_figures
+    python compose_paper_figures.py --results results --out paper_figures
 
 What this script produces
 --------------------------
@@ -524,9 +524,9 @@ def make_seed_sensitivity(results: Path, problem: str, out: Path):
 def main():
     ap = argparse.ArgumentParser(
         description="Compose paper figures from IterSIMP-σ result folders")
-    ap.add_argument("--results", default=r"C:\AI\LLM4\results",
-                    help="Root results directory (default: C:\\AI\\LLM4\\results)")
-    ap.add_argument("--out", default=r"C:\AI\LLM4\paper_figures",
+    ap.add_argument("--results", default="results",
+                    help="Root results directory (default: results)")
+    ap.add_argument("--out", default="paper_figures",
                     help="Output directory for composed figures")
 
     # Which figures to generate

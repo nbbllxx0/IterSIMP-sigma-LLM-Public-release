@@ -1,7 +1,7 @@
 """Local secret loading for experiment runners.
 
-The repo intentionally avoids hard-coded API keys.  For local runs, place one
-of the following untracked files in the workspace root:
+The repo intentionally avoids hard-coded API keys. For local runs, place one
+of the following untracked files in the repository root:
 
     .env.local      with GEMINI_API_KEY=<key>
     .gemini_key     containing only the key
@@ -15,7 +15,7 @@ import os
 from pathlib import Path
 
 
-def _workspace_root() -> Path:
+def _repository_root() -> Path:
     return Path(__file__).resolve().parent
 
 
@@ -40,7 +40,7 @@ def load_gemini_api_key() -> str:
     if key:
         return key
 
-    root = _workspace_root()
+    root = _repository_root()
     key = _parse_env_local(root / ".env.local")
     if not key:
         try:

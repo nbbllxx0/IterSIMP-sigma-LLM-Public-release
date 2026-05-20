@@ -629,8 +629,8 @@ def make_all_best_grid(results: Path, out: Path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--results", default=r"C:\AI\LLM4\results")
-    ap.add_argument("--out",     default=r"C:\AI\LLM4\paper_figures")
+    ap.add_argument("--results", default="results")
+    ap.add_argument("--out",     default="paper_figures")
     ap.add_argument("--fig6",    action="store_true")
     ap.add_argument("--fig7",    action="store_true")
     ap.add_argument("--fig8",    action="store_true")

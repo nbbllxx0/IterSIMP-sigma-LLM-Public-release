@@ -280,11 +280,11 @@ def main() -> int:
             ),
         },
     }
-    out_path = Path("paper_v4/feasible_metrics_existing.json")
+    out_path = Path("paper_outputs/feasible_metrics_existing.json")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2)
-    table_path = Path("paper_v4/feasible_metrics_table.tex")
+    table_path = Path("paper_outputs/feasible_metrics_table.tex")
     _write_latex_table(conditions, table_path)
     print(f"Wrote {out_path}")
     print(f"Wrote {table_path}")

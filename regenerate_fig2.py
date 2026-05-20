@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent
 def parse_args():
     parser = argparse.ArgumentParser(description="Regenerate the paper compliance-bar figure.")
     parser.add_argument("--results-dir", type=Path, default=ROOT / "results" / "postfix")
-    parser.add_argument("--out-dir", type=Path, default=ROOT / "paper_v4")
+    parser.add_argument("--out-dir", type=Path, default=ROOT / "paper_outputs")
     return parser.parse_args()
 
 

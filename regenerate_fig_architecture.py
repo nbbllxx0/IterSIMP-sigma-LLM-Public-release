@@ -10,7 +10,7 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / "paper_v4" / "fig_architecture.png"
+OUT = ROOT / "paper_outputs" / "fig_architecture.png"
 
 
 COLORS = {

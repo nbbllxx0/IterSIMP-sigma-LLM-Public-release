@@ -2,9 +2,9 @@
 Regenerate current sensitivity figures from post-fix single-seed sweep outputs.
 
 Outputs:
-  - paper_v4/fig1_sensitivity.png
-  - paper_v4/fig11_cross_pct.png
-  - paper_v4/current_sensitivity_summary.json
+  - paper_outputs/fig1_sensitivity.png
+  - paper_outputs/fig11_cross_pct.png
+  - paper_outputs/current_sensitivity_summary.json
 """
 
 from __future__ import annotations
@@ -23,7 +23,7 @@ from matplotlib import colors
 ROOT = Path(__file__).resolve().parent
 DEFAULT_LLM = ROOT / "results" / "postfix_sweep_20260418_llm" / "sweep_summary.json"
 DEFAULT_RULE = ROOT / "results" / "postfix_sweep_20260418_rule" / "sweep_summary.json"
-DEFAULT_OUT = ROOT / "paper_v4"
+DEFAULT_OUT = ROOT / "paper_outputs"
 
 C_LLM = "#185FA5"
 C_RULE = "#888780"

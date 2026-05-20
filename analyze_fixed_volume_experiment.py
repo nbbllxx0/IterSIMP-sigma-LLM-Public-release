@@ -10,7 +10,7 @@ example:
       --execute
 
 It writes compact JSON/LaTeX summaries and manuscript-ready figures under
-paper_v4/ by default. Missing conditions are allowed so deterministic controls
+paper_outputs/ by default. Missing conditions are allowed so deterministic controls
 can be analyzed before API-backed LLM runs are available.
 """
 
@@ -705,7 +705,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--results-dir", type=Path,
                         default=ROOT / "results" / "fixed_volume_decisive_20260503_full")
-    parser.add_argument("--out-dir", type=Path, default=ROOT / "paper_v4")
+    parser.add_argument("--out-dir", type=Path, default=ROOT / "paper_outputs")
     parser.add_argument("--jmd-layout", action="store_true",
                         help="Emit double-column fixed-volume tables and vertical panel figures for ASME/JMD.")
     args = parser.parse_args()

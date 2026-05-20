@@ -294,7 +294,7 @@ foreach ($cond in $remainingConditions) {
 $analyzeArgs = @(
     ".\analyze_fixed_volume_experiment.py",
     "--results-dir", $ResultsDir,
-    "--out-dir", ".\paper_v4"
+    "--out-dir", ".\paper_outputs"
 )
 Invoke-Step -Title "Analyzing resumed fixed-volume outputs" -CommandArgs $analyzeArgs
 

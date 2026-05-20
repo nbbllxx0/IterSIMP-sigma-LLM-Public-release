@@ -85,7 +85,7 @@ if ($DryRun) {
 $analyzerArgs = @(
     ".\analyze_fixed_volume_experiment.py",
     "--results-dir", $ResultsDir,
-    "--out-dir", ".\paper_v4"
+    "--out-dir", ".\paper_outputs"
 )
 
 Write-Host "Analyzing fixed-volume outputs..."
@@ -95,4 +95,4 @@ if ($LASTEXITCODE -ne 0) {
     throw "Analyzer failed with exit code $LASTEXITCODE"
 }
 
-Write-Host "Done. Summary files were written under paper_v4."
+Write-Host "Done. Summary files were written under paper_outputs."

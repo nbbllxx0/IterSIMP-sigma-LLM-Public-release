@@ -10,6 +10,8 @@ env/
 local_secrets.local.py
 results/
 outputs/
+paper_outputs/
+llm_audit/
 paper_v4/
 *.log
 *.aux

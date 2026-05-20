@@ -34,7 +34,7 @@ import argparse, json, os, subprocess, sys, time
 import traceback
 import numpy as np
 from datetime import datetime
-from local_secrets import load_gemini_api_key
+from api_key_loader import load_gemini_api_key
 from problem_spec import (ProblemSpec, EdgeSupport, PointSupport,
                           PointLoad, DistributedLoad,
                           CircularRegion, SphericalRegion, RectangularRegion)

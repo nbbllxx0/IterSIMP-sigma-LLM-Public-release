@@ -30,7 +30,7 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-from local_secrets import load_gemini_api_key
+from api_key_loader import load_gemini_api_key
 
 
 CONDITIONS = {

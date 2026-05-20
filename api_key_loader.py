@@ -1,4 +1,4 @@
-"""Local secret loading for experiment runners.
+"""API key loading for experiment runners.
 
 The repo intentionally avoids hard-coded API keys. For local runs, place one
 of the following untracked files in the repository root:

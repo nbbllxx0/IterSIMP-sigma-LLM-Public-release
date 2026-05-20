@@ -21,7 +21,7 @@ If this repository is useful for your work, please cite the preprint:
 
 ```bibtex
 @misc{yang2026itersimpsigma,
-  title         = {IterSIMP-sigma: Evaluating LLM-Assisted Spatial Interventions in Stress-Aware Topology Optimization},
+  title         = {IterSIMP-{\sigma}: Evaluating LLM-Assisted Spatial Interventions in Stress-Aware Topology Optimization},
   author        = {Yang, Shaoliang and Wang, Jun and Wang, Yunsheng},
   year          = {2026},
   eprint        = {2605.19110},

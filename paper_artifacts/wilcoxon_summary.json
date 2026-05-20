@@ -1,0 +1,58 @@
+{
+  "source": {
+    "table_bundle": "results/postfix/final_table4_agg.json",
+    "v1_ablation_bundle": "results/postfix/v1_ablation_agg.json",
+    "bridge_3d_rerun": "results/postfix/bridge_3d_llm/repeat_summary_LLM.json",
+    "statistical_method": "scipy.stats.wilcoxon, zero_method='wilcox'; one-sided alternative='less' retained for audit, with two-sided p-values reported where used in the manuscript",
+    "control_problems_v1_eq_rule": [
+      "cantilever_basic",
+      "dual_load",
+      "mbb_beam"
+    ]
+  },
+  "v1_2d": {
+    "n_pairs": 16,
+    "n_nonzero": 9,
+    "W": 0.0,
+    "p_value": 0.0038428970276066315,
+    "p_value_one_sided_less": 0.0038428970276066315,
+    "p_value_two_sided": 0.007685794055213263,
+    "note": "v1 (passive-solid) vs rule-based on 16 2D problems; controls inherit rule (zero difference)."
+  },
+  "v2_2d": {
+    "n_pairs": 16,
+    "n_nonzero": 13,
+    "W": 33.0,
+    "p_value": 0.19117567522134624,
+    "p_value_one_sided_less": 0.19117567522134624,
+    "p_value_two_sided": 0.3823513504426925,
+    "note": "v2 (soft-seed) vs rule-based on 16 2D problems. The manuscript reports the rounded two-sided p-value 0.382 and gives the one-sided value as a secondary diagnostic. Not significant at alpha=0.05."
+  },
+  "three_d": {
+    "n_pairs": 6,
+    "n_nonzero": 4,
+    "W": 0.0,
+    "p_value": 0.033944577430914495,
+    "p_value_one_sided_less": 0.033944577430914495,
+    "p_value_two_sided": 0.06788915486182899,
+    "note": "Shared 3D LLM controller policy vs rule-based on 6 problems. The 3D policy can add seed regions extruded through depth and can also change global solver parameters, so this is controller-level evidence rather than an isolated soft-seed ablation."
+  },
+  "pooled_22_v1": {
+    "n_pairs": 22,
+    "n_nonzero": 13,
+    "W": 0.0,
+    "p_value": 0.0007369577894654274,
+    "p_value_one_sided_less": 0.0007369577894654274,
+    "p_value_two_sided": 0.0014739155789308547,
+    "note": "Pooled v1 (2D) + LLM (3D) vs rule-based on all 22 problems."
+  },
+  "pooled_22_v2": {
+    "n_pairs": 22,
+    "n_nonzero": 17,
+    "W": 44.0,
+    "p_value": 0.0619645893573263,
+    "p_value_one_sided_less": 0.0619645893573263,
+    "p_value_two_sided": 0.1239291787146526,
+    "note": "Pooled v2 (2D) + LLM (3D) vs rule-based on all 22 problems. Marginal."
+  }
+}

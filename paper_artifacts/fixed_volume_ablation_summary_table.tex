@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+  \centering
+  \footnotesize
+  \caption{Fixed-volume 2D ablation summary. Completion reports completed evaluations out of attempted condition/problem/repeat slots. Feasibility counts are feasible/completed evaluations, not feasible/all-attempted slots; missing executions are reported separately. Ratios are geometric means versus fixed-volume rule-based control over complete problem pairs. Trace/action counts used for localization diagnostics are reported in Appendix~\ref{app:repro_map}.}
+  \label{tab:fixed_volume_ablation_summary}
+  \begin{adjustbox}{max width=\linewidth}
+  \begin{tabular}{lrrrrrrrr}
+    \toprule
+    Condition & Completed & Feas. retained & Feas. final & Missing exec. & $C_{\mathrm{feas}}/$rule & $C_{\mathrm{final,feas}}/$rule & $C_{\mathrm{any}}/$rule & Paired problems \\
+    \midrule
+    Soft-seed LLM & 44/48 & 25/44 & 25/44 & 4 & 0.995 & 1.002 & 0.958 & 9/16 \\
+    Exact hotspot & 47/48 & 26/47 & 26/47 & 1 & 0.998 & 1.000 & 1.000 & 9/16 \\
+    Rule-based controller & 48/48 & 27/48 & 27/48 & 0 & 1.000 & 1.000 & 1.000 & 9/16 \\
+    Random stress region & 48/48 & 27/48 & 27/48 & 0 & 0.997 & 1.000 & 0.967 & 9/16 \\
+    Density-only LLM & 48/48 & 27/48 & 27/48 & 0 & 0.998 & 1.001 & 0.787 & 9/16 \\
+    Stress-only LLM & 48/48 & 27/48 & 27/48 & 0 & 0.996 & 0.997 & 0.798 & 9/16 \\
+    Numeric-only LLM & 48/48 & 27/48 & 27/48 & 0 & 0.994 & 0.995 & 0.828 & 9/16 \\
+    Global-only LLM & 48/48 & 27/48 & 27/48 & 0 & 1.000 & 1.000 & 1.000 & 9/16 \\
+    \bottomrule
+  \end{tabular}
+  \end{adjustbox}
+\end{table}

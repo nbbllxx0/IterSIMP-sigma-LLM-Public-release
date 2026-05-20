@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+  \centering
+  \footnotesize
+  \caption{Fixed-volume 2D experiment scored by feasibility-conditioned retained compliance. Entries are means over feasible retained repeats. Parentheses report feasible/completed/attempted repeats, so attempted slots that ended before evaluation are separated from completed but infeasible designs. The final column reports the maximum absolute mean final-volume drift from the initial target across the displayed conditions.}
+  \label{tab:fixed_volume_core}
+  \begin{adjustbox}{max width=\linewidth}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    Problem & Soft-seed LLM & Exact hotspot & Rule-based controller & Random stress region & Max $|\overline{\Delta v_f}|$ \\
+    \midrule
+    Asymmetric low-volume cantilever & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & 0.000 \\
+    Sparse bridge & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & 0.000 \\
+    Bridge with circular void & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & 0.000 \\
+    Low-volume cantilever & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & 0.000 \\
+    Basic cantilever & 94.75 (3/3/3) & 93.87 (3/3/3) & 94.75 (3/3/3) & 94.75 (3/3/3) & 0.000 \\
+    Cantilever with two voids & 134.64 (3/3/3) & 135.01 (3/3/3) & 135.94 (3/3/3) & 135.01 (3/3/3) & 0.000 \\
+    Deep beam & 34.17 (3/3/3) & 35.08 (3/3/3) & 35.08 (3/3/3) & 35.05 (3/3/3) & 0.000 \\
+    Dual-load cantilever & -- (0/1/3) & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & 0.000 \\
+    Central-void frame & 18.19 (3/3/3) & 18.20 (3/3/3) & 18.20 (3/3/3) & 18.20 (3/3/3) & 0.000 \\
+    L-bracket & 93.75 (3/3/3) & 93.75 (3/3/3) & 93.75 (3/3/3) & 93.75 (3/3/3) & 0.000 \\
+    Asymmetric MBB & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & 0.000 \\
+    MBB beam & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & -- (0/3/3) & 0.000 \\
+    Michell truss & 37.96 (3/3/3) & 38.38 (2/2/3) & 38.38 (3/3/3) & 37.57 (3/3/3) & 0.000 \\
+    Portal frame & 98.57 (3/3/3) & 98.57 (3/3/3) & 98.57 (3/3/3) & 98.57 (3/3/3) & 0.000 \\
+    Simply supported & 66.26 (3/3/3) & 66.26 (3/3/3) & 66.26 (3/3/3) & 66.26 (3/3/3) & 0.000 \\
+    T-bracket & 11.96 (1/1/3) & 11.96 (3/3/3) & 11.97 (3/3/3) & 11.97 (3/3/3) & 0.000 \\
+    \bottomrule
+  \end{tabular}
+  \end{adjustbox}
+\end{table}

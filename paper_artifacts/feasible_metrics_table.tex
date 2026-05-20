@@ -1,0 +1,33 @@
+\begin{table}[htbp]
+  \caption{Existing-trace feasibility-conditioned compliance audit for the 16 two-dimensional primary traces. $C_{\mathrm{feas}}$ is the lowest retained compliance among recorded steps passing all seven gate checks. $C_{\mathrm{final,feas}}$ is the final-state compliance when the final state passes all seven gate checks. Entries marked ``--'' are infeasible under that scoring rule and do not contribute to paired means. The repeats column reports feasible-any/final-feasible counts out of three.}
+  \label{tab:feasible_existing}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{2.7pt}
+  \begin{tabular}{p{3.15cm}rrcrrc}
+    \toprule
+    Problem & LLM $C_{\mathrm{feas}}$ & LLM $C_{\mathrm{final,feas}}$ & LLM reps & Rule $C_{\mathrm{feas}}$ & Rule $C_{\mathrm{final,feas}}$ & Rule reps \\
+    \midrule
+    Asymmetric low-volume cantilever & -- & -- & 0/0 & -- & -- & 0/0 \\
+    Sparse bridge & -- & -- & 0/0 & -- & -- & 0/0 \\
+    Bridge with circular void & -- & -- & 0/0 & -- & -- & 0/0 \\
+    Low-volume cantilever & 99.68 & 99.83 & 3/3 & 138.48 & 139.07 & 3/3 \\
+    Basic cantilever & 94.76 & 94.76 & 3/3 & 94.76 & 94.76 & 3/3 \\
+    Cantilever with two voids & 115.17 & 115.21 & 3/3 & 117.19 & 117.54 & 3/3 \\
+    Deep beam & 35.08 & 33.19 & 3/3 & 35.08 & 33.12 & 3/3 \\
+    Dual-load cantilever & 288.18 & 288.25 & 3/3 & 291.13 & 291.13 & 3/3 \\
+    Central-void frame & 17.61 & 21.93 & 3/3 & 18.26 & 33.44 & 3/3 \\
+    L-bracket & 93.92 & 93.92 & 3/3 & 93.99 & 93.99 & 3/3 \\
+    Asymmetric MBB beam & -- & -- & 0/0 & -- & -- & 0/0 \\
+    MBB beam & -- & -- & 0/0 & -- & -- & 0/0 \\
+    Michell truss & 26.05 & 26.55 & 3/2 & 29.64 & -- & 3/0 \\
+    Portal frame & 89.81 & 98.54 & 3/2 & 81.54 & 81.54 & 3/3 \\
+    Simply supported beam & 66.26 & 66.92 & 3/3 & 66.26 & 66.92 & 3/3 \\
+    T-bracket & 11.88 & 15.04 & 3/3 & 11.95 & 16.16 & 3/3 \\
+    \midrule
+    \multicolumn{7}{l}{Retained-any raw lower means: LLM 9; rule-based 4; equal 3.} \\
+    \multicolumn{7}{l}{Feasible-retained paired means, excluding infeasible pairs: LLM lower 7; rule lower 1; equal 3; incomplete 5.} \\
+    \multicolumn{7}{l}{Final-feasible paired means, excluding infeasible pairs: LLM lower 6; rule lower 2; equal 2; incomplete 6.} \\
+    \bottomrule
+  \end{tabular}
+\end{table}

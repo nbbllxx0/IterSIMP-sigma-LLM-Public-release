@@ -1,0 +1,118 @@
+{
+  "n_problems": 22,
+  "sigma_yield_3d_caveat": "Post-fix 3D uses sigma_yield=120.30 (from 2D auto-calib), not 113.63 from original 3D auto-calib",
+  "llm_determinism_note": "Gemini decoding used temperature=0, but recorded repeats can still show compliance variability from solver/controller state and seed-specific traces; see per-problem compliance_cv fields.",
+  "delta_convention": "delta_pct is stored as (C_LLM - C_rule) / C_rule; the paper tables negate this sign so that positive Δ means improvement",
+  "per_problem": {
+    "bridge_with_hole": {
+      "rule": 250.8249,
+      "llm": 230.869,
+      "delta_pct": -7.9561080259575565
+    },
+    "cantilever_two_holes": {
+      "rule": 117.1886,
+      "llm": 115.1662,
+      "delta_pct": -1.725765134151266
+    },
+    "frame_structure": {
+      "rule": 18.2621,
+      "llm": 17.6145,
+      "delta_pct": -3.5461420099550467
+    },
+    "l_bracket": {
+      "rule": 93.9911,
+      "llm": 93.9156,
+      "delta_pct": -0.08032675434164004
+    },
+    "portal_frame": {
+      "rule": 81.5446,
+      "llm": 89.8137,
+      "delta_pct": 10.140585642703495
+    },
+    "t_bracket": {
+      "rule": 11.9523,
+      "llm": 11.8845,
+      "delta_pct": -0.5672548379809751
+    },
+    "asymmetric_low_vf": {
+      "rule": 185.7749,
+      "llm": 173.6259,
+      "delta_pct": -6.539634794582046
+    },
+    "bridge_sparse": {
+      "rule": 293.4012,
+      "llm": 371.8891,
+      "delta_pct": 26.751049416294126
+    },
+    "cantilever_15pct": {
+      "rule": 138.4822,
+      "llm": 99.6769,
+      "delta_pct": -28.021868514509446
+    },
+    "cantilever_basic": {
+      "rule": 94.7636,
+      "llm": 94.7636,
+      "delta_pct": 0.0
+    },
+    "deep_beam": {
+      "rule": 35.0791,
+      "llm": 35.0791,
+      "delta_pct": 0.0
+    },
+    "dual_load": {
+      "rule": 291.1346,
+      "llm": 288.1759,
+      "delta_pct": -1.016265328820403
+    },
+    "mbb_asymmetric": {
+      "rule": 114.301,
+      "llm": 117.9571,
+      "delta_pct": 3.1986596792678936
+    },
+    "mbb_beam": {
+      "rule": 154.1835,
+      "llm": 154.4908,
+      "delta_pct": 0.19930796745436305
+    },
+    "michell_truss": {
+      "rule": 29.6444,
+      "llm": 26.0457,
+      "delta_pct": -12.139560928876957
+    },
+    "simply_supported_beam": {
+      "rule": 66.2634,
+      "llm": 66.2634,
+      "delta_pct": 0.0
+    },
+    "bridge_3d": {
+      "rule": 3.2006,
+      "llm": 3.0583,
+      "delta_pct": -4.445887645187805
+    },
+    "cantilever_3d": {
+      "rule": 5.9162,
+      "llm": 4.8843,
+      "delta_pct": -17.44193908251919
+    },
+    "l_bracket_3d": {
+      "rule": 11.8589,
+      "llm": 11.8589,
+      "delta_pct": 0.0
+    },
+    "mbb_3d": {
+      "rule": 38.3494,
+      "llm": 30.4312,
+      "delta_pct": -20.64751990904682
+    },
+    "michell_3d": {
+      "rule": 4.4001,
+      "llm": 3.3411,
+      "delta_pct": -24.067634826481218
+    },
+    "torsion_3d": {
+      "rule": 4.887,
+      "llm": 4.887,
+      "delta_pct": 0.0
+    }
+  }
+}

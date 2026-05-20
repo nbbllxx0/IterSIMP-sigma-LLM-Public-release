@@ -1,0 +1,150 @@
+{
+  "asymmetric_low_vf": {
+    "v2_mean": 173.6259,
+    "v2_std": 11.0432,
+    "v1_mean": 164.8348,
+    "v1_std": 0.0,
+    "rule": 185.7749,
+    "d_v2_rule": 6.539634794582046,
+    "d_v2_v1": -5.333279137657825
+  },
+  "bridge_sparse": {
+    "v2_mean": 371.8891,
+    "v2_std": 89.0031,
+    "v1_mean": 261.7763,
+    "v1_std": 0.0,
+    "rule": 293.4012,
+    "d_v2_rule": -26.751049416294126,
+    "d_v2_v1": -42.06370095382967
+  },
+  "bridge_with_hole": {
+    "v2_mean": 230.869,
+    "v2_std": 12.289,
+    "v1_mean": 221.1505,
+    "v1_std": 0.0,
+    "rule": 250.8249,
+    "d_v2_rule": 7.9561080259575565,
+    "d_v2_v1": -4.394518664891106
+  },
+  "cantilever_15pct": {
+    "v2_mean": 99.6769,
+    "v2_std": 4.5011,
+    "v1_mean": 105.8279,
+    "v1_std": 0.0,
+    "rule": 138.4822,
+    "d_v2_rule": 28.021868514509446,
+    "d_v2_v1": 5.8122668974816625
+  },
+  "cantilever_two_holes": {
+    "v2_mean": 115.1662,
+    "v2_std": 1.0052,
+    "v1_mean": 91.4528,
+    "v1_std": 0.0,
+    "rule": 117.1886,
+    "d_v2_rule": 1.725765134151266,
+    "d_v2_v1": -25.929659890129127
+  },
+  "deep_beam": {
+    "v2_mean": 35.0791,
+    "v2_std": 0.0,
+    "v1_mean": 35.0791,
+    "v1_std": 0.0,
+    "rule": 35.0791,
+    "d_v2_rule": 0.0,
+    "d_v2_v1": 0.0
+  },
+  "frame_structure": {
+    "v2_mean": 17.6145,
+    "v2_std": 0.0,
+    "v1_mean": 18.2621,
+    "v1_std": 0.0,
+    "rule": 18.2621,
+    "d_v2_rule": 3.5461420099550467,
+    "d_v2_v1": 3.5461420099550467
+  },
+  "l_bracket": {
+    "v2_mean": 93.9156,
+    "v2_std": 0.0,
+    "v1_mean": 93.9156,
+    "v1_std": 0.0,
+    "rule": 93.9911,
+    "d_v2_rule": 0.08032675434164004,
+    "d_v2_v1": 0.0
+  },
+  "mbb_asymmetric": {
+    "v2_mean": 117.9571,
+    "v2_std": 5.1999,
+    "v1_mean": 114.2244,
+    "v1_std": 0.0,
+    "rule": 114.301,
+    "d_v2_rule": -3.1986596792678936,
+    "d_v2_v1": -3.2678657099533845
+  },
+  "michell_truss": {
+    "v2_mean": 26.0457,
+    "v2_std": 3.1552,
+    "v1_mean": 22.9855,
+    "v1_std": 0.0,
+    "rule": 29.6444,
+    "d_v2_rule": 12.139560928876957,
+    "d_v2_v1": -13.313610754606172
+  },
+  "portal_frame": {
+    "v2_mean": 89.8137,
+    "v2_std": 10.8015,
+    "v1_mean": 74.517,
+    "v1_std": 0.0,
+    "rule": 81.5446,
+    "d_v2_rule": -10.140585642703495,
+    "d_v2_v1": -20.527799025725677
+  },
+  "simply_supported_beam": {
+    "v2_mean": 66.2634,
+    "v2_std": 0.0,
+    "v1_mean": 66.2634,
+    "v1_std": 0.0,
+    "rule": 66.2634,
+    "d_v2_rule": 0.0,
+    "d_v2_v1": 0.0
+  },
+  "t_bracket": {
+    "v2_mean": 11.8845,
+    "v2_std": 0.0959,
+    "v1_mean": 11.9523,
+    "v1_std": 0.0,
+    "rule": 11.9523,
+    "d_v2_rule": 0.5672548379809751,
+    "d_v2_v1": 0.5672548379809751
+  },
+  "_geomean": {
+    "C_v2_over_rule": 0.9806970149927385,
+    "C_v1_over_rule": 0.9264426653725042,
+    "C_v2_over_v1": 1.0585620153821604
+  },
+  "_geomean_basis": {
+    "problems_in_ratio": [
+      "bridge_sparse",
+      "bridge_with_hole",
+      "cantilever_two_holes",
+      "cantilever_15pct",
+      "asymmetric_low_vf",
+      "frame_structure",
+      "l_bracket",
+      "t_bracket",
+      "simply_supported_beam",
+      "portal_frame",
+      "mbb_asymmetric",
+      "deep_beam",
+      "michell_truss",
+      "cantilever_basic",
+      "mbb_beam",
+      "dual_load"
+    ],
+    "unit_ratio_controls": [
+      "cantilever_basic",
+      "dual_load",
+      "mbb_beam"
+    ],
+    "note": "Per-problem rows cover the 13 multi-step 2D problems; geometric means include all 16 2D problems."
+  }
+}

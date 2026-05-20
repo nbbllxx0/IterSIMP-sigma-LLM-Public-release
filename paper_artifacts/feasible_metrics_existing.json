@@ -1,0 +1,3908 @@
+{
+  "notes": [
+    "Re-scoring uses existing iteration_trace.json files only; no solver rerun is performed.",
+    "A feasible step passes load-in-void, connectivity, compliance-ratio, grayness, volume-fraction, convergence, and maximum-stress gates.",
+    "Runs with no feasible step are marked infeasible and do not contribute to feasible-retained or feasible-final means.",
+    "Most current traces do not include numeric spatial action diagnostics; future reruns with updated design_iterator.py will populate normalized hotspot distance and overlap@1/5/10."
+  ],
+  "conditions": {
+    "llm_2d": {
+      "asymmetric_low_vf": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 0,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "feasible_step_final_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 173.625944,
+          "std": 11.043245,
+          "n": 3,
+          "values": [
+            166.577213,
+            165.081075,
+            189.219545
+          ]
+        },
+        "final_compliance": {
+          "mean": 213.820265,
+          "std": 67.872445,
+          "n": 3,
+          "values": [
+            166.577209,
+            165.081075,
+            309.80251
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.38,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.38,
+            0.38,
+            0.38
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_160421_llm_stress_p60_si120_rep1s42\\asymmetric_low_vf\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 166.57720909004277,
+            "retained_any_compliance": 166.57721269882322,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.56,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.38,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161117_llm_stress_p60_si120_rep2s123\\asymmetric_low_vf\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 165.08107533825168,
+            "retained_any_compliance": 165.08107533346592,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.56,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.38,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161724_llm_stress_p60_si120_rep3s7\\asymmetric_low_vf\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 309.80251007135905,
+            "retained_any_compliance": 189.21954546725743,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.56,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.38,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "bridge_sparse": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 0,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "feasible_step_final_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 371.889098,
+          "std": 89.003102,
+          "n": 3,
+          "values": [
+            467.575597,
+            253.226368,
+            394.86533
+          ]
+        },
+        "final_compliance": {
+          "mean": 8201529799.529277,
+          "std": 11591327418.633322,
+          "n": 3,
+          "values": [
+            24594141131.113594,
+            10447892.060815,
+            375.41342
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.38,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.38,
+            0.38,
+            0.38
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_160421_llm_stress_p60_si120_rep1s42\\bridge_sparse\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 24594141131.113594,
+            "retained_any_compliance": 467.5755967600404,
+            "final_gate_pass_count": 9,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.56,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.38,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161117_llm_stress_p60_si120_rep2s123\\bridge_sparse\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 10447892.060815047,
+            "retained_any_compliance": 253.22636815553375,
+            "final_gate_pass_count": 9,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.56,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.38,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161724_llm_stress_p60_si120_rep3s7\\bridge_sparse\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 375.41342045661514,
+            "retained_any_compliance": 394.8653298822324,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.56,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.38,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "bridge_with_hole": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 0,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "feasible_step_final_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 230.868988,
+          "std": 12.289047,
+          "n": 3,
+          "values": [
+            222.17932,
+            222.17932,
+            248.248325
+          ]
+        },
+        "final_compliance": {
+          "mean": 221.845188,
+          "std": 9.77786,
+          "n": 3,
+          "values": [
+            214.931197,
+            214.931197,
+            235.67317
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.36,
+          "std": 0.028284,
+          "n": 3,
+          "values": [
+            0.38,
+            0.38,
+            0.32
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_154658_llm_stress_p60_si120_rep1s42\\bridge_with_hole\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 214.93119735999989,
+            "retained_any_compliance": 222.17931957098315,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.63,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.38,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155100_llm_stress_p60_si120_rep2s123\\bridge_with_hole\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 214.93119735999989,
+            "retained_any_compliance": 222.17931957098315,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.63,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.38,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155605_llm_stress_p60_si120_rep3s7\\bridge_with_hole\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 235.67316982674544,
+            "retained_any_compliance": 248.24832526520746,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.57,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "cantilever_15pct": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 99.676911,
+          "std": 4.501077,
+          "n": 3,
+          "values": [
+            105.827882,
+            95.182373,
+            98.020477
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 99.82785,
+          "std": 4.666382,
+          "n": 3,
+          "values": [
+            106.22815,
+            95.234934,
+            98.020465
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 99.82785,
+          "std": 4.666382,
+          "n": 3,
+          "values": [
+            106.22815,
+            95.234934,
+            98.020465
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 99.676911,
+          "std": 4.501077,
+          "n": 3,
+          "values": [
+            105.827882,
+            95.182373,
+            98.020477
+          ]
+        },
+        "final_compliance": {
+          "mean": 99.82785,
+          "std": 4.666382,
+          "n": 3,
+          "values": [
+            106.22815,
+            95.234934,
+            98.020465
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.21,
+          "std": 0.028284,
+          "n": 3,
+          "values": [
+            0.17,
+            0.23,
+            0.23
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_160421_llm_stress_p60_si120_rep1s42\\cantilever_15pct\\iteration_trace.json",
+            "n_steps": 4,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 105.82788178280073,
+            "feasible_step_final_compliance": 106.22814968158342,
+            "final_feasible": true,
+            "final_feasible_compliance": 106.22814968158342,
+            "final_compliance": 106.22814968158342,
+            "retained_any_compliance": 105.82788178280073,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.12,
+            "final_vf_target": 0.29,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.17,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161117_llm_stress_p60_si120_rep2s123\\cantilever_15pct\\iteration_trace.json",
+            "n_steps": 4,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 95.18237338511075,
+            "feasible_step_final_compliance": 95.23493409504636,
+            "final_feasible": true,
+            "final_feasible_compliance": 95.23493409504636,
+            "final_compliance": 95.23493409504636,
+            "retained_any_compliance": 95.18237338511075,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.12,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.23,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161724_llm_stress_p60_si120_rep3s7\\cantilever_15pct\\iteration_trace.json",
+            "n_steps": 4,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 98.02047654930519,
+            "feasible_step_final_compliance": 98.02046485510411,
+            "final_feasible": true,
+            "final_feasible_compliance": 98.02046485510411,
+            "final_compliance": 98.02046485510411,
+            "retained_any_compliance": 98.02047654930519,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.12,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.23,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "cantilever_basic": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 94.763551,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            94.763551,
+            94.763551,
+            94.763551
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 94.7638,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            94.7638,
+            94.7638,
+            94.7638
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 94.7638,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            94.7638,
+            94.7638,
+            94.7638
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 94.763551,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            94.763551,
+            94.763551,
+            94.763551
+          ]
+        },
+        "final_compliance": {
+          "mean": 94.7638,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            94.7638,
+            94.7638,
+            94.7638
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_160421_llm_stress_p60_si120_rep1s42\\cantilever_basic\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 94.76355106594741,
+            "feasible_step_final_compliance": 94.76379952341874,
+            "final_feasible": true,
+            "final_feasible_compliance": 94.76379952341874,
+            "final_compliance": 94.76379952341874,
+            "retained_any_compliance": 94.76355106594741,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161117_llm_stress_p60_si120_rep2s123\\cantilever_basic\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 94.76355106594741,
+            "feasible_step_final_compliance": 94.76379952341874,
+            "final_feasible": true,
+            "final_feasible_compliance": 94.76379952341874,
+            "final_compliance": 94.76379952341874,
+            "retained_any_compliance": 94.76355106594741,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161724_llm_stress_p60_si120_rep3s7\\cantilever_basic\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 94.76355106594741,
+            "feasible_step_final_compliance": 94.76379952341874,
+            "final_feasible": true,
+            "final_feasible_compliance": 94.76379952341874,
+            "final_compliance": 94.76379952341874,
+            "retained_any_compliance": 94.76355106594741,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "cantilever_two_holes": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 115.166206,
+          "std": 1.005163,
+          "n": 3,
+          "values": [
+            114.455449,
+            114.455449,
+            116.587722
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 115.208252,
+          "std": 0.972848,
+          "n": 3,
+          "values": [
+            114.520345,
+            114.520345,
+            116.584068
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 115.208252,
+          "std": 0.972848,
+          "n": 3,
+          "values": [
+            114.520345,
+            114.520345,
+            116.584068
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 115.166206,
+          "std": 1.005163,
+          "n": 3,
+          "values": [
+            114.455449,
+            114.455449,
+            116.587722
+          ]
+        },
+        "final_compliance": {
+          "mean": 115.208252,
+          "std": 0.972848,
+          "n": 3,
+          "values": [
+            114.520345,
+            114.520345,
+            116.584068
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.03,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.03,
+            0.03,
+            0.03
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_154658_llm_stress_p60_si120_rep1s42\\cantilever_two_holes\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 114.45544878916856,
+            "feasible_step_final_compliance": 114.52034467728953,
+            "final_feasible": true,
+            "final_feasible_compliance": 114.52034467728953,
+            "final_compliance": 114.52034467728953,
+            "retained_any_compliance": 114.45544878916856,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.28,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.03,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155100_llm_stress_p60_si120_rep2s123\\cantilever_two_holes\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 114.45544878916856,
+            "feasible_step_final_compliance": 114.52034467728953,
+            "final_feasible": true,
+            "final_feasible_compliance": 114.52034467728953,
+            "final_compliance": 114.52034467728953,
+            "retained_any_compliance": 114.45544878916856,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.28,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.03,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155605_llm_stress_p60_si120_rep3s7\\cantilever_two_holes\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 116.5877218238949,
+            "feasible_step_final_compliance": 116.58406762389711,
+            "final_feasible": true,
+            "final_feasible_compliance": 116.58406762389711,
+            "final_compliance": 116.58406762389711,
+            "retained_any_compliance": 116.5877218238949,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.28,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.03,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "deep_beam": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 35.079099,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            35.079099,
+            35.079099,
+            35.079099
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 33.11775,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            33.11775,
+            33.11775,
+            33.11775
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 33.191767,
+          "std": 0.052338,
+          "n": 3,
+          "values": [
+            33.11775,
+            33.228776,
+            33.228776
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 35.079099,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            35.079099,
+            35.079099,
+            35.079099
+          ]
+        },
+        "final_compliance": {
+          "mean": 33.191767,
+          "std": 0.052338,
+          "n": 3,
+          "values": [
+            33.11775,
+            33.228776,
+            33.228776
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_160421_llm_stress_p60_si120_rep1s42\\deep_beam\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 35.0790991464453,
+            "feasible_step_final_compliance": 33.11775012217193,
+            "final_feasible": true,
+            "final_feasible_compliance": 33.11775012217193,
+            "final_compliance": 33.11775012217193,
+            "retained_any_compliance": 35.0790991464453,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161117_llm_stress_p60_si120_rep2s123\\deep_beam\\iteration_trace.json",
+            "n_steps": 2,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 35.0790991464453,
+            "feasible_step_final_compliance": 33.11775012217193,
+            "final_feasible": true,
+            "final_feasible_compliance": 33.22877592457631,
+            "final_compliance": 33.22877592457631,
+            "retained_any_compliance": 35.0790991464453,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161724_llm_stress_p60_si120_rep3s7\\deep_beam\\iteration_trace.json",
+            "n_steps": 2,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 35.0790991464453,
+            "feasible_step_final_compliance": 33.11775012217193,
+            "final_feasible": true,
+            "final_feasible_compliance": 33.22877592457631,
+            "final_compliance": 33.22877592457631,
+            "retained_any_compliance": 35.0790991464453,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "dual_load": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 288.175874,
+          "std": 0.744611,
+          "n": 3,
+          "values": [
+            287.649354,
+            289.228913,
+            287.649354
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 288.245816,
+          "std": 0.695155,
+          "n": 3,
+          "values": [
+            287.754267,
+            289.228913,
+            287.754267
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 288.245816,
+          "std": 0.695155,
+          "n": 3,
+          "values": [
+            287.754267,
+            289.228913,
+            287.754267
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 288.175874,
+          "std": 0.744611,
+          "n": 3,
+          "values": [
+            287.649354,
+            289.228913,
+            287.649354
+          ]
+        },
+        "final_compliance": {
+          "mean": 288.245816,
+          "std": 0.695155,
+          "n": 3,
+          "values": [
+            287.754267,
+            289.228913,
+            287.754267
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.16,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.16,
+            0.16,
+            0.16
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_160421_llm_stress_p60_si120_rep1s42\\dual_load\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 287.6493541471392,
+            "feasible_step_final_compliance": 287.75426711035465,
+            "final_feasible": true,
+            "final_feasible_compliance": 287.75426711035465,
+            "final_compliance": 287.75426711035465,
+            "retained_any_compliance": 287.6493541471392,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.46,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.16,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161117_llm_stress_p60_si120_rep2s123\\dual_load\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 289.2289131073379,
+            "feasible_step_final_compliance": 289.2289130689886,
+            "final_feasible": true,
+            "final_feasible_compliance": 289.2289130689886,
+            "final_compliance": 289.2289130689886,
+            "retained_any_compliance": 289.2289131073379,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.46,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.16,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161724_llm_stress_p60_si120_rep3s7\\dual_load\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 287.6493541471392,
+            "feasible_step_final_compliance": 287.75426711035465,
+            "final_feasible": true,
+            "final_feasible_compliance": 287.75426711035465,
+            "final_compliance": 287.75426711035465,
+            "retained_any_compliance": 287.6493541471392,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.46,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.16,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "frame_structure": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 17.614461,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            17.614461,
+            17.614461,
+            17.614461
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 17.614461,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            17.614461,
+            17.614461,
+            17.614461
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 21.926293,
+          "std": 0.010223,
+          "n": 3,
+          "values": [
+            21.933522,
+            21.911836,
+            21.933522
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 17.614461,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            17.614461,
+            17.614461,
+            17.614461
+          ]
+        },
+        "final_compliance": {
+          "mean": 21.926293,
+          "std": 0.010223,
+          "n": 3,
+          "values": [
+            21.933522,
+            21.911836,
+            21.933522
+          ]
+        },
+        "delta_vf_target": {
+          "mean": -0.04,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            -0.04,
+            -0.04,
+            -0.04
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_154658_llm_stress_p60_si120_rep1s42\\frame_structure\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 17.61446145513067,
+            "feasible_step_final_compliance": 17.614461455240665,
+            "final_feasible": true,
+            "final_feasible_compliance": 21.933522335262463,
+            "final_compliance": 21.933522335262463,
+            "retained_any_compliance": 17.61446145513067,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.18,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.04,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155100_llm_stress_p60_si120_rep2s123\\frame_structure\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 17.614461455140567,
+            "feasible_step_final_compliance": 17.614461455240896,
+            "final_feasible": true,
+            "final_feasible_compliance": 21.911835610659924,
+            "final_compliance": 21.911835610659924,
+            "retained_any_compliance": 17.614461455140567,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.18,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.04,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155605_llm_stress_p60_si120_rep3s7\\frame_structure\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 17.61446145513067,
+            "feasible_step_final_compliance": 17.614461455240665,
+            "final_feasible": true,
+            "final_feasible_compliance": 21.933522335262463,
+            "final_compliance": 21.933522335262463,
+            "retained_any_compliance": 17.61446145513067,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.18,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.04,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "l_bracket": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 93.915607,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            93.915607,
+            93.915607,
+            93.915607
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 93.915607,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            93.915607,
+            93.915607,
+            93.915607
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 93.915607,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            93.915607,
+            93.915607,
+            93.915607
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 93.915607,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            93.915607,
+            93.915607,
+            93.915607
+          ]
+        },
+        "final_compliance": {
+          "mean": 93.915607,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            93.915607,
+            93.915607,
+            93.915607
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_154658_llm_stress_p60_si120_rep1s42\\l_bracket\\iteration_trace.json",
+            "n_steps": 2,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 93.91560738118015,
+            "feasible_step_final_compliance": 93.91560737398154,
+            "final_feasible": true,
+            "final_feasible_compliance": 93.91560737398154,
+            "final_compliance": 93.91560737398154,
+            "retained_any_compliance": 93.91560738118015,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155100_llm_stress_p60_si120_rep2s123\\l_bracket\\iteration_trace.json",
+            "n_steps": 2,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 93.91560738118015,
+            "feasible_step_final_compliance": 93.91560737398154,
+            "final_feasible": true,
+            "final_feasible_compliance": 93.91560737398154,
+            "final_compliance": 93.91560737398154,
+            "retained_any_compliance": 93.91560738118015,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155605_llm_stress_p60_si120_rep3s7\\l_bracket\\iteration_trace.json",
+            "n_steps": 2,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 93.91560738118015,
+            "feasible_step_final_compliance": 93.91560737398154,
+            "final_feasible": true,
+            "final_feasible_compliance": 93.91560737398154,
+            "final_compliance": 93.91560737398154,
+            "retained_any_compliance": 93.91560738118015,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "mbb_asymmetric": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 0,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "feasible_step_final_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 117.957087,
+          "std": 5.199917,
+          "n": 3,
+          "values": [
+            125.309829,
+            114.17304,
+            114.388393
+          ]
+        },
+        "final_compliance": {
+          "mean": 117.957087,
+          "std": 5.199917,
+          "n": 3,
+          "values": [
+            125.309829,
+            114.17304,
+            114.388393
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.293333,
+          "std": 0.037712,
+          "n": 3,
+          "values": [
+            0.24,
+            0.32,
+            0.32
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_160421_llm_stress_p60_si120_rep1s42\\mbb_asymmetric\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 125.30982893266629,
+            "retained_any_compliance": 125.30982893994297,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.54,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.24,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161117_llm_stress_p60_si120_rep2s123\\mbb_asymmetric\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 114.17304022389327,
+            "retained_any_compliance": 114.1730402212816,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.62,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161724_llm_stress_p60_si120_rep3s7\\mbb_asymmetric\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 114.38839264496411,
+            "retained_any_compliance": 114.38839265287898,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.62,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "mbb_beam": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 0,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "feasible_step_final_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 154.490785,
+          "std": 0.023,
+          "n": 3,
+          "values": [
+            154.481338,
+            154.468554,
+            154.522463
+          ]
+        },
+        "final_compliance": {
+          "mean": 154.490785,
+          "std": 0.023,
+          "n": 3,
+          "values": [
+            154.481338,
+            154.468554,
+            154.522463
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.32,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.32,
+            0.32,
+            0.32
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_160421_llm_stress_p60_si120_rep1s42\\mbb_beam\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 154.48133846062504,
+            "retained_any_compliance": 154.4813384844392,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.67,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161117_llm_stress_p60_si120_rep2s123\\mbb_beam\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 154.46855372905225,
+            "retained_any_compliance": 154.46855373258424,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.67,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161724_llm_stress_p60_si120_rep3s7\\mbb_beam\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 154.52246334185202,
+            "retained_any_compliance": 154.5224633449341,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.67,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "michell_truss": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 2,
+        "feasible_retained_compliance": {
+          "mean": 26.045669,
+          "std": 3.15516,
+          "n": 3,
+          "values": [
+            29.802226,
+            26.252758,
+            22.082022
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 26.056161,
+          "std": 3.141987,
+          "n": 3,
+          "values": [
+            29.802226,
+            26.252758,
+            22.113498
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 26.55495,
+          "std": 0.302193,
+          "n": 2,
+          "values": [
+            26.252758,
+            26.857143
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 26.045669,
+          "std": 3.15516,
+          "n": 3,
+          "values": [
+            29.802226,
+            26.252758,
+            22.082022
+          ]
+        },
+        "final_compliance": {
+          "mean": 3879.667063,
+          "std": 5449.123412,
+          "n": 3,
+          "values": [
+            11585.891288,
+            26.252758,
+            26.857143
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.01,
+          "std": 0.056569,
+          "n": 3,
+          "values": [
+            -0.07,
+            0.05,
+            0.05
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_160421_llm_stress_p60_si120_rep1s42\\michell_truss\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 3,
+            "feasible_retained_compliance": 29.80222649647964,
+            "feasible_step_final_compliance": 29.80222649792803,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 11585.89128756617,
+            "retained_any_compliance": 29.80222649647964,
+            "final_gate_pass_count": 9,
+            "initial_vf_target": 0.15,
+            "final_vf_target": 0.08,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.07,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161117_llm_stress_p60_si120_rep2s123\\michell_truss\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 4,
+            "feasible_retained_compliance": 26.25275751334203,
+            "feasible_step_final_compliance": 26.252757515709135,
+            "final_feasible": true,
+            "final_feasible_compliance": 26.252757515709135,
+            "final_compliance": 26.252757515709135,
+            "retained_any_compliance": 26.25275751334203,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.15,
+            "final_vf_target": 0.2,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.05,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161724_llm_stress_p60_si120_rep3s7\\michell_truss\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 4,
+            "feasible_retained_compliance": 22.08202226687417,
+            "feasible_step_final_compliance": 22.11349797439553,
+            "final_feasible": true,
+            "final_feasible_compliance": 26.85714274050495,
+            "final_compliance": 26.85714274050495,
+            "retained_any_compliance": 22.08202226687417,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.15,
+            "final_vf_target": 0.2,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.05,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "portal_frame": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 2,
+        "feasible_retained_compliance": {
+          "mean": 89.81373,
+          "std": 10.80147,
+          "n": 3,
+          "values": [
+            74.586166,
+            98.475656,
+            96.379369
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 90.326296,
+          "std": 11.183679,
+          "n": 3,
+          "values": [
+            74.617793,
+            99.775608,
+            96.585488
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 98.544649,
+          "std": 23.926856,
+          "n": 2,
+          "values": [
+            74.617793,
+            122.471505
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 89.81373,
+          "std": 10.80147,
+          "n": 3,
+          "values": [
+            74.586166,
+            98.475656,
+            96.379369
+          ]
+        },
+        "final_compliance": {
+          "mean": 47149443.750608,
+          "std": 66679243.447282,
+          "n": 3,
+          "values": [
+            74.617793,
+            141448134.162528,
+            122.471505
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.033333,
+          "std": 0.077172,
+          "n": 3,
+          "values": [
+            0.14,
+            0.0,
+            -0.04
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_154658_llm_stress_p60_si120_rep1s42\\portal_frame\\iteration_trace.json",
+            "n_steps": 4,
+            "feasible_any_step": true,
+            "feasible_step_count": 3,
+            "feasible_retained_compliance": 74.58616618092512,
+            "feasible_step_final_compliance": 74.61779293947482,
+            "final_feasible": true,
+            "final_feasible_compliance": 74.61779293947482,
+            "final_compliance": 74.61779293947482,
+            "retained_any_compliance": 74.58616618092512,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.36,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.14,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155100_llm_stress_p60_si120_rep2s123\\portal_frame\\iteration_trace.json",
+            "n_steps": 4,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 98.47565565211006,
+            "feasible_step_final_compliance": 99.77560781364016,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 141448134.1625275,
+            "retained_any_compliance": 98.47565565211006,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.22,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155605_llm_stress_p60_si120_rep3s7\\portal_frame\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 96.37936864341204,
+            "feasible_step_final_compliance": 96.58548762739838,
+            "final_feasible": true,
+            "final_feasible_compliance": 122.47150487600514,
+            "final_compliance": 122.47150487600514,
+            "retained_any_compliance": 96.37936864341204,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.18,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.04,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "simply_supported_beam": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 66.263359,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            66.263359,
+            66.263359,
+            66.263359
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 66.92209,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            66.92209,
+            66.92209,
+            66.92209
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 66.92209,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            66.92209,
+            66.92209,
+            66.92209
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 66.263359,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            66.263359,
+            66.263359,
+            66.263359
+          ]
+        },
+        "final_compliance": {
+          "mean": 66.92209,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            66.92209,
+            66.92209,
+            66.92209
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_160421_llm_stress_p60_si120_rep1s42\\simply_supported_beam\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 66.26335930685511,
+            "feasible_step_final_compliance": 66.92208973452256,
+            "final_feasible": true,
+            "final_feasible_compliance": 66.92208973452256,
+            "final_compliance": 66.92208973452256,
+            "retained_any_compliance": 66.26335930685511,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161117_llm_stress_p60_si120_rep2s123\\simply_supported_beam\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 66.26335930685511,
+            "feasible_step_final_compliance": 66.92208973452256,
+            "final_feasible": true,
+            "final_feasible_compliance": 66.92208973452256,
+            "final_compliance": 66.92208973452256,
+            "retained_any_compliance": 66.26335930685511,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d_rest\\20260413_161724_llm_stress_p60_si120_rep3s7\\simply_supported_beam\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 66.26335930685511,
+            "feasible_step_final_compliance": 66.92208973452256,
+            "final_feasible": true,
+            "final_feasible_compliance": 66.92208973452256,
+            "final_compliance": 66.92208973452256,
+            "retained_any_compliance": 66.26335930685511,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "t_bracket": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 11.884506,
+          "std": 0.095911,
+          "n": 3,
+          "values": [
+            11.952326,
+            11.952326,
+            11.748868
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 11.884506,
+          "std": 0.095911,
+          "n": 3,
+          "values": [
+            11.952326,
+            11.952326,
+            11.748868
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 15.040498,
+          "std": 1.439628,
+          "n": 3,
+          "values": [
+            16.058469,
+            16.058469,
+            13.004556
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 11.884506,
+          "std": 0.095911,
+          "n": 3,
+          "values": [
+            11.952326,
+            11.952326,
+            11.748868
+          ]
+        },
+        "final_compliance": {
+          "mean": 15.040498,
+          "std": 1.439628,
+          "n": 3,
+          "values": [
+            16.058469,
+            16.058469,
+            13.004556
+          ]
+        },
+        "delta_vf_target": {
+          "mean": -0.08,
+          "std": 0.028284,
+          "n": 3,
+          "values": [
+            -0.1,
+            -0.1,
+            -0.04
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_154658_llm_stress_p60_si120_rep1s42\\t_bracket\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 11.952325715190103,
+            "feasible_step_final_compliance": 11.95232571560204,
+            "final_feasible": true,
+            "final_feasible_compliance": 16.058468949472545,
+            "final_compliance": 16.058468949472545,
+            "retained_any_compliance": 11.952325715190103,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.15,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.1,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155100_llm_stress_p60_si120_rep2s123\\t_bracket\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 11.952325715190103,
+            "feasible_step_final_compliance": 11.95232571560204,
+            "final_feasible": true,
+            "final_feasible_compliance": 16.058468949472545,
+            "final_compliance": 16.058468949472545,
+            "retained_any_compliance": 11.952325715190103,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.15,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.1,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\llm_2d\\20260413_155605_llm_stress_p60_si120_rep3s7\\t_bracket\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 11.748867586601795,
+            "feasible_step_final_compliance": 11.748867586171244,
+            "final_feasible": true,
+            "final_feasible_compliance": 13.004556271795787,
+            "final_compliance": 13.004556271795787,
+            "retained_any_compliance": 11.748867586601795,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.21,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.04,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      }
+    },
+    "rule_2d": {
+      "asymmetric_low_vf": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 0,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "feasible_step_final_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 185.774861,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            185.774861,
+            185.774861,
+            185.774861
+          ]
+        },
+        "final_compliance": {
+          "mean": 185.801799,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            185.801799,
+            185.801799,
+            185.801799
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.32,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.32,
+            0.32,
+            0.32
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160429_nollm_stress_p60_si120_rep1s42\\asymmetric_low_vf\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 185.80179946849216,
+            "retained_any_compliance": 185.77486117301947,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.5,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160813_nollm_stress_p60_si120_rep2s123\\asymmetric_low_vf\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 185.80179946849216,
+            "retained_any_compliance": 185.77486117301947,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.5,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_161235_nollm_stress_p60_si120_rep3s7\\asymmetric_low_vf\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 185.80179946849216,
+            "retained_any_compliance": 185.77486117301947,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.5,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "bridge_sparse": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 0,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "feasible_step_final_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 293.401172,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            293.401172,
+            293.401172,
+            293.401172
+          ]
+        },
+        "final_compliance": {
+          "mean": 279.428587,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            279.428587,
+            279.428587,
+            279.428587
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.32,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.32,
+            0.32,
+            0.32
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160429_nollm_stress_p60_si120_rep1s42\\bridge_sparse\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 279.42858737832444,
+            "retained_any_compliance": 293.4011716663239,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.5,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160813_nollm_stress_p60_si120_rep2s123\\bridge_sparse\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 279.42858737832444,
+            "retained_any_compliance": 293.4011716663239,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.5,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_161235_nollm_stress_p60_si120_rep3s7\\bridge_sparse\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 279.42858737832444,
+            "retained_any_compliance": 293.4011716663239,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.18,
+            "final_vf_target": 0.5,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "bridge_with_hole": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 0,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "feasible_step_final_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 250.824908,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            250.824908,
+            250.824908,
+            250.824908
+          ]
+        },
+        "final_compliance": {
+          "mean": 237.784784,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            237.784784,
+            237.784784,
+            237.784784
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.32,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.32,
+            0.32,
+            0.32
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154705_nollm_stress_p60_si120_rep1s42\\bridge_with_hole\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 237.7847844436485,
+            "retained_any_compliance": 250.82490821567535,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.57,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154902_nollm_stress_p60_si120_rep2s123\\bridge_with_hole\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 237.7847844436485,
+            "retained_any_compliance": 250.82490821567535,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.57,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_155112_nollm_stress_p60_si120_rep3s7\\bridge_with_hole\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 237.7847844436485,
+            "retained_any_compliance": 250.82490821567535,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.57,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "cantilever_15pct": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 138.482154,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            138.482154,
+            138.482154,
+            138.482154
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 139.068873,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            139.068873,
+            139.068873,
+            139.068873
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 139.068873,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            139.068873,
+            139.068873,
+            139.068873
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 138.482154,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            138.482154,
+            138.482154,
+            138.482154
+          ]
+        },
+        "final_compliance": {
+          "mean": 139.068873,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            139.068873,
+            139.068873,
+            139.068873
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.16,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.16,
+            0.16,
+            0.16
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160429_nollm_stress_p60_si120_rep1s42\\cantilever_15pct\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 138.48215385602353,
+            "feasible_step_final_compliance": 139.06887265652398,
+            "final_feasible": true,
+            "final_feasible_compliance": 139.06887265652398,
+            "final_compliance": 139.06887265652398,
+            "retained_any_compliance": 138.48215385602353,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.12,
+            "final_vf_target": 0.28,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.16,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160813_nollm_stress_p60_si120_rep2s123\\cantilever_15pct\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 138.48215385602353,
+            "feasible_step_final_compliance": 139.06887265652398,
+            "final_feasible": true,
+            "final_feasible_compliance": 139.06887265652398,
+            "final_compliance": 139.06887265652398,
+            "retained_any_compliance": 138.48215385602353,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.12,
+            "final_vf_target": 0.28,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.16,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_161235_nollm_stress_p60_si120_rep3s7\\cantilever_15pct\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 138.48215385602353,
+            "feasible_step_final_compliance": 139.06887265652398,
+            "final_feasible": true,
+            "final_feasible_compliance": 139.06887265652398,
+            "final_compliance": 139.06887265652398,
+            "retained_any_compliance": 138.48215385602353,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.12,
+            "final_vf_target": 0.28,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.16,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "cantilever_basic": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 94.763551,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            94.763551,
+            94.763551,
+            94.763551
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 94.7638,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            94.7638,
+            94.7638,
+            94.7638
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 94.7638,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            94.7638,
+            94.7638,
+            94.7638
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 94.763551,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            94.763551,
+            94.763551,
+            94.763551
+          ]
+        },
+        "final_compliance": {
+          "mean": 94.7638,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            94.7638,
+            94.7638,
+            94.7638
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160429_nollm_stress_p60_si120_rep1s42\\cantilever_basic\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 94.76355106594741,
+            "feasible_step_final_compliance": 94.76379952341874,
+            "final_feasible": true,
+            "final_feasible_compliance": 94.76379952341874,
+            "final_compliance": 94.76379952341874,
+            "retained_any_compliance": 94.76355106594741,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160813_nollm_stress_p60_si120_rep2s123\\cantilever_basic\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 94.76355106594741,
+            "feasible_step_final_compliance": 94.76379952341874,
+            "final_feasible": true,
+            "final_feasible_compliance": 94.76379952341874,
+            "final_compliance": 94.76379952341874,
+            "retained_any_compliance": 94.76355106594741,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_161235_nollm_stress_p60_si120_rep3s7\\cantilever_basic\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 94.76355106594741,
+            "feasible_step_final_compliance": 94.76379952341874,
+            "final_feasible": true,
+            "final_feasible_compliance": 94.76379952341874,
+            "final_compliance": 94.76379952341874,
+            "retained_any_compliance": 94.76355106594741,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "cantilever_two_holes": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 117.188556,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            117.188556,
+            117.188556,
+            117.188556
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 117.536104,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            117.536104,
+            117.536104,
+            117.536104
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 117.536104,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            117.536104,
+            117.536104,
+            117.536104
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 117.188556,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            117.188556,
+            117.188556,
+            117.188556
+          ]
+        },
+        "final_compliance": {
+          "mean": 117.536104,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            117.536104,
+            117.536104,
+            117.536104
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.03,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.03,
+            0.03,
+            0.03
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154705_nollm_stress_p60_si120_rep1s42\\cantilever_two_holes\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 117.18855634802951,
+            "feasible_step_final_compliance": 117.53610392328116,
+            "final_feasible": true,
+            "final_feasible_compliance": 117.53610392328116,
+            "final_compliance": 117.53610392328116,
+            "retained_any_compliance": 117.18855634802951,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.28,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.03,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154902_nollm_stress_p60_si120_rep2s123\\cantilever_two_holes\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 117.18855634802951,
+            "feasible_step_final_compliance": 117.53610392328116,
+            "final_feasible": true,
+            "final_feasible_compliance": 117.53610392328116,
+            "final_compliance": 117.53610392328116,
+            "retained_any_compliance": 117.18855634802951,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.28,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.03,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_155112_nollm_stress_p60_si120_rep3s7\\cantilever_two_holes\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 2,
+            "feasible_retained_compliance": 117.18855634802951,
+            "feasible_step_final_compliance": 117.53610392328116,
+            "final_feasible": true,
+            "final_feasible_compliance": 117.53610392328116,
+            "final_compliance": 117.53610392328116,
+            "retained_any_compliance": 117.18855634802951,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.28,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.03,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "deep_beam": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 35.079099,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            35.079099,
+            35.079099,
+            35.079099
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 33.11775,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            33.11775,
+            33.11775,
+            33.11775
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 33.11775,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            33.11775,
+            33.11775,
+            33.11775
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 35.079099,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            35.079099,
+            35.079099,
+            35.079099
+          ]
+        },
+        "final_compliance": {
+          "mean": 33.11775,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            33.11775,
+            33.11775,
+            33.11775
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160429_nollm_stress_p60_si120_rep1s42\\deep_beam\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 35.0790991464453,
+            "feasible_step_final_compliance": 33.11775012217193,
+            "final_feasible": true,
+            "final_feasible_compliance": 33.11775012217193,
+            "final_compliance": 33.11775012217193,
+            "retained_any_compliance": 35.0790991464453,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160813_nollm_stress_p60_si120_rep2s123\\deep_beam\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 35.0790991464453,
+            "feasible_step_final_compliance": 33.11775012217193,
+            "final_feasible": true,
+            "final_feasible_compliance": 33.11775012217193,
+            "final_compliance": 33.11775012217193,
+            "retained_any_compliance": 35.0790991464453,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_161235_nollm_stress_p60_si120_rep3s7\\deep_beam\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 35.0790991464453,
+            "feasible_step_final_compliance": 33.11775012217193,
+            "final_feasible": true,
+            "final_feasible_compliance": 33.11775012217193,
+            "final_compliance": 33.11775012217193,
+            "retained_any_compliance": 35.0790991464453,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.35,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "dual_load": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 291.134634,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            291.134634,
+            291.134634,
+            291.134634
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 291.134627,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            291.134627,
+            291.134627,
+            291.134627
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 291.134627,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            291.134627,
+            291.134627,
+            291.134627
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 291.134634,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            291.134634,
+            291.134634,
+            291.134634
+          ]
+        },
+        "final_compliance": {
+          "mean": 291.134627,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            291.134627,
+            291.134627,
+            291.134627
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.16,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.16,
+            0.16,
+            0.16
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160429_nollm_stress_p60_si120_rep1s42\\dual_load\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 291.13463359075934,
+            "feasible_step_final_compliance": 291.1346266139552,
+            "final_feasible": true,
+            "final_feasible_compliance": 291.1346266139552,
+            "final_compliance": 291.1346266139552,
+            "retained_any_compliance": 291.13463359075934,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.46,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.16,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160813_nollm_stress_p60_si120_rep2s123\\dual_load\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 291.13463359075934,
+            "feasible_step_final_compliance": 291.1346266139552,
+            "final_feasible": true,
+            "final_feasible_compliance": 291.1346266139552,
+            "final_compliance": 291.1346266139552,
+            "retained_any_compliance": 291.13463359075934,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.46,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.16,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_161235_nollm_stress_p60_si120_rep3s7\\dual_load\\iteration_trace.json",
+            "n_steps": 3,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 291.13463359075934,
+            "feasible_step_final_compliance": 291.1346266139552,
+            "final_feasible": true,
+            "final_feasible_compliance": 291.1346266139552,
+            "final_compliance": 291.1346266139552,
+            "retained_any_compliance": 291.13463359075934,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.46,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.16,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "frame_structure": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 18.262052,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            18.262052,
+            18.262052,
+            18.262052
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 18.262052,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            18.262052,
+            18.262052,
+            18.262052
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 33.440088,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            33.440088,
+            33.440088,
+            33.440088
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 18.262052,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            18.262052,
+            18.262052,
+            18.262052
+          ]
+        },
+        "final_compliance": {
+          "mean": 33.440088,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            33.440088,
+            33.440088,
+            33.440088
+          ]
+        },
+        "delta_vf_target": {
+          "mean": -0.1,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            -0.1,
+            -0.1,
+            -0.1
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154705_nollm_stress_p60_si120_rep1s42\\frame_structure\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 18.26205174171263,
+            "feasible_step_final_compliance": 18.262051741946564,
+            "final_feasible": true,
+            "final_feasible_compliance": 33.44008787615417,
+            "final_compliance": 33.44008787615417,
+            "retained_any_compliance": 18.26205174171263,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.12,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.1,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154902_nollm_stress_p60_si120_rep2s123\\frame_structure\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 18.26205174171263,
+            "feasible_step_final_compliance": 18.262051741946564,
+            "final_feasible": true,
+            "final_feasible_compliance": 33.44008787615417,
+            "final_compliance": 33.44008787615417,
+            "retained_any_compliance": 18.26205174171263,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.12,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.1,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_155112_nollm_stress_p60_si120_rep3s7\\frame_structure\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 18.26205174171263,
+            "feasible_step_final_compliance": 18.262051741946564,
+            "final_feasible": true,
+            "final_feasible_compliance": 33.44008787615417,
+            "final_compliance": 33.44008787615417,
+            "retained_any_compliance": 18.26205174171263,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.12,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.1,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "l_bracket": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 93.9911,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            93.9911,
+            93.9911,
+            93.9911
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 93.991099,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            93.991099,
+            93.991099,
+            93.991099
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 93.991099,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            93.991099,
+            93.991099,
+            93.991099
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 93.9911,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            93.9911,
+            93.9911,
+            93.9911
+          ]
+        },
+        "final_compliance": {
+          "mean": 93.991099,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            93.991099,
+            93.991099,
+            93.991099
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154705_nollm_stress_p60_si120_rep1s42\\l_bracket\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 93.99109953408896,
+            "feasible_step_final_compliance": 93.9910994501215,
+            "final_feasible": true,
+            "final_feasible_compliance": 93.9910994501215,
+            "final_compliance": 93.9910994501215,
+            "retained_any_compliance": 93.99109953408896,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154902_nollm_stress_p60_si120_rep2s123\\l_bracket\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 93.99109953408896,
+            "feasible_step_final_compliance": 93.9910994501215,
+            "final_feasible": true,
+            "final_feasible_compliance": 93.9910994501215,
+            "final_compliance": 93.9910994501215,
+            "retained_any_compliance": 93.99109953408896,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_155112_nollm_stress_p60_si120_rep3s7\\l_bracket\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 93.99109953408896,
+            "feasible_step_final_compliance": 93.9910994501215,
+            "final_feasible": true,
+            "final_feasible_compliance": 93.9910994501215,
+            "final_compliance": 93.9910994501215,
+            "retained_any_compliance": 93.99109953408896,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "mbb_asymmetric": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 0,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "feasible_step_final_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 114.30096,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            114.30096,
+            114.30096,
+            114.30096
+          ]
+        },
+        "final_compliance": {
+          "mean": 114.30096,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            114.30096,
+            114.30096,
+            114.30096
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.32,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.32,
+            0.32,
+            0.32
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160429_nollm_stress_p60_si120_rep1s42\\mbb_asymmetric\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 114.30096019804883,
+            "retained_any_compliance": 114.30096020614653,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.62,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160813_nollm_stress_p60_si120_rep2s123\\mbb_asymmetric\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 114.30096019804883,
+            "retained_any_compliance": 114.30096020614653,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.62,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_161235_nollm_stress_p60_si120_rep3s7\\mbb_asymmetric\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 114.30096019804883,
+            "retained_any_compliance": 114.30096020614653,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.62,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "mbb_beam": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 0,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "feasible_step_final_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 154.183532,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            154.183532,
+            154.183532,
+            154.183532
+          ]
+        },
+        "final_compliance": {
+          "mean": 154.183532,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            154.183532,
+            154.183532,
+            154.183532
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.32,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.32,
+            0.32,
+            0.32
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160429_nollm_stress_p60_si120_rep1s42\\mbb_beam\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 154.18353227620332,
+            "retained_any_compliance": 154.18353230684718,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.67,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160813_nollm_stress_p60_si120_rep2s123\\mbb_beam\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 154.18353227620332,
+            "retained_any_compliance": 154.18353230684718,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.67,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_161235_nollm_stress_p60_si120_rep3s7\\mbb_beam\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": false,
+            "feasible_step_count": 0,
+            "feasible_retained_compliance": null,
+            "feasible_step_final_compliance": null,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 154.18353227620332,
+            "retained_any_compliance": 154.18353230684718,
+            "final_gate_pass_count": 10,
+            "initial_vf_target": 0.35,
+            "final_vf_target": 0.67,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.32,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "michell_truss": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 0,
+        "feasible_retained_compliance": {
+          "mean": 29.644432,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            29.644432,
+            29.644432,
+            29.644432
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 29.644432,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            29.644432,
+            29.644432,
+            29.644432
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": null,
+          "std": null,
+          "n": 0,
+          "values": []
+        },
+        "retained_any_compliance": {
+          "mean": 29.644432,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            29.644432,
+            29.644432,
+            29.644432
+          ]
+        },
+        "final_compliance": {
+          "mean": 12387.693507,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            12387.693507,
+            12387.693507,
+            12387.693507
+          ]
+        },
+        "delta_vf_target": {
+          "mean": -0.07,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            -0.07,
+            -0.07,
+            -0.07
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160429_nollm_stress_p60_si120_rep1s42\\michell_truss\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 3,
+            "feasible_retained_compliance": 29.644432355048906,
+            "feasible_step_final_compliance": 29.644432358971002,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 12387.693507127238,
+            "retained_any_compliance": 29.644432355048906,
+            "final_gate_pass_count": 9,
+            "initial_vf_target": 0.15,
+            "final_vf_target": 0.08,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.07,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160813_nollm_stress_p60_si120_rep2s123\\michell_truss\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 3,
+            "feasible_retained_compliance": 29.644432355048906,
+            "feasible_step_final_compliance": 29.644432358971002,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 12387.693507127238,
+            "retained_any_compliance": 29.644432355048906,
+            "final_gate_pass_count": 9,
+            "initial_vf_target": 0.15,
+            "final_vf_target": 0.08,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.07,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_161235_nollm_stress_p60_si120_rep3s7\\michell_truss\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 3,
+            "feasible_retained_compliance": 29.644432355048906,
+            "feasible_step_final_compliance": 29.644432358971002,
+            "final_feasible": false,
+            "final_feasible_compliance": null,
+            "final_compliance": 12387.693507127238,
+            "retained_any_compliance": 29.644432355048906,
+            "final_gate_pass_count": 9,
+            "initial_vf_target": 0.15,
+            "final_vf_target": 0.08,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.07,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "portal_frame": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 81.544614,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            81.544614,
+            81.544614,
+            81.544614
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 81.544614,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            81.544614,
+            81.544614,
+            81.544614
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 81.544614,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            81.544614,
+            81.544614,
+            81.544614
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 81.544614,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            81.544614,
+            81.544614,
+            81.544614
+          ]
+        },
+        "final_compliance": {
+          "mean": 81.544614,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            81.544614,
+            81.544614,
+            81.544614
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.08,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.08,
+            0.08,
+            0.08
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154705_nollm_stress_p60_si120_rep1s42\\portal_frame\\iteration_trace.json",
+            "n_steps": 4,
+            "feasible_any_step": true,
+            "feasible_step_count": 3,
+            "feasible_retained_compliance": 81.54461419498611,
+            "feasible_step_final_compliance": 81.5446141921287,
+            "final_feasible": true,
+            "final_feasible_compliance": 81.5446141921287,
+            "final_compliance": 81.5446141921287,
+            "retained_any_compliance": 81.54461419498611,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.08,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154902_nollm_stress_p60_si120_rep2s123\\portal_frame\\iteration_trace.json",
+            "n_steps": 4,
+            "feasible_any_step": true,
+            "feasible_step_count": 3,
+            "feasible_retained_compliance": 81.54461419498611,
+            "feasible_step_final_compliance": 81.5446141921287,
+            "final_feasible": true,
+            "final_feasible_compliance": 81.5446141921287,
+            "final_compliance": 81.5446141921287,
+            "retained_any_compliance": 81.54461419498611,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.08,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_155112_nollm_stress_p60_si120_rep3s7\\portal_frame\\iteration_trace.json",
+            "n_steps": 4,
+            "feasible_any_step": true,
+            "feasible_step_count": 3,
+            "feasible_retained_compliance": 81.54461419498611,
+            "feasible_step_final_compliance": 81.5446141921287,
+            "final_feasible": true,
+            "final_feasible_compliance": 81.5446141921287,
+            "final_compliance": 81.5446141921287,
+            "retained_any_compliance": 81.54461419498611,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.22,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.08,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "simply_supported_beam": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 66.263359,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            66.263359,
+            66.263359,
+            66.263359
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 66.92209,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            66.92209,
+            66.92209,
+            66.92209
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 66.92209,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            66.92209,
+            66.92209,
+            66.92209
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 66.263359,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            66.263359,
+            66.263359,
+            66.263359
+          ]
+        },
+        "final_compliance": {
+          "mean": 66.92209,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            66.92209,
+            66.92209,
+            66.92209
+          ]
+        },
+        "delta_vf_target": {
+          "mean": 0.0,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160429_nollm_stress_p60_si120_rep1s42\\simply_supported_beam\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 66.26335930685511,
+            "feasible_step_final_compliance": 66.92208973452256,
+            "final_feasible": true,
+            "final_feasible_compliance": 66.92208973452256,
+            "final_compliance": 66.92208973452256,
+            "retained_any_compliance": 66.26335930685511,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_160813_nollm_stress_p60_si120_rep2s123\\simply_supported_beam\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 66.26335930685511,
+            "feasible_step_final_compliance": 66.92208973452256,
+            "final_feasible": true,
+            "final_feasible_compliance": 66.92208973452256,
+            "final_compliance": 66.92208973452256,
+            "retained_any_compliance": 66.26335930685511,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d_rest\\20260413_161235_nollm_stress_p60_si120_rep3s7\\simply_supported_beam\\iteration_trace.json",
+            "n_steps": 1,
+            "feasible_any_step": true,
+            "feasible_step_count": 1,
+            "feasible_retained_compliance": 66.26335930685511,
+            "feasible_step_final_compliance": 66.92208973452256,
+            "final_feasible": true,
+            "final_feasible_compliance": 66.92208973452256,
+            "final_compliance": 66.92208973452256,
+            "retained_any_compliance": 66.26335930685511,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.3,
+            "final_vf_target": 0.3,
+            "final_vf_actual": null,
+            "delta_vf_target": 0.0,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      },
+      "t_bracket": {
+        "n_repeats": 3,
+        "feasible_any_repeats": 3,
+        "final_feasible_repeats": 3,
+        "feasible_retained_compliance": {
+          "mean": 11.952326,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            11.952326,
+            11.952326,
+            11.952326
+          ]
+        },
+        "feasible_step_final_compliance": {
+          "mean": 11.952326,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            11.952326,
+            11.952326,
+            11.952326
+          ]
+        },
+        "final_feasible_compliance": {
+          "mean": 16.163666,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            16.163666,
+            16.163666,
+            16.163666
+          ]
+        },
+        "retained_any_compliance": {
+          "mean": 11.952326,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            11.952326,
+            11.952326,
+            11.952326
+          ]
+        },
+        "final_compliance": {
+          "mean": 16.163666,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            16.163666,
+            16.163666,
+            16.163666
+          ]
+        },
+        "delta_vf_target": {
+          "mean": -0.1,
+          "std": 0.0,
+          "n": 3,
+          "values": [
+            -0.1,
+            -0.1,
+            -0.1
+          ]
+        },
+        "spatial_action_diagnostics_available": 0,
+        "traces": [
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154705_nollm_stress_p60_si120_rep1s42\\t_bracket\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 11.952325715190103,
+            "feasible_step_final_compliance": 11.95232571560204,
+            "final_feasible": true,
+            "final_feasible_compliance": 16.16366566504784,
+            "final_compliance": 16.16366566504784,
+            "retained_any_compliance": 11.952325715190103,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.15,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.1,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_154902_nollm_stress_p60_si120_rep2s123\\t_bracket\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 11.952325715190103,
+            "feasible_step_final_compliance": 11.95232571560204,
+            "final_feasible": true,
+            "final_feasible_compliance": 16.16366566504784,
+            "final_compliance": 16.16366566504784,
+            "retained_any_compliance": 11.952325715190103,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.15,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.1,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          },
+          {
+            "trace": "C:\\AI\\LLM4\\results\\postfix\\rule_2d\\20260413_155112_nollm_stress_p60_si120_rep3s7\\t_bracket\\iteration_trace.json",
+            "n_steps": 5,
+            "feasible_any_step": true,
+            "feasible_step_count": 5,
+            "feasible_retained_compliance": 11.952325715190103,
+            "feasible_step_final_compliance": 11.95232571560204,
+            "final_feasible": true,
+            "final_feasible_compliance": 16.16366566504784,
+            "final_compliance": 16.16366566504784,
+            "retained_any_compliance": 11.952325715190103,
+            "final_gate_pass_count": 11,
+            "initial_vf_target": 0.25,
+            "final_vf_target": 0.15,
+            "final_vf_actual": null,
+            "delta_vf_target": -0.1,
+            "spatial_action_diagnostics_available": 0,
+            "spatial_action_diagnostics": []
+          }
+        ]
+      }
+    }
+  },
+  "paired_counts": {
+    "feasible_retained_compliance": {
+      "llm_lower": 7,
+      "rule_lower": 1,
+      "equal": 3,
+      "incomplete": 5
+    },
+    "final_feasible_compliance": {
+      "llm_lower": 6,
+      "rule_lower": 2,
+      "equal": 2,
+      "incomplete": 6
+    },
+    "retained_any_compliance": {
+      "llm_lower": 9,
+      "rule_lower": 4,
+      "equal": 3,
+      "incomplete": 0
+    }
+  }
+}

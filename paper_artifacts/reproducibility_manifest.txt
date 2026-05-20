@@ -1,0 +1,234 @@
+Paper 4 reproducibility manifest
+================================
+
+Generated in the current workspace for figure regeneration and PDF compilation.
+The public-facing release plan is a codebase release with a comprehensive
+README, not a separate raw supporting-data bundle.
+
+Canonical run configuration
+---------------------------
+- canonical_run_config.json pins the tested model id, temperature, seeds,
+  primary stress threshold, primary condition, and strongest retained-compliance
+  condition discussed in the manuscript.
+
+Model identifier
+----------------
+- gemini-3.1-flash-lite-preview
+- temperature: 0
+- Provider: Google Generative Language API
+- API endpoint: https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent
+- Transport: direct REST (urllib), no SDK dependency
+- Authentication: GEMINI_API_KEY environment variable required at runtime
+  (no key is bundled with the release; users must obtain their own key
+  from Google AI Studio). Release archives must exclude .env.local,
+  .gemini_key, shell histories, and any other local secret-bearing files.
+- Provider-side stability caveat: because the controller queries a hosted
+  proprietary model, exact reproduction depends on Google's continued
+  serving of the pinned model identifier. The release pins the identifier
+  but cannot guarantee provider-side weights remain frozen.
+
+Runtime
+-------
+- Python: 3.11.5
+- Platform: Windows-10-10.0.26200-SP0
+- OS description: Microsoft Windows 10.0.26200
+- Architecture: Windows_NT / AMD64 / X64
+- Processor: 13th Gen Intel(R) Core(TM) i9-13900KF
+- Processor identifier: Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+- Logical processors visible to the runtime: 32
+- Physical memory visible to the runtime: 102,919,888,896 bytes (95.85 GiB)
+- Timing mode: CPU-only; the optional GPU path was disabled for the reported meshes.
+
+Packages
+--------
+- numpy 1.24.3
+- scipy 1.11.1
+- matplotlib 3.7.2
+- Pillow 9.4.0
+- latexmk 4.88
+- Environment files now included in the source/release package:
+  environment.yml and COMPUTATIONAL_ENVIRONMENT.md.
+- Numerical backend recorded during the final audit: OpenBLAS ILP64 from
+  numpy.show_config().
+- TeX build environment recorded during the final audit:
+  MiKTeX-pdfTeX 4.23 (MiKTeX 25.12); main PDF metadata reports
+  MiKTeX pdfTeX-1.40.28.
+
+Canonical scalar artifacts
+--------------------------
+- results/postfix/final_table4_agg.json
+  Source of the manuscript's main 2D and 3D scalar tables and the summary
+  statistics quoted in the abstract/conclusion. Values are retained-best
+  compliance (C_rep), not necessarily final_compliance and not necessarily an
+  all-check-passing feasible state. The manuscript reports all-check pass
+  counts separately where this distinction matters. The compliance values are
+  controller-policy outcomes; because volume fraction is an allowed controller
+  action, they are not fixed-volume ablations unless explicitly labelled as
+  such in the manuscript. Final volume-fraction targets for the 2D primary
+  traces are mapped in the manuscript appendix because several 2D policies
+  change volume fraction substantially.
+- wilcoxon_summary.json
+  Compact audit file for the Wilcoxon diagnostics reported in Section 5. It
+  retains one-sided values for audit and records the corresponding two-sided
+  p-values used in the primary text.
+- feasible_metrics_existing.json
+  Existing-trace re-score for feasibility-conditioned retained compliance and
+  feasible-final compliance. Runs with no all-seven-gate-passing step are
+  marked infeasible and excluded from feasible-conditioned means.
+- feasible_metrics_table.tex
+  LaTeX table generated from feasible_metrics_existing.json and included in
+  the manuscript.
+- results/postfix/v1_ablation_agg.json
+  Source of the three-condition ablation table and decomposition.
+- current_sensitivity_summary.json
+  Source of the refreshed single-seed sensitivity table and the current
+  cross-percentile provenance figures.
+- The code release documents the curated reported-result summaries and selected
+  figure assets. It intentionally does not bundle the full raw run archive or
+  superseded local output trees.
+
+Raw stage outputs used for visual panels
+----------------------------------------
+- results/postfix/llm_2d and results/postfix/llm_2d_rest
+- results/postfix/rule_2d and results/postfix/rule_2d_rest
+- results/postfix/llm_3d
+- results/postfix/rule_3d
+- results/postfix/v1_ablation
+- results/postfix/bridge_3d_llm
+  Selected valid 3D bridge evaluation used for the bridge_3d scalar result and
+  the bridge_3d row in the 3D gallery after the original llm_3d bridge summary
+  produced a nonphysical retained-compliance value (-1.862262057e18) and only
+  incomplete final gate status. The reported bridge_3d row uses the
+  validity-checked replacement with C_rep=3.0583 and all seven gate checks
+  passing.
+- results/postfix_sweep_20260418_llm
+- results/postfix_sweep_20260418_rule
+  Current single-seed sensitivity sweeps used for Figure 5,
+  Table 2, and the refreshed cross-percentile provenance plot.
+
+Figure provenance
+-----------------
+- fig1_sensitivity.png
+  Generated from regenerate_sensitivity_postfix.py using the current
+  single-seed sweep summaries.
+- fig2_compliance_bars.png
+  Generated from regenerate_fig2.py using current 2D three-seed summary values
+  with final all-check pass counts annotated separately.
+- fig3_convergence.png
+  Generated from regenerate_fig3.py using seed-42 current paper bundle iteration traces.
+- fig8_step_gallery_l_bracket_llm_s42.png and
+  fig8_step_gallery_l_bracket_rule_s42.png
+  Generated from make_current_figures.py using canonical q=50 seed-42
+  results/postfix L-bracket traces, not the revision-matrix quality-check
+  folders.
+- fig4_ablation.png
+  Generated from aggregate_v1_ablation.py using the current v1/v2/rule summaries.
+- fig6_seed_mechanism.png, fig7_case_study.png,
+  fig_all_topologies_wins.png, fig_all_topologies_ties.png,
+  fig_all_topologies_rule_favouring.png,
+  fig10_3d_gallery.png, fig10b_3d_slices_nontie.png,
+  seed_sensitivity_cantilever_15pct.png, seed_sensitivity_mbb_beam.png,
+  seed_sensitivity_michell_truss.png
+  Generated from regenerate_composite_postfix.py.
+- fig11_cross_pct.png
+  Generated from regenerate_sensitivity_postfix.py using the current
+  single-seed sweep traces. The figure is a row-wise calibration-sensitivity
+  heatmap relative to q=50, not an LLM-vs-rule comparison.
+
+Figure scripts
+--------------
+- regenerate_fig2.py, regenerate_fig3.py, regenerate_composite_postfix.py, and
+  aggregate_v1_ablation.py default to paths relative to the repository root and
+  accept --results-dir / --out-dir overrides for relocated release checkouts.
+- make_current_figures.py defaults to the manuscript L-bracket step galleries;
+  older draft-only revision-matrix helper outputs require --include-legacy and
+  are not used by the manuscript.
+
+Notes
+-----
+- The structured JSON summaries use the raw extractor delta sign convention
+  (C_LLM - C_rule) / C_rule; the manuscript negates this sign so that positive
+  Delta always denotes improvement.
+- Some result folder names retain stale percentile tags such as p60 from the
+  run script naming convention. The reported primary threshold is the manually
+  specified sigma_yield=120.30144811470717, corresponding to the manuscript's
+  q=50 calibration point. The percentile-derived q=50 value in
+  current_sensitivity_summary.json is 120.27992361206196; both values round to
+  120.3 in the manuscript, but the primary scalar tables use the manually
+  specified threshold recorded in final_table4_agg.json and the repeat
+  summaries.
+- The reported 3D comparison is policy-level evidence, not a fixed-volume or
+  no-seed mechanistic ablation. Reported 3D spatial seed actions use circular
+  regions extruded through depth in the artifact traces. The current modifier
+  defaults to this paper-reproduction path; spherical 3D hotspot seeds require
+  an explicit AUTOSIMP_3D_HOTSPOT_SHAPE=sphere override and are outside the
+  reported benchmark.
+- The ablation table body reports the 13 multi-step 2D problems explicitly, while
+  the geometric-mean footer uses all 16 2D problems with unit ratios for the
+  three single-step controls where v1 coincides with rule.
+- Sensitivity sweep caveat: the bundles named results/postfix_sweep_20260418_llm
+  and results/postfix_sweep_20260418_rule were both driven by the rule-based
+  controller (the LLM-bundle iteration_trace.json files report
+  "Rule-based interpretation (no LLM)" on every step). Figure 1, Table 2, and
+  Figure 11 therefore document calibration reproducibility, not a controller
+  comparison; the canonical controller comparison is the three-seed Table 4 /
+  final_table4_agg.json.
+- Standard deviations in Tables 4-5 are computed with numpy.std(ddof=0)
+  (population formula). For N=3 this systematically underestimates the
+  unbiased sample std by a factor sqrt(2/3) ~ 0.82.
+- Exact raw Google API request/response payloads, provider response identifiers,
+  token counts, per-call latency distributions, provider-side retention
+  settings, and exact served model revision were not persisted in the reported
+  historical artifact bundle. Iteration traces contain rendered input paths,
+  numeric summaries, parsed LLM action suggestions, applied/rejected action
+  state when serialized, and solver state. Exact provider-level replay and
+  independent reconstruction of the old raw LLM outputs are therefore not
+  possible from this bundle.
+- Numerical reruns are expected to be statistically and structurally
+  reproducible under the documented settings, not bitwise identical across
+  operating systems, BLAS/SciPy builds, or hosted-model revisions.
+- The fixed-volume 2D attribution study is stored under
+  results/fixed_volume_decisive_20260503_full/ and summarized by
+  fixed_volume_decisive_summary.json,
+  fixed_volume_decisive_table.tex, and
+  fixed_volume_ablation_summary_table.tex in this submission folder. It includes LLM,
+  deterministic hotspot, rule, random stress-region, density-only, stress-only,
+  numeric-only, and global-action-only conditions, all with fixed volume and
+  seeds 42/123/7. The root revision_experiment_manifest.json is a reconstructed
+  full-suite manifest; it replaces an earlier per-resume manifest that only
+  described the final global-action job.
+- Fixed-volume endpoint summaries separate attempted slots, completed design
+  evaluations, missing executions, and feasible completed evaluations. The LLM
+  condition completed 44/48 attempted slots; four slots ended before a completed
+  design evaluation because of provider, parser, or timeout failures. The
+  exact-hotspot condition completed 47/48 attempted slots; its Michell-truss
+  seed-7 attempt timed out and is not imputed. Feasible means are computed only
+  over feasible completed evaluations.
+- The fixed-volume LLM runner writes audit folders under each run directory
+  (llm_audit/<call-id>/) containing rendered density/stress inputs,
+  redacted request records with full prompts and metrics text, raw provider
+  responses, parsed JSON actions, returned token metadata when available,
+  provider/model identifiers, timestamps, and measured local latency.
+- Spatial-action diagnostics in the fixed-volume study include normalized distance
+  from the proposed action centre to the numeric max-stress element plus
+  overlap with the top 1%, 5%, and 10% stress regions. These diagnostics are
+  computed only for completed evaluations with available iteration_trace.json
+  files; recovered scalar records without per-step traces are included in
+  endpoint summaries but excluded from localisation/action diagnostics.
+- Fixed-volume runner mode (--fixed-volume) disables change_volfrac controller
+  actions and implicit low-volume material-budget increases in spatial seed
+  handlers. Historical reported traces were not generated in this mode.
+- Seed density caveat: the default soft-seed values are 0.85 for hotspot and
+  redistribution actions and 0.80 for member-widening actions, but the
+  reported LLM traces allowed the interpreted action parameters to specify
+  nearby rho_seed values. Realized values in the reported traces range from
+  0.80 to 0.95.
+- Wilcoxon p-values reported in the abstract / Section 5 / Conclusion are
+  recomputable from results/postfix/final_table4_agg.json plus
+  results/postfix/v1_ablation_agg.json via:
+      from scipy.stats import wilcoxon
+      wilcoxon(x, y, alternative='less', zero_method='wilcox')
+  The exact inputs and outputs are bundled in wilcoxon_summary.json.
+- Earlier wilcoxon_summary.json snapshots in pre-release iterations contained
+  values that did not match a fresh recomputation; the present snapshot was
+  regenerated from the canonical bundles on 2026-04-18.

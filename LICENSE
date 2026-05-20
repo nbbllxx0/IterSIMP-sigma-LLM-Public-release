@@ -1,0 +1,17 @@
+Research review and reproducibility terms
+
+Copyright (c) 2026 Shaoliang Yang, Jun Wang, and Yunsheng Wang.
+
+This release is provided for peer review, reproducibility evaluation, and
+noncommercial academic inspection of the accompanying manuscript. Permission is
+granted to read, run, and modify the code locally for those purposes.
+
+Redistribution, public reuse, or incorporation into another project requires
+written permission from the corresponding author unless a later public release
+states a different license. Third-party dependencies remain governed by their
+own licenses.
+
+The compact paper-reference summaries and selected figure assets are provided
+to document the reported manuscript results. They are not a full raw data
+release and should not be redistributed as an independent dataset without
+author permission.

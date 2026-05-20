@@ -1,0 +1,62 @@
+{
+  "model_id": "gemini-3.1-flash-lite-preview",
+  "temperature": 0,
+  "primary_sigma_yield": 120.30144811470717,
+  "primary_stress_percentile": 50,
+  "seeds": [42, 123, 7],
+  "primary_llm_condition": "soft_seed_llm_v2",
+  "recommended_default_condition": "passive_solid_llm_v1",
+  "primary_conditions": [
+    "soft_seed_llm_v2",
+    "rule_based"
+  ],
+  "ablation_conditions": [
+    "soft_seed_llm_v2",
+    "passive_solid_llm_v1",
+    "rule_based"
+  ],
+  "canonical_scalar_summaries": {
+    "main_results": "..\\results\\postfix\\final_table4_agg.json",
+    "ablation": "..\\results\\postfix\\v1_ablation_agg.json",
+    "current_sensitivity": ".\\current_sensitivity_summary.json",
+    "fixed_volume_audit": ".\\fixed_volume_decisive_summary.json",
+    "fixed_volume_core_table": ".\\fixed_volume_decisive_table.tex",
+    "fixed_volume_ablation_table": ".\\fixed_volume_ablation_summary_table.tex"
+  },
+  "fixed_volume_audit": {
+    "results_dir": "..\\results\\fixed_volume_decisive_20260503_full",
+    "sigma_yield": 163.45700959435442,
+    "stress_percentile": 50,
+    "stress_calibration_dim": "2d",
+    "fixed_volume": true,
+    "conditions": [
+      "v2_llm_soft_seed",
+      "exact_hotspot_spatial",
+      "rule_based",
+      "random_spatial_matched",
+      "density_only_llm",
+      "stress_only_llm",
+      "numeric_only_llm",
+      "global_action_only_llm"
+    ],
+    "primary_endpoints": [
+      "feasible_retained_compliance",
+      "feasible_final_compliance",
+      "retained_any_compliance",
+      "feasible_repeat_rate",
+      "spatial_action_localisation"
+    ],
+    "note": "Fixed-volume endpoints are the primary attribution evidence and are not pooled with the historical controller-policy traces at sigma_yield 120.30144811470717."
+  },
+  "current_sensitivity_sweeps": {
+    "llm": "..\\results\\postfix_sweep_20260418_llm\\sweep_summary.json",
+    "rule_based": "..\\results\\postfix_sweep_20260418_rule\\sweep_summary.json"
+  },
+  "notes": [
+    "The 3D subset probes the shared controller policy rather than the seed mechanism in isolation; it is not a fixed-volume comparison and does not include a no-seed 3D ablation.",
+    "Reported 3D spatial actions use seed regions in the problem specification; hotspot/member-widening regions in the reported artifacts are circular regions extruded through depth rather than separately validated spherical seed initialization.",
+    "The current release evaluation refers to the release bundle after adding the compliance-validity guard to the best tracker.",
+    "The 3D gallery uses a validity-filtered bridge_3d rerun documented in the reproducibility manifest.",
+    "The refreshed sensitivity figures come from the current release single-seed sweeps documented in the reproducibility manifest."
+  ]
+}

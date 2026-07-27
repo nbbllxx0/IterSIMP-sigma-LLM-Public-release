@@ -73,10 +73,14 @@ grounding results:
 - `fields/` — the rendered density and von Mises stress panels for all 16 2D
   benchmark problems, exactly as the controller presents them to the model,
   together with the numerical fields and the ground-truth hotspot table
-- `audit/` — 948 per-call audit records, one per model call, each holding the
-  redacted request, the rendered panels that condition supplied, the raw
-  provider response including the served `modelVersion`, token counts by
-  modality, latency and finish reason
+- `audit/` — 948 per-call audit records, one per model call. Every record holds
+  the redacted request, the rendered panels that condition supplied, the
+  provider response and the latency. The **906** calls the provider completed
+  also carry the served `modelVersion`, token counts by modality and the finish
+  reason, and **887** of those returned a schema-valid answer. The remaining
+  **42** were refused at the provider's rate limit before reaching the model, so
+  they carry the request, the refusal and the latency but no model version or
+  token counts
 - `grounding_results.json` — the consolidated result table
 
 The reported numbers can be regenerated from these records alone:

@@ -169,9 +169,23 @@ gemini-3.1-flash-lite-preview
 ```
 
 Hosted-model behavior can change if the provider changes the served model behind
-the same identifier. Exact provider-level replay of the historical paper runs
-is unavailable because historical raw provider payloads were not retained for a
-public data release.
+the same identifier. This is not hypothetical: the endpoint that reported
+`gemini-3.1-flash-lite-preview` in May 2026 reported `gemini-3.1-flash-lite`
+when re-queried in July 2026.
+
+Replay coverage differs by run block, and the statement below is scoped
+accordingly:
+
+- **2D controller-policy benchmark** — predates per-call audit logging. Raw
+  provider payloads were not retained, so exact provider-level replay of that
+  block is unavailable.
+- **Grounding probe** — fully replayable. The 948 per-call records under
+  `data/grounding_probe/audit/` are in this repository, and
+  `revision_r1/analyze_grounding.py` regenerates the reported numbers from them.
+- **Fixed-volume attribution study** — 956 per-call records were retained,
+  including served `modelVersion`, token counts by modality and latency. They
+  are held by the authors and available on request; they are not bundled here
+  only because of size.
 
 ## License
 

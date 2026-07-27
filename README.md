@@ -183,9 +183,13 @@ accordingly:
 - **2D controller-policy benchmark** — predates per-call audit logging. Raw
   provider payloads were not retained, so exact provider-level replay of that
   block is unavailable.
-- **Grounding probe** — fully replayable. The 948 per-call records under
+- **Grounding probe** — fully auditable and deterministically re-analyzable
+  from retained records. The 948 per-call records under
   `data/grounding_probe/audit/` are in this repository, and
   `revision_r1/analyze_grounding.py` regenerates the reported numbers from them.
+  This is not bit-exact hosted-model replay, which no retained archive can
+  provide once the served weights behind an identifier change; it means every
+  reported figure can be re-derived from the responses actually received.
 - **Fixed-volume attribution study** — 956 per-call records were retained,
   including served `modelVersion`, token counts by modality and latency. They
   are held by the authors and available on request; they are not bundled here

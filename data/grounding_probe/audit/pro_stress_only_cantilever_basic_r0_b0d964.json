@@ -1,0 +1,122 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "stress_only",
+    "problem": "cantilever_basic",
+    "repeat": 0,
+    "latency_s": 7.318,
+    "ground_truth": {
+      "cx": 1.9833333333333334,
+      "cy": 0.5166666666666666
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "s55nauiIO-CEjrEPi7TS2QE",
+    "usage": {
+      "promptTokenCount": 1400,
+      "candidatesTokenCount": 70,
+      "totalTokenCount": 2040,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1081
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 319
+        }
+      ],
+      "thoughtsTokenCount": 570,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 2.0,
+      "cy": 0.5,
+      "confidence": 0.95,
+      "reason": "The darkest red area, indicating the highest von Mises stress, is located at the rightmost tip of the structure, exactly in the middle vertically."
+    },
+    "cx_clipped": 2.0,
+    "cy_clipped": 0.5,
+    "out_of_domain": false,
+    "err_norm": 0.01054092553389456,
+    "elem_index": 1785,
+    "sigma_at_pred": 80.31427428062977,
+    "sigma_pct_rank": 99.84126984126985,
+    "in_solid": true,
+    "hit_top1": true,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 4112,
+              "source_file": "cantilever_basic_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: cantilever_basic\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 60 x 30 bilinear plane-stress elements\nVolume fraction target: 0.350\nCompliance of the displayed state: 94.7501\nNumber of solid elements: 630\nMean von Mises stress over solid elements: 36.8059\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 2.0,\n  \"cy\": 0.5,\n  \"confidence\": 0.95,\n  \"reason\": \"The darkest red area, indicating the highest von Mises stress, is located at the rightmost tip of the structure, exactly in the middle vertically.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1400,
+      "candidatesTokenCount": 70,
+      "totalTokenCount": 2040,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1081
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 319
+        }
+      ],
+      "thoughtsTokenCount": 570,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "s55nauiIO-CEjrEPi7TS2QE"
+  }
+}

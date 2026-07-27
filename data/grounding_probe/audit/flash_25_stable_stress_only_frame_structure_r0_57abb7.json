@@ -1,0 +1,121 @@
+{
+  "record": {
+    "model_key": "flash_25_stable",
+    "model_id": "gemini-2.5-flash",
+    "tier": "flash (pinned stable generation)",
+    "weights": "hosted-stable",
+    "channel": "stress_only",
+    "problem": "frame_structure",
+    "repeat": 0,
+    "latency_s": 9.194,
+    "ground_truth": {
+      "cx": 0.9833333333333333,
+      "cy": 1.9833333333333334
+    },
+    "model_version": "gemini-2.5-flash",
+    "response_id": "3qBnapeKEo-0qtsPh8lQ",
+    "usage": {
+      "promptTokenCount": 576,
+      "candidatesTokenCount": 68,
+      "totalTokenCount": 2701,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 318
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 2057,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 1.0,
+      "cy": 1.9833333333333334,
+      "confidence": 0.98,
+      "reason": "The highest von Mises stress is clearly visible as the brightest red pixel at the very top center of the structure."
+    },
+    "cx_clipped": 1.0,
+    "cy_clipped": 1.9833333333333334,
+    "out_of_domain": false,
+    "err_norm": 0.005892556509887914,
+    "elem_index": 1859,
+    "sigma_at_pred": 40.384871149921004,
+    "sigma_pct_rank": 99.74747474747475,
+    "in_solid": true,
+    "hit_top1": true,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 3776,
+              "source_file": "frame_structure_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: frame_structure\nDomain: Lx = 2.000, Ly = 2.000\nMesh: 60 x 60 bilinear plane-stress elements\nVolume fraction target: 0.220\nCompliance of the displayed state: 18.1992\nNumber of solid elements: 792\nMean von Mises stress over solid elements: 8.3524\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 1.0, \"cy\": 1.9833333333333334, \"confidence\": 0.98, \"reason\": \"The highest von Mises stress is clearly visible as the brightest red pixel at the very top center of the structure.\"}"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 576,
+      "candidatesTokenCount": 68,
+      "totalTokenCount": 2701,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 318
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 2057,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "3qBnapeKEo-0qtsPh8lQ"
+  }
+}

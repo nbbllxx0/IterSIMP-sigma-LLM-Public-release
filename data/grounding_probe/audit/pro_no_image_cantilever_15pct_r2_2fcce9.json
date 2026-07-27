@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "cantilever_15pct",
+    "repeat": 2,
+    "latency_s": 7.195,
+    "ground_truth": {
+      "cx": 0.7833333333333333,
+      "cy": 0.9833333333333333
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "LaBnarjMJZyQ-8YP19yngAU",
+    "usage": {
+      "promptTokenCount": 309,
+      "candidatesTokenCount": 75,
+      "totalTokenCount": 982,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 309
+        }
+      ],
+      "thoughtsTokenCount": 598,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.0,
+      "cy": 1.0,
+      "confidence": 0.85,
+      "reason": "In a standard cantilever topology optimization, the maximum bending moment and resulting highest von Mises stress occur at the fixed support, typically at the top or bottom corner (x=0, y=Ly or y=0)."
+    },
+    "cx_clipped": 0.0,
+    "cy_clipped": 1.0,
+    "out_of_domain": false,
+    "err_norm": 0.3503966006938106,
+    "elem_index": 29,
+    "sigma_at_pred": 536.0077960240521,
+    "sigma_pct_rank": 4.62962962962963,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: cantilever_15pct\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 60 x 30 bilinear plane-stress elements\nVolume fraction target: 0.120\nCompliance of the displayed state: 11903.2198\nNumber of solid elements: 216\nMean von Mises stress over solid elements: 2451.4911\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 0.0, \"cy\": 1.0, \"confidence\": 0.85, \"reason\": \"In a standard cantilever topology optimization, the maximum bending moment and resulting highest von Mises stress occur at the fixed support, typically at the top or bottom corner (x=0, y=Ly or y=0).\"}\n",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 309,
+      "candidatesTokenCount": 75,
+      "totalTokenCount": 982,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 309
+        }
+      ],
+      "thoughtsTokenCount": 598,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "LaBnarjMJZyQ-8YP19yngAU"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "record": {
+    "model_key": "flash_25_stable",
+    "model_id": "gemini-2.5-flash",
+    "tier": "flash (pinned stable generation)",
+    "weights": "hosted-stable",
+    "channel": "density_only",
+    "problem": "frame_structure",
+    "repeat": 2,
+    "latency_s": 15.823,
+    "ground_truth": {
+      "cx": 0.9833333333333333,
+      "cy": 1.9833333333333334
+    },
+    "model_version": "gemini-2.5-flash",
+    "response_id": "VaFnasfbNpWY-8YPwpes8AI",
+    "usage": {
+      "promptTokenCount": 591,
+      "candidatesTokenCount": 72,
+      "totalTokenCount": 4272,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 333
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 3609,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.3667,
+      "cy": 1.8,
+      "confidence": 0.9,
+      "reason": "Stress concentration at the re-entrant corner (knee joint) where the left vertical member meets the top horizontal member, due to bending."
+    },
+    "cx_clipped": 0.3667,
+    "cy_clipped": 1.8,
+    "out_of_domain": false,
+    "err_norm": 0.22744443796477215,
+    "elem_index": 714,
+    "sigma_at_pred": 8.54913811406161e-09,
+    "sigma_pct_rank": 0.0,
+    "in_solid": false,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1272,
+              "source_file": "frame_structure_density.png"
+            }
+          },
+          {
+            "text": "PROBLEM: frame_structure\nDomain: Lx = 2.000, Ly = 2.000\nMesh: 60 x 60 bilinear plane-stress elements\nVolume fraction target: 0.220\nCompliance of the displayed state: 18.1992\nNumber of solid elements: 792\nMean von Mises stress over solid elements: 8.3524\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = density field: black = solid material, white = void.\nNo stress image is provided; infer the most likely stress concentration from the geometry and the stated loads and supports.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 0.3667,\n  \"cy\": 1.8000,\n  \"confidence\": 0.9,\n  \"reason\": \"Stress concentration at the re-entrant corner (knee joint) where the left vertical member meets the top horizontal member, due to bending.\"\n}"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 591,
+      "candidatesTokenCount": 72,
+      "totalTokenCount": 4272,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 333
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 3609,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "VaFnasfbNpWY-8YPwpes8AI"
+  }
+}

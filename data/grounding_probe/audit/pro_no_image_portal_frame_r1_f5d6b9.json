@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "portal_frame",
+    "repeat": 1,
+    "latency_s": 6.169,
+    "ground_truth": {
+      "cx": 0.025,
+      "cy": 0.025
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "bKBnaqzZOvTSjMcPtI7xoAk",
+    "usage": {
+      "promptTokenCount": 302,
+      "candidatesTokenCount": 62,
+      "totalTokenCount": 860,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 302
+        }
+      ],
+      "thoughtsTokenCount": 496,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 1.5,
+      "cy": 2.0,
+      "confidence": 0.85,
+      "reason": "In a portal frame, the highest stress concentration typically occurs at the point of load application at the top center."
+    },
+    "cx_clipped": 1.5,
+    "cy_clipped": 2.0,
+    "out_of_domain": false,
+    "err_norm": 0.6836693982868081,
+    "elem_index": 1239,
+    "sigma_at_pred": 47.57685594418625,
+    "sigma_pct_rank": 96.78030303030303,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: portal_frame\nDomain: Lx = 3.000, Ly = 2.000\nMesh: 60 x 40 bilinear plane-stress elements\nVolume fraction target: 0.220\nCompliance of the displayed state: 98.5666\nNumber of solid elements: 528\nMean von Mises stress over solid elements: 25.3746\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 1.5,\n  \"cy\": 2.0,\n  \"confidence\": 0.85,\n  \"reason\": \"In a portal frame, the highest stress concentration typically occurs at the point of load application at the top center.\"\n}",
+              "thoughtSignature": "EokOCoYOARFNMg+WME5x1aVwLqWnCz0rxxQi1FX729znGN8vGncLQksFMCKY6fHejJ3YKpo5TPmwXtPMQ+McvhmIwT1mX6SC828QjOWFUBXycUFCrupucnS1DWAEPMoShuSqBsx3zGlPCMWwJAkME/TW+BhK5nbC9i8+zhWyruRKRazWzc+GiiDlTxB5uP9T2emf+FA/boAkVEhf+wLNECOBCzwpI1sviO4d7zr1c6sj/L5b3CJNLC977j7BJSXnaTgYLaeUcmsIivRI4lYNdI6vlSljgJ9CLrPaK3fZof4rIxbx7ln8Jn5d97O2dwcuhIkXVGikNVhR1NDV0DNvxfT+EvDCgM4O3eYirkFVU143ZH6Vtx/RMixiZoGfjPkQWppS8kE9eW82FgqU5t4RSXByDgyxSuNHSDU71JPv862RaxI2X9RWT1BijAvThUXxcSarKTLPyF8IIqb/Am1amn9CPX6jnTChJbv2d2IT9V4zMAJy8h0gRQZmqmn5CM87S2I2i+n2rNU4mpmX46HYOTUEiN/inrt+kYcvV5tDHaL1HK3FdadTP9Qe0VqVKpAtlbnmxLmejikbilaI9cBzSG1++maRjpsNYxY1WfDo4cexquj4ZGfrszga1TkPxHfnUs732qAC0B3ZQNaYesAwkvzjlyoFdfBFo9dF6ZWuK83OczfyBa/Jl/DuMenVsclsGR1xymj52PaiAk4lr36q4wm3gyPDH7vxL0Nn0xHORWjSgibp1Aa91WmkOu6gzGFFoCel/yVBDqwGtR7e99B26B+h7qgZOra3XAW8BH8zdsgSAbyh6xgbE6GG7okYj9GP6TGtVcNMxZQ7WtYaM2kxF6T+R7lf9J+pwoqtG7pkju5ud7uMRIpFxwn0T4myi4IthvjMQXukbK+HphLyXrdagd0/9/Pllo2VodXEKTBfDvLbrUrlHMQbx02cvVerA1G9lrqHCpK1HAjb4ND50zNsls6iyPHZ+87/jhDKJQ7ZyK7OP6gUFDHNqVcZWSPlD503OSDIEbwksNqL0KYtW3dNp9eBTRE8VYyeK+KJld+uY7ZvoxaOGImk6EcQ1ZAYrABiwS8HL1+KykBTPWfdMyQIOTPLLY+ATw9WnasGPkJ7ZRmUYa2zRa3q1Da4tgFBvPxdRRYmU+lNAsLXRjsXCs+KJ3TzFehNWGJVthSGObDLdeFVddU+uzndO/VmgrfR7wsxTLm+FxRFwhSW099+Su3X4B6mkDbCoOSprshYZyCz+wtIKeo1BdYFhh/eWmjUt60Pi7nsUblA6c5qs0g7irACr5m7xCmvfbMI6OGP8neP0zW6zCymKCXIyCE7Hws01QdeZ49peJvL7d+FeQ5J2YTVby/aWf7O7vgEPQ3sGqFr/FahWo9Lya7YVfhxj7og+7rnnuaI+Wsle0hugo3CSizVCNwQtDjMph25FTeh3fBR4Sdkl0RUo0bUKcXd687RSolbxR6z/ox/kWZoy3iiPDPbuKpVTEDunY+WfvgSC/IcgrKZjV0+tdrUHs3ZXF/3jjOQfhZHpU2+ohHoWvPoVn/q6alLOC1a87RuExdpxfK+RRX1D0MooFxs5+SM022S/5mobbYIJ16uTe4PgUj21lb1NoAuGIjifVq93u/IiXJlTetZTIlM/w/YvLJb4g0QHxGdx3+ISx1ZOLLtTnh0T4X2H3Rkwn+yudNaLFrWSqn/oYb90SslT2YEKA0GPQ0cLCb6/Fbb/gwv89sqHQ6Vg4jsW5qFKCGjXH5WNir6xiyq0Jlk9n1EhGdTcyHH2HlPJH7ROkNoMRQH0UPEYy1pr++sGUEpc+ZcWkEk7iLfSyYQkTiBTeL5fvTTx2OMQ+ffzfGINmfS23onb4+tA/AWUJ+gP6yJ/4RrbquzaZmDbKnLOjFKjZdQU/s32mqd7vwCzQviHhG00e2EIw0YC4fjEOdqDNEjLCUm5LS0vtO9F8hEc819yUp8OkStlD8FwDS4bkDhvi8fM2wWjt/l8/I6A4happPioVQ14Fbb6uXP8pcTvrc+NH7MsZFUfGPzmV1Q+2XH6jtentFH+Vok5+g9A7BKbvVGbVncSu6o4gSEN4dGbqydhwVxM2zjAHG24v7q5ZNEqPeDCXd0SyU/2fh1I2pmGpi6uciL4Sy+Ge20omSvL2uHnO0N6cUXWW20+2kF+0Ph3v18Xm3WLk2koeAzkveswBBrI3tVUi7UIJx+jMuD7Yvt5P+rKXiXbMzkJqlDOjpCjOd8VaH16hD9G/aYQyHmyLcDEp9g7UyTngw3zNjIJqRaaum8grEhGeASVPYxdbauaRw+zNfp/loJl7oMeP9uAN+jiLbKv4TPvO/DGH9gXlSDYb2+DN9PvaLx0Kohh9BgHFKeG7UIjdhzR3qQoayS1cjh5gdm9ni2qfdjJg=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 302,
+      "candidatesTokenCount": 62,
+      "totalTokenCount": 860,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 302
+        }
+      ],
+      "thoughtsTokenCount": 496,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "bKBnaqzZOvTSjMcPtI7xoAk"
+  }
+}

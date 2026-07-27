@@ -12,6 +12,12 @@ results/
 outputs/
 paper_outputs/
 llm_audit/
+
+# The curated grounding-probe archive is published deliberately; it is the
+# evidence behind the reported grounding results and is exempt from the
+# blanket audit/result exclusions above.
+!data/grounding_probe/
+!data/grounding_probe/**
 paper_v4/
 *.log
 *.aux

@@ -1,0 +1,106 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "stress_only",
+    "problem": "mbb_beam",
+    "repeat": 2,
+    "latency_s": 6.761,
+    "ground_truth": {
+      "cx": 2.9833333333333334,
+      "cy": 0.016666666666666666
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "5p5navb2Hbm7jMcPvpuHmAk",
+    "usage": {
+      "promptTokenCount": 1405,
+      "candidatesTokenCount": 73,
+      "totalTokenCount": 1979,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1083
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 322
+        }
+      ],
+      "thoughtsTokenCount": 501,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": false,
+    "error": "JSON decode: Expecting ',' delimiter: line 5 column 176 (char 225)",
+    "raw_text": "{\n  \"cx\": 3.0,\n  \"cy\": 0.0,\n  \"confidence\": 0.95,\n  \"reason\": \"The highest von Mises stress (reddest area) is located at the bottom right corner of the domain, which corresponds to the roller support in the MBB beam problem.\""
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 4436,
+              "source_file": "mbb_beam_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: mbb_beam\nDomain: Lx = 3.000, Ly = 1.000\nMesh: 90 x 30 bilinear plane-stress elements\nVolume fraction target: 0.350\nCompliance of the displayed state: 278.5148\nNumber of solid elements: 945\nMean von Mises stress over solid elements: 117.3192\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 3.0,\n  \"cy\": 0.0,\n  \"confidence\": 0.95,\n  \"reason\": \"The highest von Mises stress (reddest area) is located at the bottom right corner of the domain, which corresponds to the roller support in the MBB beam problem.\"",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1405,
+      "candidatesTokenCount": 73,
+      "totalTokenCount": 1979,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1083
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 322
+        }
+      ],
+      "thoughtsTokenCount": 501,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "5p5navb2Hbm7jMcPvpuHmAk"
+  }
+}

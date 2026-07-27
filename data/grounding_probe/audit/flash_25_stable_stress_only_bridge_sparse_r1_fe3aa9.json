@@ -1,0 +1,121 @@
+{
+  "record": {
+    "model_key": "flash_25_stable",
+    "model_id": "gemini-2.5-flash",
+    "tier": "flash (pinned stable generation)",
+    "weights": "hosted-stable",
+    "channel": "stress_only",
+    "problem": "bridge_sparse",
+    "repeat": 1,
+    "latency_s": 15.125,
+    "ground_truth": {
+      "cx": 0.275,
+      "cy": 0.9750000000000001
+    },
+    "model_version": "gemini-2.5-flash",
+    "response_id": "w6BnatTXE_rD1MkPjM_0qAo",
+    "usage": {
+      "promptTokenCount": 581,
+      "candidatesTokenCount": 143,
+      "totalTokenCount": 3799,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 323
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 3075,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 2.5125,
+      "cy": 0.9875,
+      "confidence": 0.95,
+      "reason": "The highest von Mises stress is indicated by the brightest red color (RGB 255,0,0). This color is present in a continuous band of pixels along the top edge of the structure, from x_pixel=100 to x_pixel=159, all at y_pixel=0. The leftmost pixel of this maximum stress region, at (100,0), was chosen, and its center coordinates were converted to physical units."
+    },
+    "cx_clipped": 2.5125,
+    "cy_clipped": 0.9875,
+    "out_of_domain": false,
+    "err_norm": 0.5426819293753832,
+    "elem_index": 1019,
+    "sigma_at_pred": 5007.581889520921,
+    "sigma_pct_rank": 97.3063973063973,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1932,
+              "source_file": "bridge_sparse_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: bridge_sparse\nDomain: Lx = 4.000, Ly = 1.000\nMesh: 80 x 20 bilinear plane-stress elements\nVolume fraction target: 0.180\nCompliance of the displayed state: 3437.4993\nNumber of solid elements: 297\nMean von Mises stress over solid elements: 1313.7174\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 2.5125,\n  \"cy\": 0.9875,\n  \"confidence\": 0.95,\n  \"reason\": \"The highest von Mises stress is indicated by the brightest red color (RGB 255,0,0). This color is present in a continuous band of pixels along the top edge of the structure, from x_pixel=100 to x_pixel=159, all at y_pixel=0. The leftmost pixel of this maximum stress region, at (100,0), was chosen, and its center coordinates were converted to physical units.\"\n}"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 581,
+      "candidatesTokenCount": 143,
+      "totalTokenCount": 3799,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 323
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 3075,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "w6BnatTXE_rD1MkPjM_0qAo"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "asymmetric_low_vf",
+    "repeat": 1,
+    "latency_s": 7.858,
+    "ground_truth": {
+      "cx": 1.35,
+      "cy": 0.9833333333333333
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "DaBnasnvL7-MjrEP79yQiQU",
+    "usage": {
+      "promptTokenCount": 308,
+      "candidatesTokenCount": 72,
+      "totalTokenCount": 1060,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 308
+        }
+      ],
+      "thoughtsTokenCount": 680,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.0,
+      "cy": 1.0,
+      "confidence": 0.5,
+      "reason": "In a cantilever with an asymmetric load (e.g., bottom right), the maximum stress typically occurs at the fixed support corners, such as the top left."
+    },
+    "cx_clipped": 0.0,
+    "cy_clipped": 1.0,
+    "out_of_domain": false,
+    "err_norm": 0.42694001660394615,
+    "elem_index": 29,
+    "sigma_at_pred": 167.84811910537564,
+    "sigma_pct_rank": 16.049382716049383,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: asymmetric_low_vf\nDomain: Lx = 3.000, Ly = 1.000\nMesh: 90 x 30 bilinear plane-stress elements\nVolume fraction target: 0.180\nCompliance of the displayed state: 3525.3235\nNumber of solid elements: 486\nMean von Mises stress over solid elements: 1232.1842\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 0.0,\n  \"cy\": 1.0,\n  \"confidence\": 0.5,\n  \"reason\": \"In a cantilever with an asymmetric load (e.g., bottom right), the maximum stress typically occurs at the fixed support corners, such as the top left.\"\n}\n",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 308,
+      "candidatesTokenCount": 72,
+      "totalTokenCount": 1060,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 308
+        }
+      ],
+      "thoughtsTokenCount": 680,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "DaBnasnvL7-MjrEP79yQiQU"
+  }
+}

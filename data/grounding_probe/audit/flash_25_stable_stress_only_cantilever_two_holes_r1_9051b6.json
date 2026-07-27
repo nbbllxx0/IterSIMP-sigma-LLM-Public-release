@@ -1,0 +1,121 @@
+{
+  "record": {
+    "model_key": "flash_25_stable",
+    "model_id": "gemini-2.5-flash",
+    "tier": "flash (pinned stable generation)",
+    "weights": "hosted-stable",
+    "channel": "stress_only",
+    "problem": "cantilever_two_holes",
+    "repeat": 1,
+    "latency_s": 5.806,
+    "ground_truth": {
+      "cx": 1.3125,
+      "cy": 0.3375
+    },
+    "model_version": "gemini-2.5-flash",
+    "response_id": "1aBnarHWEKmq-8YP_f684AI",
+    "usage": {
+      "promptTokenCount": 580,
+      "candidatesTokenCount": 73,
+      "totalTokenCount": 1631,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 322
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 978,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 1.25,
+      "cy": 0.61,
+      "confidence": 0.95,
+      "reason": "Identified the brightest red pixel (highest stress) in the image and converted its image coordinates to physical domain coordinates. There are two symmetric points with equally high stress; the top one was chosen."
+    },
+    "cx_clipped": 1.25,
+    "cy_clipped": 0.61,
+    "out_of_domain": false,
+    "err_norm": 0.1250299964008637,
+    "elem_index": 2024,
+    "sigma_at_pred": 57.34120916087524,
+    "sigma_pct_rank": 52.0,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 3196,
+              "source_file": "cantilever_two_holes_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: cantilever_two_holes\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 80 x 40 bilinear plane-stress elements\nVolume fraction target: 0.250\nCompliance of the displayed state: 136.8255\nNumber of solid elements: 800\nMean von Mises stress over solid elements: 58.4461\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 1.250, \"cy\": 0.610, \"confidence\": 0.95, \"reason\": \"Identified the brightest red pixel (highest stress) in the image and converted its image coordinates to physical domain coordinates. There are two symmetric points with equally high stress; the top one was chosen.\"}"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 580,
+      "candidatesTokenCount": 73,
+      "totalTokenCount": 1631,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 322
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 978,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "1aBnarHWEKmq-8YP_f684AI"
+  }
+}

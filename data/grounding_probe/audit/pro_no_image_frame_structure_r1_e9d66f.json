@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "frame_structure",
+    "repeat": 1,
+    "latency_s": 6.591,
+    "ground_truth": {
+      "cx": 0.9833333333333333,
+      "cy": 1.9833333333333334
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "RaBnauDfA83UjMcP5_aeoAk",
+    "usage": {
+      "promptTokenCount": 301,
+      "candidatesTokenCount": 60,
+      "totalTokenCount": 1116,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 301
+        }
+      ],
+      "thoughtsTokenCount": 755,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 1.0,
+      "cy": 2.0,
+      "confidence": 0.4,
+      "reason": "In a standard portal frame structure, the highest stress concentration typically occurs at the point of load application, which is often at the top center of the domain."
+    },
+    "cx_clipped": 1.0,
+    "cy_clipped": 2.0,
+    "out_of_domain": false,
+    "err_norm": 0.008333333333333331,
+    "elem_index": 1859,
+    "sigma_at_pred": 40.384871149921004,
+    "sigma_pct_rank": 99.74747474747475,
+    "in_solid": true,
+    "hit_top1": true,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: frame_structure\nDomain: Lx = 2.000, Ly = 2.000\nMesh: 60 x 60 bilinear plane-stress elements\nVolume fraction target: 0.220\nCompliance of the displayed state: 18.1992\nNumber of solid elements: 792\nMean von Mises stress over solid elements: 8.3524\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 1.0, \"cy\": 2.0, \"confidence\": 0.4, \"reason\": \"In a standard portal frame structure, the highest stress concentration typically occurs at the point of load application, which is often at the top center of the domain.\"}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 301,
+      "candidatesTokenCount": 60,
+      "totalTokenCount": 1116,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 301
+        }
+      ],
+      "thoughtsTokenCount": 755,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "RaBnauDfA83UjMcP5_aeoAk"
+  }
+}

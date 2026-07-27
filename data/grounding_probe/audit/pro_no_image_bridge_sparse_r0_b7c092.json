@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "bridge_sparse",
+    "repeat": 0,
+    "latency_s": 7.821,
+    "ground_truth": {
+      "cx": 0.275,
+      "cy": 0.9750000000000001
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "FaBnapTYJsr6ugejis2xDg",
+    "usage": {
+      "promptTokenCount": 306,
+      "candidatesTokenCount": 71,
+      "totalTokenCount": 964,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 306
+        }
+      ],
+      "thoughtsTokenCount": 587,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 2.0,
+      "cy": 0.0,
+      "confidence": 0.7,
+      "reason": "In a standard bridge topology optimization problem, the highest stress concentration typically occurs at the point load application, which is usually located at the bottom center of the domain."
+    },
+    "cx_clipped": 2.0,
+    "cy_clipped": 0.0,
+    "out_of_domain": false,
+    "err_norm": 0.480578695275749,
+    "elem_index": 800,
+    "sigma_at_pred": 247.8800195798194,
+    "sigma_pct_rank": 16.835016835016837,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: bridge_sparse\nDomain: Lx = 4.000, Ly = 1.000\nMesh: 80 x 20 bilinear plane-stress elements\nVolume fraction target: 0.180\nCompliance of the displayed state: 3437.4993\nNumber of solid elements: 297\nMean von Mises stress over solid elements: 1313.7174\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 2.0,\n  \"cy\": 0.0,\n  \"confidence\": 0.7,\n  \"reason\": \"In a standard bridge topology optimization problem, the highest stress concentration typically occurs at the point load application, which is usually located at the bottom center of the domain.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 306,
+      "candidatesTokenCount": 71,
+      "totalTokenCount": 964,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 306
+        }
+      ],
+      "thoughtsTokenCount": 587,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "FaBnapTYJsr6ugejis2xDg"
+  }
+}

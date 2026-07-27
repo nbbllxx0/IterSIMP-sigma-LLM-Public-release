@@ -1,0 +1,120 @@
+{
+  "record": {
+    "model_key": "flash_lite_stable",
+    "model_id": "gemini-3.1-flash-lite",
+    "tier": "lite (non-preview)",
+    "weights": "hosted-stable",
+    "channel": "stress_only",
+    "problem": "asymmetric_low_vf",
+    "repeat": 0,
+    "latency_s": 0.889,
+    "ground_truth": {
+      "cx": 1.35,
+      "cy": 0.9833333333333333
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "response_id": "bppnaofUOrj2jrEP_Nr2qQQ",
+    "usage": {
+      "promptTokenCount": 1408,
+      "candidatesTokenCount": 67,
+      "totalTokenCount": 1475,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1083
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 325
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.433,
+      "cy": 0.967,
+      "confidence": 0.95,
+      "reason": "The highest von Mises stress (red region) is located on the top horizontal member, approximately 43% along the x-axis from the left edge."
+    },
+    "cx_clipped": 0.433,
+    "cy_clipped": 0.967,
+    "out_of_domain": false,
+    "err_norm": 0.29002685699393044,
+    "elem_index": 389,
+    "sigma_at_pred": 587.4879182198188,
+    "sigma_pct_rank": 49.17695473251029,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 2856,
+              "source_file": "asymmetric_low_vf_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: asymmetric_low_vf\nDomain: Lx = 3.000, Ly = 1.000\nMesh: 90 x 30 bilinear plane-stress elements\nVolume fraction target: 0.180\nCompliance of the displayed state: 3525.3235\nNumber of solid elements: 486\nMean von Mises stress over solid elements: 1232.1842\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 0.433, \"cy\": 0.967, \"confidence\": 0.95, \"reason\": \"The highest von Mises stress (red region) is located on the top horizontal member, approximately 43% along the x-axis from the left edge.\"}",
+              "thoughtSignature": "EjQKMgERTTIPYwlpkTjqPrYEGtXA8n7NstlJ/FMc/NB3bBlyDBhSvgAlObmBoLwOuPnJT3Qw"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1408,
+      "candidatesTokenCount": 67,
+      "totalTokenCount": 1475,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1083
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 325
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "bppnaofUOrj2jrEP_Nr2qQQ"
+  }
+}

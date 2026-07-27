@@ -1,0 +1,120 @@
+{
+  "record": {
+    "model_key": "flash_lite_preview",
+    "model_id": "gemini-3.1-flash-lite-preview",
+    "tier": "lite (manuscript model)",
+    "weights": "hosted-preview",
+    "channel": "stress_only",
+    "problem": "michell_truss",
+    "repeat": 0,
+    "latency_s": 0.803,
+    "ground_truth": {
+      "cx": 3.975,
+      "cy": 0.025
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "response_id": "WJpnatbqDoqojMcPuvzaiQ0",
+    "usage": {
+      "promptTokenCount": 1403,
+      "candidatesTokenCount": 54,
+      "totalTokenCount": 1457,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 322
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1081
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 2.0,
+      "cy": 1.95,
+      "confidence": 0.95,
+      "reason": "The highest von Mises stress (red pixel) is located at the center of the top edge of the arch."
+    },
+    "cx_clipped": 2.0,
+    "cy_clipped": 1.95,
+    "out_of_domain": false,
+    "err_norm": 0.6166948191772005,
+    "elem_index": 1639,
+    "sigma_at_pred": 59.447572051038364,
+    "sigma_pct_rank": 99.16666666666667,
+    "in_solid": true,
+    "hit_top1": true,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 3568,
+              "source_file": "michell_truss_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: michell_truss\nDomain: Lx = 4.000, Ly = 2.000\nMesh: 80 x 40 bilinear plane-stress elements\nVolume fraction target: 0.150\nCompliance of the displayed state: 38.3850\nNumber of solid elements: 480\nMean von Mises stress over solid elements: 30.1567\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 2.0, \"cy\": 1.95, \"confidence\": 0.95, \"reason\": \"The highest von Mises stress (red pixel) is located at the center of the top edge of the arch.\"}",
+              "thoughtSignature": "EjQKMgERTTIPkqv7RvHOz2olt/D3Z3QNJ4ovopaPkTOqLtKGMrRl7mljXQXpfY98OmUhbWQu"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1403,
+      "candidatesTokenCount": 54,
+      "totalTokenCount": 1457,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 322
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1081
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "WJpnatbqDoqojMcPuvzaiQ0"
+  }
+}

@@ -57,22 +57,61 @@ Path | Purpose
 `COMPUTATIONAL_ENVIRONMENT.md` | Environment notes for the release verification
 `LICENSE` | BSD 3-Clause code license
 
-The repository does not include a `results/` directory. Commands below create
-their own result folders under paths you choose.
+The repository does not include a general `results/` directory. Commands below
+create their own result folders under paths you choose. One curated dataset is
+included, described next.
+
+## Revision Materials and the Grounding-Probe Archive
+
+`revision_r1/` contains the scripts added for the first revision: the spatial
+grounding probe and its analysis, the multi-model controller sweep runner, and
+the resolution, cost, image-channel and worked-example analyses.
+
+`data/grounding_probe/` contains the complete evidence behind the reported
+grounding results:
+
+- `fields/` — the rendered density and von Mises stress panels for all 16 2D
+  benchmark problems, exactly as the controller presents them to the model,
+  together with the numerical fields and the ground-truth hotspot table
+- `audit/` — 948 per-call audit records, one per model call, each holding the
+  redacted request, the rendered panels that condition supplied, the raw
+  provider response including the served `modelVersion`, token counts by
+  modality, latency and finish reason
+- `grounding_results.json` — the consolidated result table
+
+The reported numbers can be regenerated from these records alone:
+
+```bash
+python revision_r1/analyze_grounding.py \
+    --fields    data/grounding_probe/fields \
+    --results   data/grounding_probe/grounding_results.json \
+    --audit-dir data/grounding_probe/audit \
+    --out       out/grounding
+```
+
+Forty-two of the 948 calls were refused by the provider with HTTP 429. Those
+refusals are recorded in full — code, `RESOURCE_EXHAUSTED` status and the
+affected call — but the provider's human-readable message concerned the
+account's billing state rather than the experiment, and has been replaced with
+a redaction marker.
 
 ## What Is Excluded
 
 The public repository intentionally excludes:
 
 - API keys, `.env.local`, `.gemini_key`, shell history, and private config files
-- Historical hosted-model request and response payloads
 - Raw local result trees, scratch outputs, caches, and manuscript build folders
 - PDF submission packages, TeX build intermediates, and local provenance dumps
 - Any machine-local path that is not needed to run the code
 
-Generated `llm_audit/` folders from future API-backed runs may contain provider
-outputs and should be reviewed before sharing, even though the runner avoids
-recording API keys.
+Two exclusions from earlier releases no longer apply in full. The
+grounding-probe archive above is included. Hosted-model request and response
+payloads for the fixed-volume attribution study are retained by the authors and
+available on request; they are not bundled here only because of size.
+
+Generated `llm_audit/` folders from your own API-backed runs may contain
+provider outputs and should be reviewed before sharing, even though the runner
+avoids recording API keys.
 
 ## Requirements
 

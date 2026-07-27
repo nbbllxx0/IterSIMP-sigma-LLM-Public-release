@@ -1,0 +1,121 @@
+{
+  "record": {
+    "model_key": "flash_25_stable",
+    "model_id": "gemini-2.5-flash",
+    "tier": "flash (pinned stable generation)",
+    "weights": "hosted-stable",
+    "channel": "stress_only",
+    "problem": "cantilever_15pct",
+    "repeat": 0,
+    "latency_s": 14.087,
+    "ground_truth": {
+      "cx": 0.7833333333333333,
+      "cy": 0.9833333333333333
+    },
+    "model_version": "gemini-2.5-flash",
+    "response_id": "yqBnaoPtMbPdjMcPpLng0Qk",
+    "usage": {
+      "promptTokenCount": 584,
+      "candidatesTokenCount": 94,
+      "totalTokenCount": 3966,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 326
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 3288,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.5,
+      "cy": 0.9916666666666667,
+      "confidence": 0.95,
+      "reason": "The highest von Mises stress is indicated by the most intense red color, which is found in two symmetric regions at the top-left and bottom-left of the structure. The reported coordinates correspond to the center of the top-left region."
+    },
+    "cx_clipped": 0.5,
+    "cy_clipped": 0.9916666666666667,
+    "out_of_domain": false,
+    "err_norm": 0.12676531246537612,
+    "elem_index": 479,
+    "sigma_at_pred": 4116.247424037533,
+    "sigma_pct_rank": 84.25925925925925,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1740,
+              "source_file": "cantilever_15pct_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: cantilever_15pct\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 60 x 30 bilinear plane-stress elements\nVolume fraction target: 0.120\nCompliance of the displayed state: 11903.2198\nNumber of solid elements: 216\nMean von Mises stress over solid elements: 2451.4911\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 0.5, \"cy\": 0.9916666666666667, \"confidence\": 0.95, \"reason\": \"The highest von Mises stress is indicated by the most intense red color, which is found in two symmetric regions at the top-left and bottom-left of the structure. The reported coordinates correspond to the center of the top-left region.\"}"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 584,
+      "candidatesTokenCount": 94,
+      "totalTokenCount": 3966,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 326
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 3288,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "yqBnaoPtMbPdjMcPpLng0Qk"
+  }
+}

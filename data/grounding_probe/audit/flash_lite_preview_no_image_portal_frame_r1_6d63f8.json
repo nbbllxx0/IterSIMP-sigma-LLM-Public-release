@@ -1,0 +1,105 @@
+{
+  "record": {
+    "model_key": "flash_lite_preview",
+    "model_id": "gemini-3.1-flash-lite-preview",
+    "tier": "lite (manuscript model)",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "portal_frame",
+    "repeat": 1,
+    "latency_s": 0.664,
+    "ground_truth": {
+      "cx": 0.025,
+      "cy": 0.025
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "response_id": "ZppnatPmH-mhz7IPxtf-iAk",
+    "usage": {
+      "promptTokenCount": 302,
+      "candidatesTokenCount": 53,
+      "totalTokenCount": 355,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 302
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.0,
+      "cy": 0.0,
+      "confidence": 0.85,
+      "reason": "In a portal frame under standard loading, the highest stress concentration typically occurs at the inner corner of the fixed support."
+    },
+    "cx_clipped": 0.0,
+    "cy_clipped": 0.0,
+    "out_of_domain": false,
+    "err_norm": 0.009805806756909204,
+    "elem_index": 0,
+    "sigma_at_pred": 108.00564723733743,
+    "sigma_pct_rank": 99.81060606060606,
+    "in_solid": true,
+    "hit_top1": true,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: portal_frame\nDomain: Lx = 3.000, Ly = 2.000\nMesh: 60 x 40 bilinear plane-stress elements\nVolume fraction target: 0.220\nCompliance of the displayed state: 98.5666\nNumber of solid elements: 528\nMean von Mises stress over solid elements: 25.3746\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 0.0, \"cy\": 0.0, \"confidence\": 0.85, \"reason\": \"In a portal frame under standard loading, the highest stress concentration typically occurs at the inner corner of the fixed support.\"}",
+              "thoughtSignature": "EjQKMgERTTIPNvWCV9Sy7rbFSxXjH2RKj39qlqXGN1NQzWuar+MPU7x2OE0hFFrE6PGaNz9C"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 302,
+      "candidatesTokenCount": 53,
+      "totalTokenCount": 355,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 302
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "ZppnatPmH-mhz7IPxtf-iAk"
+  }
+}

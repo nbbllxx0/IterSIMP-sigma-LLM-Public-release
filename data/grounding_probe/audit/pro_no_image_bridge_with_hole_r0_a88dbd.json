@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "bridge_with_hole",
+    "repeat": 0,
+    "latency_s": 5.312,
+    "ground_truth": {
+      "cx": 1.475,
+      "cy": 0.9750000000000001
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "H6Bnas_sIp2F-8YPvs6c-QQ",
+    "usage": {
+      "promptTokenCount": 306,
+      "candidatesTokenCount": 72,
+      "totalTokenCount": 836,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 306
+        }
+      ],
+      "thoughtsTokenCount": 458,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 2.0,
+      "cy": 0.0,
+      "confidence": 0.7,
+      "reason": "In a bridge topology optimization problem, the highest von Mises stress typically occurs at the point of load application, which is usually at the bottom center of the domain."
+    },
+    "cx_clipped": 2.0,
+    "cy_clipped": 0.0,
+    "out_of_domain": false,
+    "err_norm": 0.2685746692098428,
+    "elem_index": 800,
+    "sigma_at_pred": 156.72172846616783,
+    "sigma_pct_rank": 14.249999999999998,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: bridge_with_hole\nDomain: Lx = 4.000, Ly = 1.000\nMesh: 80 x 20 bilinear plane-stress elements\nVolume fraction target: 0.250\nCompliance of the displayed state: 993.5207\nNumber of solid elements: 400\nMean von Mises stress over solid elements: 423.1730\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 2.0,\n  \"cy\": 0.0,\n  \"confidence\": 0.7,\n  \"reason\": \"In a bridge topology optimization problem, the highest von Mises stress typically occurs at the point of load application, which is usually at the bottom center of the domain.\"\n}",
+              "thoughtSignature": "ErgLCrULARFNMg+ZONaVh2MqiD1Al4cKaym5zog6wNTkF/ZopPDja/ZuZVBOWrDcHVLAQeoiu04BlVVkJZS7IzdmMiYajVg/b35Vd9+U+RKeYM6eWTpucjMjYfXTIWKBuYhonll+wmtihTuqDDbtvgA1uhX67nREPFR24FcgNJYegZ3/3LcoGx930ze9PLSCyvS1loss7So9P56peKnDECcLDPJsxz9oBGebSUyOlpexAD89coLqQ8LvkZKAec56ifPQWuCFCYsA2hedle02KzPTh0sf1hVpX4slKkctZQG4y7f9VDrWUICjnNgVT3OvciABD4pJr0sNy4Y9ycJbx5b4WFJa/0h3MJvc3jwT26Q795p897lppc3ERAW/IKLvkso52ftMrNDrYYqGBf2pROKbe2UjDERr8xuJSXNZZ/fKuQlYDZnY04BZsUfuSbP6w5C7EuD4wwmWqGdNpBxePcnjxwafDV5k0iezxHM7QHfB/y/b42TW6TOXbKPJvInijR3Yj7+ajfCAoKTly/ZEphNSQGx+Qy5/WCJYpfzEb9MVjTuISItfjqVZ09T2OsQ1ktON+ovLFuOh9EJ+XmfDi8czq0LT8/QpQmzIciKF1S7jdtzzRSltn3kt+mFc6GdSN/l93Y79Lq1mE04SafsRANw//u/pM4n2dfnZJLr81g5I2cjdnVBJyrMMcY54vtL7XZclLYlW/+0z3FyoT378F/iU2DF1yrq1Hf+DuRcA0FmUkNFJpRycRgpfa13lWv3HNOzaFHak2XhHM86sWjBQwfrZaq4FmVoVVaS/B205+Fa8pmsnQNhORYLSKZPC0pLB036UpKw+6ZjY+sI8ye+tfEfOusrpFhl1Lg1EGA2V53fDKYx7B/WF8QqD3PgFGFvWt2aGhjb8MUowKaM2r3Kc2t9MNAYVCMZGl3S0d06LskEqsC0+jmVj6lnbjJAkPLPOBG8N7nOffTnHm+f7i80UI1OlkEM2jyJXi7dSE2np4rVs8cbYPylDFA3I8EGD0K+X6RXl4+bDDvZraWr0J0prMq4cDYwyzjUAyqQqtcFNrRDy+KhdlGx8peeuxVogkShArU3NZfXS1SfQu1OzYXfKuWa2aBVVpQBs7VqxHnKsyUYOnTqtv4VZt72+gLn/SI5NagB8NIxmSTWzjjuxSIdMhewSB0ugNLXk9XWlxzhEvCaMOT5lSG3a3kk8Cq1J8EocMnvbJ9uE4BUbnCC1CnofQNoSvbMss+txdv2kkWICxJIizdwG/3YAYgWk5kKlsGXQtSQek4aNDrKQRUkm/Ug1cxXNCSYKlPUiLNtAW+ytM6+dtXe9joe8PykbqxaHDf5W0iEO8RU8AwCs+Mt2soAqBJ1GhXVrrgSu0XbfH73Dv99+j20zgIJt7beWc9S3ZiNubppjdUVyu2ZwN6I5WmVW+Ce9tpqEz4jlrMlIy6j4ciamR4maNOSS8zbXI4loPo/o0UVFHbB3lwkaW+LrQQQdZJZm5w/U3CsusVyivKhQ8qRjJYEcQlNlfQ+H52hy4CQ5mTqeXRfdpgdoEpLvDocOVf63RO3Du/SY/QckXQxutHZzYNKXwj//Tke5xbQKrm4XcopfKVeBz17mmQ6zoJlMP8DScSDY24UlIuxXlEhu1JLFL90bXq0p6K+dn7ypZ9YiYJB4cE3Wf6u1Dybn4BQwQh+WYAf1WYwOFW8MAf4XLa6hej27sWjWqxQTmvLFHBq+s510N2u9aD9Oyb/HXig7KZyUHXjUE7JBC1ZoMh9TFhHlQ18dgIyGNRMlY130FbGBqz8qdsns/x+kQRO+yeHYeVktTQcchV74G4A87cOE8LD312XW1wA/DSL19amGwT1+X1eTbJ0AJt8c2B7OMH33vOvNEqLTym6AerBOuntjzs6XRTnnYZRj8V0JBp1F1MTcgZIUfnomXMeuAiJIok+sqe+CwpOXvOAYoBLC"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 306,
+      "candidatesTokenCount": 72,
+      "totalTokenCount": 836,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 306
+        }
+      ],
+      "thoughtsTokenCount": 458,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "H6Bnas_sIp2F-8YPvs6c-QQ"
+  }
+}

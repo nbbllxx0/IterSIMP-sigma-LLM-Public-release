@@ -1,0 +1,105 @@
+{
+  "record": {
+    "model_key": "flash_lite_stable",
+    "model_id": "gemini-3.1-flash-lite",
+    "tier": "lite (non-preview)",
+    "weights": "hosted-stable",
+    "channel": "no_image",
+    "problem": "mbb_beam",
+    "repeat": 2,
+    "latency_s": 0.823,
+    "ground_truth": {
+      "cx": 2.9833333333333334,
+      "cy": 0.016666666666666666
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "response_id": "gZpnasqHGt2b_uMPvOqHkAY",
+    "usage": {
+      "promptTokenCount": 305,
+      "candidatesTokenCount": 66,
+      "totalTokenCount": 371,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 305
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.0,
+      "cy": 0.0,
+      "confidence": 0.95,
+      "reason": "In the standard MBB beam problem, the highest von Mises stress occurs at the bottom-left corner where the structure is pinned and experiences a singularity due to the point support."
+    },
+    "cx_clipped": 0.0,
+    "cy_clipped": 0.0,
+    "out_of_domain": false,
+    "err_norm": 0.9434275571317362,
+    "elem_index": 0,
+    "sigma_at_pred": 72.84861816615214,
+    "sigma_pct_rank": 14.497354497354497,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: mbb_beam\nDomain: Lx = 3.000, Ly = 1.000\nMesh: 90 x 30 bilinear plane-stress elements\nVolume fraction target: 0.350\nCompliance of the displayed state: 278.5148\nNumber of solid elements: 945\nMean von Mises stress over solid elements: 117.3192\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 0.0, \"cy\": 0.0, \"confidence\": 0.95, \"reason\": \"In the standard MBB beam problem, the highest von Mises stress occurs at the bottom-left corner where the structure is pinned and experiences a singularity due to the point support.\"}",
+              "thoughtSignature": "EjQKMgERTTIPAIgBKlE/6A9DdHU0y/z8D+t7qWP/IRO7D3qDj7UaCQdNp2uVvPr0w8fBCH/m"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 305,
+      "candidatesTokenCount": 66,
+      "totalTokenCount": 371,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 305
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "gZpnasqHGt2b_uMPvOqHkAY"
+  }
+}

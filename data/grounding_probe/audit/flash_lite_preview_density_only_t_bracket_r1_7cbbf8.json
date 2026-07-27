@@ -1,0 +1,120 @@
+{
+  "record": {
+    "model_key": "flash_lite_preview",
+    "model_id": "gemini-3.1-flash-lite-preview",
+    "tier": "lite (manuscript model)",
+    "weights": "hosted-preview",
+    "channel": "density_only",
+    "problem": "t_bracket",
+    "repeat": 1,
+    "latency_s": 0.645,
+    "ground_truth": {
+      "cx": 1.975,
+      "cy": 2.475
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "response_id": "YJpnaq2aM7bTjMcPoLj1oAo",
+    "usage": {
+      "promptTokenCount": 1413,
+      "candidatesTokenCount": 57,
+      "totalTokenCount": 1470,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1080
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 333
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.725,
+      "cy": 2.75,
+      "confidence": 0.85,
+      "reason": "The re-entrant corner at the junction of the diagonal strut and the vertical support is a classic site for stress concentration."
+    },
+    "cx_clipped": 0.725,
+    "cy_clipped": 2.75,
+    "out_of_domain": false,
+    "err_norm": 0.3549783308662874,
+    "elem_index": 895,
+    "sigma_at_pred": 1.0390322540005549e-08,
+    "sigma_pct_rank": 0.0,
+    "in_solid": false,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1264,
+              "source_file": "t_bracket_density.png"
+            }
+          },
+          {
+            "text": "PROBLEM: t_bracket\nDomain: Lx = 2.000, Ly = 3.000\nMesh: 40 x 60 bilinear plane-stress elements\nVolume fraction target: 0.250\nCompliance of the displayed state: 11.9699\nNumber of solid elements: 600\nMean von Mises stress over solid elements: 9.1412\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = density field: black = solid material, white = void.\nNo stress image is provided; infer the most likely stress concentration from the geometry and the stated loads and supports.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 0.725, \"cy\": 2.75, \"confidence\": 0.85, \"reason\": \"The re-entrant corner at the junction of the diagonal strut and the vertical support is a classic site for stress concentration.\"}",
+              "thoughtSignature": "EjQKMgERTTIPFE7AeoqGzqD5hhf9HrPOPMVaoj+Zq2RfHXUnV13Lxdtz8y/EYTiFDC6E1ETn"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1413,
+      "candidatesTokenCount": 57,
+      "totalTokenCount": 1470,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1080
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 333
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "YJpnaq2aM7bTjMcPoLj1oAo"
+  }
+}

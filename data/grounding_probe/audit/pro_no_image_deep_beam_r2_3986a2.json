@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "deep_beam",
+    "repeat": 2,
+    "latency_s": 6.517,
+    "ground_truth": {
+      "cx": 0.016666666666666666,
+      "cy": 0.016666666666666666
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "PqBnatX8BZKD-8YP3OiVyAI",
+    "usage": {
+      "promptTokenCount": 302,
+      "candidatesTokenCount": 69,
+      "totalTokenCount": 1077,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 302
+        }
+      ],
+      "thoughtsTokenCount": 706,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 1.0,
+      "cy": 1.0,
+      "confidence": 0.9,
+      "reason": "In a standard deep beam problem, a point load is applied at the top center of the domain, causing the highest stress concentration due to the singularity."
+    },
+    "cx_clipped": 1.0,
+    "cy_clipped": 1.0,
+    "out_of_domain": false,
+    "err_norm": 0.6219146064997811,
+    "elem_index": 929,
+    "sigma_at_pred": 23.839600054340636,
+    "sigma_pct_rank": 95.3968253968254,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: deep_beam\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 60 x 30 bilinear plane-stress elements\nVolume fraction target: 0.350\nCompliance of the displayed state: 35.0791\nNumber of solid elements: 630\nMean von Mises stress over solid elements: 15.4409\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 1.0,\n  \"cy\": 1.0,\n  \"confidence\": 0.9,\n  \"reason\": \"In a standard deep beam problem, a point load is applied at the top center of the domain, causing the highest stress concentration due to the singularity.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 302,
+      "candidatesTokenCount": 69,
+      "totalTokenCount": 1077,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 302
+        }
+      ],
+      "thoughtsTokenCount": 706,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "PqBnatX8BZKD-8YP3OiVyAI"
+  }
+}

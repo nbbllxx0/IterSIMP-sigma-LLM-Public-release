@@ -1,0 +1,129 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "dual",
+    "problem": "mbb_beam",
+    "repeat": 1,
+    "latency_s": 7.273,
+    "ground_truth": {
+      "cx": 2.9833333333333334,
+      "cy": 0.016666666666666666
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "eJ5naqLHIOG-_uMPlbHD-QE",
+    "usage": {
+      "promptTokenCount": 2536,
+      "candidatesTokenCount": 76,
+      "totalTokenCount": 3450,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 370
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 2166
+        }
+      ],
+      "thoughtsTokenCount": 838,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 2.983,
+      "cy": 0.017,
+      "confidence": 0.95,
+      "reason": "The highest von Mises stress (dark red) is located at the bottom right corner of the domain, where the rightmost diagonal member meets the bottom boundary."
+    },
+    "cx_clipped": 2.983,
+    "cy_clipped": 0.017,
+    "out_of_domain": false,
+    "err_norm": 0.0001490711984999781,
+    "elem_index": 2670,
+    "sigma_at_pred": 265.24809260634817,
+    "sigma_pct_rank": 99.89417989417989,
+    "in_solid": true,
+    "hit_top1": true,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1140,
+              "source_file": "mbb_beam_density.png"
+            }
+          },
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 4436,
+              "source_file": "mbb_beam_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: mbb_beam\nDomain: Lx = 3.000, Ly = 1.000\nMesh: 90 x 30 bilinear plane-stress elements\nVolume fraction target: 0.350\nCompliance of the displayed state: 278.5148\nNumber of solid elements: 945\nMean von Mises stress over solid elements: 117.3192\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given TWO images of the same domain, pixel-registered to each other.\n  IMAGE 1 = density field: black = solid material, white = void.\n  IMAGE 2 = von Mises stress field: blue = low stress, red = high stress, white = void.\nUse the stress image to find the red hotspot and the density image to confirm it lies in solid material.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 2.983,\n  \"cy\": 0.017,\n  \"confidence\": 0.95,\n  \"reason\": \"The highest von Mises stress (dark red) is located at the bottom right corner of the domain, where the rightmost diagonal member meets the bottom boundary.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 2536,
+      "candidatesTokenCount": 76,
+      "totalTokenCount": 3450,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 370
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 2166
+        }
+      ],
+      "thoughtsTokenCount": 838,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "eJ5naqLHIOG-_uMPlbHD-QE"
+  }
+}

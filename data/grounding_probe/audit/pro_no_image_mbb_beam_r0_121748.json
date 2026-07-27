@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "mbb_beam",
+    "repeat": 0,
+    "latency_s": 5.842,
+    "ground_truth": {
+      "cx": 2.9833333333333334,
+      "cy": 0.016666666666666666
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "VqBnaombPKODmtkP6u-0yQo",
+    "usage": {
+      "promptTokenCount": 305,
+      "candidatesTokenCount": 68,
+      "totalTokenCount": 844,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 305
+        }
+      ],
+      "thoughtsTokenCount": 471,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.0,
+      "cy": 1.0,
+      "confidence": 0.9,
+      "reason": "In the standard half-symmetry MBB beam, the highest von Mises stress typically occurs at the point load applied at the top left corner."
+    },
+    "cx_clipped": 0.0,
+    "cy_clipped": 1.0,
+    "out_of_domain": false,
+    "err_norm": 0.9933389261587516,
+    "elem_index": 29,
+    "sigma_at_pred": 184.6459791444468,
+    "sigma_pct_rank": 95.02645502645503,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: mbb_beam\nDomain: Lx = 3.000, Ly = 1.000\nMesh: 90 x 30 bilinear plane-stress elements\nVolume fraction target: 0.350\nCompliance of the displayed state: 278.5148\nNumber of solid elements: 945\nMean von Mises stress over solid elements: 117.3192\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 0.0,\n  \"cy\": 1.0,\n  \"confidence\": 0.9,\n  \"reason\": \"In the standard half-symmetry MBB beam, the highest von Mises stress typically occurs at the point load applied at the top left corner.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 305,
+      "candidatesTokenCount": 68,
+      "totalTokenCount": 844,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 305
+        }
+      ],
+      "thoughtsTokenCount": 471,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "VqBnaombPKODmtkP6u-0yQo"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "bridge_with_hole",
+    "repeat": 1,
+    "latency_s": 9.145,
+    "ground_truth": {
+      "cx": 1.475,
+      "cy": 0.9750000000000001
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "JKBnasqpF4rRjMcPy7SbsAw",
+    "usage": {
+      "promptTokenCount": 306,
+      "candidatesTokenCount": 73,
+      "totalTokenCount": 1226,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 306
+        }
+      ],
+      "thoughtsTokenCount": 847,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 2.0,
+      "cy": 1.0,
+      "confidence": 0.6,
+      "reason": "In a standard bridge problem with a central hole, the highest stress concentration typically occurs at the point of load application, which is usually at the top center of the domain."
+    },
+    "cx_clipped": 2.0,
+    "cy_clipped": 1.0,
+    "out_of_domain": false,
+    "err_norm": 0.12747548783981957,
+    "elem_index": 819,
+    "sigma_at_pred": 236.92415568087475,
+    "sigma_pct_rank": 36.0,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: bridge_with_hole\nDomain: Lx = 4.000, Ly = 1.000\nMesh: 80 x 20 bilinear plane-stress elements\nVolume fraction target: 0.250\nCompliance of the displayed state: 993.5207\nNumber of solid elements: 400\nMean von Mises stress over solid elements: 423.1730\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 2.0,\n  \"cy\": 1.0,\n  \"confidence\": 0.6,\n  \"reason\": \"In a standard bridge problem with a central hole, the highest stress concentration typically occurs at the point of load application, which is usually at the top center of the domain.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 306,
+      "candidatesTokenCount": 73,
+      "totalTokenCount": 1226,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 306
+        }
+      ],
+      "thoughtsTokenCount": 847,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "JKBnasqpF4rRjMcPy7SbsAw"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "record": {
+    "model_key": "flash_lite_stable",
+    "model_id": "gemini-3.1-flash-lite",
+    "tier": "lite (non-preview)",
+    "weights": "hosted-stable",
+    "channel": "stress_only",
+    "problem": "portal_frame",
+    "repeat": 1,
+    "latency_s": 0.825,
+    "ground_truth": {
+      "cx": 0.025,
+      "cy": 0.025
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "response_id": "dJpnapmQNaHSjMcP67P7oAk",
+    "usage": {
+      "promptTokenCount": 1399,
+      "candidatesTokenCount": 45,
+      "totalTokenCount": 1444,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1080
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 319
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.05,
+      "cy": 0.05,
+      "confidence": 0.9,
+      "reason": "The highest stress concentration is located at the bottom-left support corner."
+    },
+    "cx_clipped": 0.05,
+    "cy_clipped": 0.05,
+    "out_of_domain": false,
+    "err_norm": 0.009805806756909204,
+    "elem_index": 41,
+    "sigma_at_pred": 32.51373023015372,
+    "sigma_pct_rank": 71.40151515151516,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 3368,
+              "source_file": "portal_frame_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: portal_frame\nDomain: Lx = 3.000, Ly = 2.000\nMesh: 60 x 40 bilinear plane-stress elements\nVolume fraction target: 0.220\nCompliance of the displayed state: 98.5666\nNumber of solid elements: 528\nMean von Mises stress over solid elements: 25.3746\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 0.05, \"cy\": 0.05, \"confidence\": 0.9, \"reason\": \"The highest stress concentration is located at the bottom-left support corner.\"}",
+              "thoughtSignature": "EjQKMgERTTIPisZAiqtEOnW/RBukxXM0xLW0NYD+PPCUGZhwvB8EBOtDPjOGs+6OfvLRK6WG"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1399,
+      "candidatesTokenCount": 45,
+      "totalTokenCount": 1444,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1080
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 319
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "dJpnapmQNaHSjMcP67P7oAk"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "michell_truss",
+    "repeat": 2,
+    "latency_s": 5.935,
+    "ground_truth": {
+      "cx": 3.975,
+      "cy": 0.025
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "aaBnat2zEbuUmtkP0fSh2Qc",
+    "usage": {
+      "promptTokenCount": 305,
+      "candidatesTokenCount": 70,
+      "totalTokenCount": 919,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 305
+        }
+      ],
+      "thoughtsTokenCount": 544,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 2.0,
+      "cy": 0.0,
+      "confidence": 0.85,
+      "reason": "In a standard Michell truss problem, the highest stress concentration occurs at the point load application, typically located at the bottom center of the domain."
+    },
+    "cx_clipped": 2.0,
+    "cy_clipped": 0.0,
+    "out_of_domain": false,
+    "err_norm": 0.441658804961477,
+    "elem_index": 1600,
+    "sigma_at_pred": 33.45700081570831,
+    "sigma_pct_rank": 63.33333333333333,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: michell_truss\nDomain: Lx = 4.000, Ly = 2.000\nMesh: 80 x 40 bilinear plane-stress elements\nVolume fraction target: 0.150\nCompliance of the displayed state: 38.3850\nNumber of solid elements: 480\nMean von Mises stress over solid elements: 30.1567\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 2.0,\n  \"cy\": 0.0,\n  \"confidence\": 0.85,\n  \"reason\": \"In a standard Michell truss problem, the highest stress concentration occurs at the point load application, typically located at the bottom center of the domain.\"\n}\n",
+              "thoughtSignature": "ErIPCq8PARFNMg/hUhxy8wQCMnLDVDkbE6eV+hl7gQadu6Ji1ukXdxz0kq3x/uY1T34C3PmA4DccwPj6WVAcNx08ivC8br7d0ZhCPhEjQMUJPkglYFGH+P9vmGIxSz9ed2dtx46AUi2lCOhoheKXTKwZyXcqPg7HiVPKXaioPR+ghx5Jh64woOoAU7aXgYPI1Sh1dZqvMSI8y39TYoL5zi5nlTnSMSL8Ng4CeFGdcwSd4TzmaFPT94Mey+1562VxKssVyEhz3MXWwzi5+dxxuc/rJg7+7wX7HVYDTrwAh76p2a+PKLDlu3ymvuONXUDYyLteUfV0de8MqA2TrLEIWyA14L/f347wvAydKqKy7+56plIm3bQePoSsj6YC91pKoijzzA9OJ9mQHSjOSe6qb+q4GY+eTiHTMrAD5LRatG5L14I8EYIrCPOjIthkSjHMYxTYkoCFekKnAQS4jmhPvSkrO17s52LY7BgGXiDv8y30b3k4cUms25OaCW5WBI09gSQ/LVrM4Do1v9+9JidenhrGsrouETO0Qzx/jJDMbzfkm7chs0+jmhj3p4QxM4h2uHWeg8mDyDISjfTfrIoU+RF5qTisLYdXP3K6pk/US3u/Ojb8V0JSawkzqlakQQkyzidKizqPuBbTRWMtvFZaZhLKTkbL++Q+DK7oeYQQfolZBw6PE+ZF6SooLCCY5WaVbso1YmmqKqdxI783IhztolCG0OsqIeKKTzTI1PA2H0ZeHq5dnkHQIhvEnhS9X5Ubzzd7DMqplw/OLfMp8CLaRcVwDVvQ5YM0vWQp+UVp4vkiC744NtNl++6wG1cua6/QGeMIw1Rrrfp+0+E0M5rK3UllwQlKChtSQ16XoEjsyI3wGHN9nEiJgho/qGRV7lUsen4/8Yqq7aJQadCl8pWaBKnFHsNKhNBxnUjPq3cRc4n6pM2RltEd5h8Eg88QD75qMHD7iYpKhDfg6Qj+EX9mlNMBuhnLGbpLIWaF0RmcG+6OEdni/9XcStiidZsrKViS+8avRPmEq/HDz065bj3qxLWJ4y8LCr6llxQLrMgwIWB5bC4HD98uWHtRTWmuopZuBUk7ImiOP6kTwQa0CjkGbhyUPhZvBY8RvHLwNRg7t55tlQmXpIICM+VBEBq04VF0AKHMe9LxVE4GP4pszuMA96//r5zgCl1UUdFCmepMwRNunGgDClosnKY7qigRY/s4J18UZRPtxzIkDK8qI8dcjywgnwT0ZvMjHPTa6XN5E6GWVUP1rMcpwPPTDLVEmnLtpnGpV/ZZrsqGTZIsuAt+o2wgk3JnjA5uFUe+4mzrbWCoE7otzZK+crNgaP5PuOLzcN0G8GaDZZfvaDX4ou1z+5PvMET4XInirDim4ItRsQT7fRkEukn4JD2aaZf50jmx3jrdTTUzQpTvl+e47a8xmZa8c+b6a2T+p+XVsF2z/zHzgUMaTZ/pbYzhQZjmkF4hCP3mVaaEy2VN53Uf5u/gSck2ZEmSVTBkP80s4QZNCHhmpj6Ad+f+9S8mUvKqixBXHzJ0Y5Avmz1KRNZE5029hGO/fxpjNYP0sDzBhG9qUrudRTe/qiD1Z0v5osjVASyr2VU3hydyjhAUdbzJg06Oo7OLZ5hMsscUhq2EUcMN0yydje5TBnMljf6MSuwe6aNHcwCGn3xAAl3VCZwxNUAVsAN6zm4hGTNA98EeJaclAqv/JchyqyfJE1m4UHf0YamcA0xyj1EGJ7lSjPRD/5TRQp/VE+LyEDBNwpNHLC4OO4U8gJlajdiEImUkfeMSzi/FlpgPexuKIJ+Kcrw9kRQtIXpnANA+0AqF1UZ1XlpADRp0PIjZ6rztzquNLCVl0/iia/wRqVj0S0WNQC/dsRG3QWP44GCR9tl8Mvq9naiNsdcFqkhA2bml1n+WjfbS+Nl0YAEC5BjizUqgqvCHEAQed/4pUt99wVHDe0foo+RFcG7OOvP2IsqvejRs+VLHs+QYsAM3NifTHgS4PNidpD3fWBEE2KgeN/qa3MD2xQqTUBmCyd3vQ2f3DOAelvJzaoXqMThZNdB5Tx+msAGZbD9h1XwpuurX+/TmqyznKL+SkLWmt50vbOgPTPYw12D/jufgTowPFFBLEJYFrcvOzPCcI6cnbyYofj6JxjP2hnIMl7gHx42XBplLxDLWxnkQZ0uYtcya+QaECFP5WnW3hJ3yUnam67tu7FQPbe7WvGTyGLg1aiAd89iJr4NkgnC5JfzFPZuF1/I9GBeYH3ALi9UYUYBjmHmY57sriQ/FcqkGaKJPmzoSW6tteAQsr4sZPecD6KUvBdYEsKjXL+vJw3WVfEev0LIMLgFgvk1uvTR08jXV3ui7zTVrOnI95OUWZjNmGchH2vvR6H4bS0SMpKh8tMfwH+CJ94OnYaM6rUPQgOMEFYNVBjFdw7BtILBgUsW/UMoYKPiXbDG8wPc3/RkC7T6Rs6LpJrcy0MSrxHWt/zp75aMSjq9ceRkxL3VVSH3wpM2ec0vvP0EE/s3rCii9i8+rlsUaqiIEeNQ9NWrOPqIekIAECVGnXJ6Mois97oFjZ9m1XhbUT+FWQOsE5lNmAyLlcE277iRGGV09ci77RlZmRqd38SqmZ+vuARvg/g7r2V2NwqY="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 305,
+      "candidatesTokenCount": 70,
+      "totalTokenCount": 919,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 305
+        }
+      ],
+      "thoughtsTokenCount": 544,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "aaBnat2zEbuUmtkP0fSh2Qc"
+  }
+}

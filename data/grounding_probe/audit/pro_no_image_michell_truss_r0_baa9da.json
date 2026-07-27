@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "michell_truss",
+    "repeat": 0,
+    "latency_s": 5.906,
+    "ground_truth": {
+      "cx": 3.975,
+      "cy": 0.025
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "Z6Bnav3kAcjrz7IPufzk4Ak",
+    "usage": {
+      "promptTokenCount": 305,
+      "candidatesTokenCount": 69,
+      "totalTokenCount": 887,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 305
+        }
+      ],
+      "thoughtsTokenCount": 513,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 2.0,
+      "cy": 0.0,
+      "confidence": 0.85,
+      "reason": "In a standard Michell truss problem, the highest stress concentration occurs at the point load application, typically located at the bottom center of the domain."
+    },
+    "cx_clipped": 2.0,
+    "cy_clipped": 0.0,
+    "out_of_domain": false,
+    "err_norm": 0.441658804961477,
+    "elem_index": 1600,
+    "sigma_at_pred": 33.45700081570831,
+    "sigma_pct_rank": 63.33333333333333,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: michell_truss\nDomain: Lx = 4.000, Ly = 2.000\nMesh: 80 x 40 bilinear plane-stress elements\nVolume fraction target: 0.150\nCompliance of the displayed state: 38.3850\nNumber of solid elements: 480\nMean von Mises stress over solid elements: 30.1567\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 2.0,\n  \"cy\": 0.0,\n  \"confidence\": 0.85,\n  \"reason\": \"In a standard Michell truss problem, the highest stress concentration occurs at the point load application, typically located at the bottom center of the domain.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 305,
+      "candidatesTokenCount": 69,
+      "totalTokenCount": 887,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 305
+        }
+      ],
+      "thoughtsTokenCount": 513,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "Z6Bnav3kAcjrz7IPufzk4Ak"
+  }
+}

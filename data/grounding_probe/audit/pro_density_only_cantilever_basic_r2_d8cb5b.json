@@ -1,0 +1,122 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "density_only",
+    "problem": "cantilever_basic",
+    "repeat": 2,
+    "latency_s": 10.221,
+    "ground_truth": {
+      "cx": 1.9833333333333334,
+      "cy": 0.5166666666666666
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "Y59nas-HBZ2F-8YPvs6c-QQ",
+    "usage": {
+      "promptTokenCount": 1415,
+      "candidatesTokenCount": 76,
+      "totalTokenCount": 2399,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 334
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1081
+        }
+      ],
+      "thoughtsTokenCount": 908,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.0,
+      "cy": 1.0,
+      "confidence": 0.9,
+      "reason": "In a basic cantilever with a tip load, the maximum bending moment and highest von Mises stress occur at the extreme fibers of the fixed support (top or bottom corners)."
+    },
+    "cx_clipped": 0.0,
+    "cy_clipped": 1.0,
+    "out_of_domain": false,
+    "err_norm": 0.912931785208755,
+    "elem_index": 29,
+    "sigma_at_pred": 69.2068218263433,
+    "sigma_pct_rank": 99.04761904761905,
+    "in_solid": true,
+    "hit_top1": true,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1140,
+              "source_file": "cantilever_basic_density.png"
+            }
+          },
+          {
+            "text": "PROBLEM: cantilever_basic\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 60 x 30 bilinear plane-stress elements\nVolume fraction target: 0.350\nCompliance of the displayed state: 94.7501\nNumber of solid elements: 630\nMean von Mises stress over solid elements: 36.8059\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = density field: black = solid material, white = void.\nNo stress image is provided; infer the most likely stress concentration from the geometry and the stated loads and supports.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 0.0,\n  \"cy\": 1.0,\n  \"confidence\": 0.9,\n  \"reason\": \"In a basic cantilever with a tip load, the maximum bending moment and highest von Mises stress occur at the extreme fibers of the fixed support (top or bottom corners).\"\n}\n}\n",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1415,
+      "candidatesTokenCount": 76,
+      "totalTokenCount": 2399,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 334
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1081
+        }
+      ],
+      "thoughtsTokenCount": 908,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "Y59nas-HBZ2F-8YPvs6c-QQ"
+  }
+}

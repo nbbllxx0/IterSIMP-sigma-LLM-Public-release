@@ -1,0 +1,122 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "stress_only",
+    "problem": "cantilever_two_holes",
+    "repeat": 1,
+    "latency_s": 13.422,
+    "ground_truth": {
+      "cx": 1.3125,
+      "cy": 0.3375
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "wJ5nat2kH-6h1MkPrZbRyQs",
+    "usage": {
+      "promptTokenCount": 1403,
+      "candidatesTokenCount": 76,
+      "totalTokenCount": 2807,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1081
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 322
+        }
+      ],
+      "thoughtsTokenCount": 1328,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 1.3125,
+      "cy": 0.3375,
+      "confidence": 0.9,
+      "reason": "The highest stress is indicated by the dark red pixels located on the thin diagonal struts on the right; one of these symmetric peaks is on the lower strut."
+    },
+    "cx_clipped": 1.3125,
+    "cy_clipped": 0.3375,
+    "out_of_domain": false,
+    "err_norm": 0.0,
+    "elem_index": 2093,
+    "sigma_at_pred": 1213.854020300068,
+    "sigma_pct_rank": 99.875,
+    "in_solid": true,
+    "hit_top1": true,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 3196,
+              "source_file": "cantilever_two_holes_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: cantilever_two_holes\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 80 x 40 bilinear plane-stress elements\nVolume fraction target: 0.250\nCompliance of the displayed state: 136.8255\nNumber of solid elements: 800\nMean von Mises stress over solid elements: 58.4461\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 1.3125,\n  \"cy\": 0.3375,\n  \"confidence\": 0.9,\n  \"reason\": \"The highest stress is indicated by the dark red pixels located on the thin diagonal struts on the right; one of these symmetric peaks is on the lower strut.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1403,
+      "candidatesTokenCount": 76,
+      "totalTokenCount": 2807,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1081
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 322
+        }
+      ],
+      "thoughtsTokenCount": 1328,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "wJ5nat2kH-6h1MkPrZbRyQs"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "no_image",
+    "problem": "mbb_beam",
+    "repeat": 2,
+    "latency_s": 5.956,
+    "ground_truth": {
+      "cx": 2.9833333333333334,
+      "cy": 0.016666666666666666
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "ZKBnap7jNsXajMcP69zf2Ag",
+    "usage": {
+      "promptTokenCount": 305,
+      "candidatesTokenCount": 65,
+      "totalTokenCount": 884,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 305
+        }
+      ],
+      "thoughtsTokenCount": 514,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.0,
+      "cy": 1.0,
+      "confidence": 0.9,
+      "reason": "In a standard half-MBB beam, the highest stress concentration typically occurs at the point load application at the top left corner."
+    },
+    "cx_clipped": 0.0,
+    "cy_clipped": 1.0,
+    "out_of_domain": false,
+    "err_norm": 0.9933389261587516,
+    "elem_index": 29,
+    "sigma_at_pred": 184.6459791444468,
+    "sigma_pct_rank": 95.02645502645503,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: mbb_beam\nDomain: Lx = 3.000, Ly = 1.000\nMesh: 90 x 30 bilinear plane-stress elements\nVolume fraction target: 0.350\nCompliance of the displayed state: 278.5148\nNumber of solid elements: 945\nMean von Mises stress over solid elements: 117.3192\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 0.0,\n  \"cy\": 1.0,\n  \"confidence\": 0.9,\n  \"reason\": \"In a standard half-MBB beam, the highest stress concentration typically occurs at the point load application at the top left corner.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 305,
+      "candidatesTokenCount": 65,
+      "totalTokenCount": 884,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 305
+        }
+      ],
+      "thoughtsTokenCount": 514,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "ZKBnap7jNsXajMcP69zf2Ag"
+  }
+}

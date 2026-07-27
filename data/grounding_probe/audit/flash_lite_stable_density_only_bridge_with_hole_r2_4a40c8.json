@@ -1,0 +1,120 @@
+{
+  "record": {
+    "model_key": "flash_lite_stable",
+    "model_id": "gemini-3.1-flash-lite",
+    "tier": "lite (non-preview)",
+    "weights": "hosted-stable",
+    "channel": "density_only",
+    "problem": "bridge_with_hole",
+    "repeat": 2,
+    "latency_s": 0.838,
+    "ground_truth": {
+      "cx": 1.475,
+      "cy": 0.9750000000000001
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "response_id": "d5pnav2nB9PUjMcPn_iomAk",
+    "usage": {
+      "promptTokenCount": 1394,
+      "candidatesTokenCount": 75,
+      "totalTokenCount": 1469,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1056
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 338
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.5,
+      "cy": 0.85,
+      "confidence": 0.85,
+      "reason": "The structure is a bridge supported at the bottom corners with a load applied at the top center. The highest stress concentration is expected at the re-entrant corner or the narrowest neck of the top chord near the center."
+    },
+    "cx_clipped": 0.5,
+    "cy_clipped": 0.85,
+    "out_of_domain": false,
+    "err_norm": 0.23840770812647324,
+    "elem_index": 217,
+    "sigma_at_pred": 434.8024126229759,
+    "sigma_pct_rank": 55.75,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 756,
+              "source_file": "bridge_with_hole_density.png"
+            }
+          },
+          {
+            "text": "PROBLEM: bridge_with_hole\nDomain: Lx = 4.000, Ly = 1.000\nMesh: 80 x 20 bilinear plane-stress elements\nVolume fraction target: 0.250\nCompliance of the displayed state: 993.5207\nNumber of solid elements: 400\nMean von Mises stress over solid elements: 423.1730\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = density field: black = solid material, white = void.\nNo stress image is provided; infer the most likely stress concentration from the geometry and the stated loads and supports.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 0.5, \"cy\": 0.85, \"confidence\": 0.85, \"reason\": \"The structure is a bridge supported at the bottom corners with a load applied at the top center. The highest stress concentration is expected at the re-entrant corner or the narrowest neck of the top chord near the center.\"}",
+              "thoughtSignature": "EjQKMgERTTIPOfV5mcBnQ2vwCXOff8GqvQD3JxQuwpDyWOAclOd9u5uhcy0Z5PrOoAEsDGwL"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1394,
+      "candidatesTokenCount": 75,
+      "totalTokenCount": 1469,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1056
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 338
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "d5pnav2nB9PUjMcPn_iomAk"
+  }
+}

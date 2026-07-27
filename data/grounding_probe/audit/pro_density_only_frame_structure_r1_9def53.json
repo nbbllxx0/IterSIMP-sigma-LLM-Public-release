@@ -1,0 +1,122 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "density_only",
+    "problem": "frame_structure",
+    "repeat": 1,
+    "latency_s": 9.617,
+    "ground_truth": {
+      "cx": 0.9833333333333333,
+      "cy": 1.9833333333333334
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "rZ9naoyeNfua_uMPluCdqQc",
+    "usage": {
+      "promptTokenCount": 1422,
+      "candidatesTokenCount": 68,
+      "totalTokenCount": 2299,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1089
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 333
+        }
+      ],
+      "thoughtsTokenCount": 809,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.4,
+      "cy": 1.6,
+      "confidence": 0.9,
+      "reason": "The sharp re-entrant inner corners where the vertical legs meet the horizontal top member are classic locations for high stress concentrations in a portal frame structure."
+    },
+    "cx_clipped": 0.4,
+    "cy_clipped": 1.6,
+    "out_of_domain": false,
+    "err_norm": 0.24678488158268072,
+    "elem_index": 768,
+    "sigma_at_pred": 14.243342970060914,
+    "sigma_pct_rank": 96.08585858585859,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1272,
+              "source_file": "frame_structure_density.png"
+            }
+          },
+          {
+            "text": "PROBLEM: frame_structure\nDomain: Lx = 2.000, Ly = 2.000\nMesh: 60 x 60 bilinear plane-stress elements\nVolume fraction target: 0.220\nCompliance of the displayed state: 18.1992\nNumber of solid elements: 792\nMean von Mises stress over solid elements: 8.3524\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = density field: black = solid material, white = void.\nNo stress image is provided; infer the most likely stress concentration from the geometry and the stated loads and supports.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 0.4,\n  \"cy\": 1.6,\n  \"confidence\": 0.9,\n  \"reason\": \"The sharp re-entrant inner corners where the vertical legs meet the horizontal top member are classic locations for high stress concentrations in a portal frame structure.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1422,
+      "candidatesTokenCount": 68,
+      "totalTokenCount": 2299,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1089
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 333
+        }
+      ],
+      "thoughtsTokenCount": 809,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "rZ9naoyeNfua_uMPluCdqQc"
+  }
+}

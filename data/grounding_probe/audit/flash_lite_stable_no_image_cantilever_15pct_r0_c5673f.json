@@ -1,0 +1,105 @@
+{
+  "record": {
+    "model_key": "flash_lite_stable",
+    "model_id": "gemini-3.1-flash-lite",
+    "tier": "lite (non-preview)",
+    "weights": "hosted-stable",
+    "channel": "no_image",
+    "problem": "cantilever_15pct",
+    "repeat": 0,
+    "latency_s": 0.976,
+    "ground_truth": {
+      "cx": 0.7833333333333333,
+      "cy": 0.9833333333333333
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "response_id": "fZpnao74O5yQ-8YP19yngAU",
+    "usage": {
+      "promptTokenCount": 309,
+      "candidatesTokenCount": 67,
+      "totalTokenCount": 376,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 309
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.033,
+      "cy": 0.5,
+      "confidence": 0.95,
+      "reason": "In a standard cantilever beam fixed at the left edge, the highest von Mises stress occurs at the top or bottom corner of the fixed support due to the bending moment singularity."
+    },
+    "cx_clipped": 0.033,
+    "cy_clipped": 0.5,
+    "out_of_domain": false,
+    "err_norm": 0.39915190647727644,
+    "elem_index": 15,
+    "sigma_at_pred": 3.410129312285285e-06,
+    "sigma_pct_rank": 0.0,
+    "in_solid": false,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: cantilever_15pct\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 60 x 30 bilinear plane-stress elements\nVolume fraction target: 0.120\nCompliance of the displayed state: 11903.2198\nNumber of solid elements: 216\nMean von Mises stress over solid elements: 2451.4911\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"cx\": 0.033, \"cy\": 0.5, \"confidence\": 0.95, \"reason\": \"In a standard cantilever beam fixed at the left edge, the highest von Mises stress occurs at the top or bottom corner of the fixed support due to the bending moment singularity.\"}",
+              "thoughtSignature": "EjQKMgERTTIPSPphxUkfsUgiwOuo02BLtNzgFcSPoo4CcmwqOkjWE5pxTiUxblg2ts0ztqRh"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 309,
+      "candidatesTokenCount": 67,
+      "totalTokenCount": 376,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 309
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-flash-lite",
+    "responseId": "fZpnao74O5yQ-8YP19yngAU"
+  }
+}

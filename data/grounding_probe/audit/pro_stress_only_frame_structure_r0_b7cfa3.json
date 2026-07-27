@@ -1,0 +1,106 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "stress_only",
+    "problem": "frame_structure",
+    "repeat": 0,
+    "latency_s": 5.709,
+    "ground_truth": {
+      "cx": 0.9833333333333333,
+      "cy": 1.9833333333333334
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "z55naq2qMYqojMcPuvzaiQ0",
+    "usage": {
+      "promptTokenCount": 1407,
+      "candidatesTokenCount": 63,
+      "totalTokenCount": 1902,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1089
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 318
+        }
+      ],
+      "thoughtsTokenCount": 432,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": false,
+    "error": "JSON decode: Expecting ',' delimiter: line 5 column 114 (char 167)",
+    "raw_text": "{\n  \"cx\": 1.000,\n  \"cy\": 2.000,\n  \"confidence\": 0.95,\n  \"reason\": \"The highest stress, indicated by the red color, is located at the top center of the arch structure.\""
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 3776,
+              "source_file": "frame_structure_stress.png"
+            }
+          },
+          {
+            "text": "PROBLEM: frame_structure\nDomain: Lx = 2.000, Ly = 2.000\nMesh: 60 x 60 bilinear plane-stress elements\nVolume fraction target: 0.220\nCompliance of the displayed state: 18.1992\nNumber of solid elements: 792\nMean von Mises stress over solid elements: 8.3524\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = von Mises stress field: blue = low stress, red = high stress, white = void.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 1.000,\n  \"cy\": 2.000,\n  \"confidence\": 0.95,\n  \"reason\": \"The highest stress, indicated by the red color, is located at the top center of the arch structure.\"",
+              "thoughtSignature": "Eq0KCqoKARFNMg8BxM1DINIvl46yy9ku/+0JOHOGAVJtLrIRHJ2hmXF02Wz9O2rXU0SCqsS4cSGu9SLGw/W3kyQ1feCxyC3wU8mGuWDS4Y4cgMmoElB30rBIDMZ9+k1dL1fEAJk1alP9t27KxQ/uC8QDM04WkIiEH14oCeRMbpYZY2cVO7DJg3S3EdfoC2IWQShdaSGM0rys4rhpwerhr5FTQU7iQBvwByzd3XACE79Tk3FK5euWoK6f+5JRCpP5edC9LcGApp6iHVCJPfqLuHRzxPUTN8V9r+ix9Ap6NGgWPqY8nYP+WZwvGYYcmb7dGltnkE/F3waYUoyKCN078UqNkoWU0X3HfUpetLiYYkTiUWq33hOC30dY8KHJixocDVD5847RU2LjDlOuZZWnHeIn/Zwyv8vjJGsCTdB3RaNWhCf4/qgJbdeerlP9FAv7/qULHkKCGrJdAD4O/RbwmSZxQH6S5ijSLx68ZZdHCWOxeJmCp0rOla44csEEF8FZZ7kBM9bNPNoRK+A0xXERnw0Hp02pW4/FxIFhHWqq2IYkhq40DdLMcrNr+Rop3IbrmJYqIF+T/ZJbh6oXnny+if31Bm/0RvCSNf3aUeYf+30VAf9czg96Tuf8+43cT9KV4fcwrEU7rS4Ks9XI1tPH/VZxa5rISjHpazOKKrw1yucW82qSrzXmRkHmBwzf3k/WKt6QTUuKc2mpe5Kvc47Q7wkFxg6OqfnKOj5DM0wYatx1BY/ZKr8r1/z40E9yxOqf0Ihaju/xXZsVs8tAGZ2D29BwGT48EhuHYmjy7iUNUJcGn8Uw1Q+Hdy5EVjRJhN1xg/iEaED7Ls2SEuK2OVpm3wqtX2l6bBHiIvU2aEsL65bQn4SA71V0aUgfe/sjSBvQ+QXtlT/xOGDLEnXcJCTkZpp/Mkizbxn1xs8ATCPDu8c0JA9Pxup/udFUUCQlLOtBfgDUAWNrjEB5TLy7aumsvB9B6sPp0YHbdxUI3a3yWgDO2bszJxGZNJCX3LYOV/uEEMUIaakT8kSHStAIJAWRQlr0e9WEczw9B/CIzxNDqWmbOrZF7uteK3sq3ii+B2r1XtPoo9l5V5kPEt6oY1kTElmciYcWnQtj3r/jyr3dk4udAAFgBYgCmvmxDUSjEGRTSdKF2XiC9pOnmv3HLML8vIPgUmt2cUy1vFMxNcgQucTu6pcx43N9TU+8xLms3SeOFMEWCLRqMyQNWPA0pu6cv+cv9rjmoMWyJxXDdAcsdViF1mGz/pVGwqFcjvmw4XJwMGxD6e7S/tW1RuOmzpagnws19mVIeWQ8KXIAEKsVy7qvFdf16NuP3Ov1CwxNC1oQA9P2buJ9zJKFBGXpsiwTUUIhJ670dVaFIhZpDxfb6g0lrlSW5vv4DRpM3UFk9zh8uc/MK/23mtdSdI3gC98IS+O/z6Q2ymqTPkcuM7Rf7QtYuYfWxdfsTvU+Py8qsW90++hJ4KhXR7z7UzevjS3rzfQI/M3sZ5Q0RvRwEpzjXp0g7ix1fLaOFnWZlULb2YGyBS/8QC9JWAdjdUdkRmO+QlfDkjZaUEAOsG4W8kvAiltL4jSRUmnKyfyeuvkhfv21oV2xh1eiIjyWpyEIZ78TGzZyz47xbRqMQaWaaLgLoxVfLQhgW1Koq582tlXAAWorpGyD66U8lfQ/2u+aijL/RlR11wjg+7ENujGz8qJ1DrurpVU+bQo4X3Uxrrqfj/UF6Q3PF7b02NpfJeBwN5GyJUD+LwnBV6IdKaUWZy4RAWM="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1407,
+      "candidatesTokenCount": 63,
+      "totalTokenCount": 1902,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1089
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 318
+        }
+      ],
+      "thoughtsTokenCount": 432,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "z55naq2qMYqojMcPuvzaiQ0"
+  }
+}

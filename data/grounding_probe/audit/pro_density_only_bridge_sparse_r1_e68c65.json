@@ -1,0 +1,122 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "density_only",
+    "problem": "bridge_sparse",
+    "repeat": 1,
+    "latency_s": 17.891,
+    "ground_truth": {
+      "cx": 0.275,
+      "cy": 0.9750000000000001
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "Dp9narL9OqWp1MkP2qXJ4Q8",
+    "usage": {
+      "promptTokenCount": 1394,
+      "candidatesTokenCount": 73,
+      "totalTokenCount": 3365,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1056
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 338
+        }
+      ],
+      "thoughtsTokenCount": 1898,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 1.2,
+      "cy": 0.9,
+      "confidence": 0.8,
+      "reason": "The highest stress is likely located at the sharp re-entrant corners where the diagonal members meet the top horizontal chord, due to the abrupt change in geometry and load path."
+    },
+    "cx_clipped": 1.2,
+    "cy_clipped": 0.9,
+    "out_of_domain": false,
+    "err_norm": 0.22508168451893715,
+    "elem_index": 478,
+    "sigma_at_pred": 3982.3535111010724,
+    "sigma_pct_rank": 95.28619528619528,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1612,
+              "source_file": "bridge_sparse_density.png"
+            }
+          },
+          {
+            "text": "PROBLEM: bridge_sparse\nDomain: Lx = 4.000, Ly = 1.000\nMesh: 80 x 20 bilinear plane-stress elements\nVolume fraction target: 0.180\nCompliance of the displayed state: 3437.4993\nNumber of solid elements: 297\nMean von Mises stress over solid elements: 1313.7174\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = density field: black = solid material, white = void.\nNo stress image is provided; infer the most likely stress concentration from the geometry and the stated loads and supports.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 1.2,\n  \"cy\": 0.9,\n  \"confidence\": 0.8,\n  \"reason\": \"The highest stress is likely located at the sharp re-entrant corners where the diagonal members meet the top horizontal chord, due to the abrupt change in geometry and load path.\"\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1394,
+      "candidatesTokenCount": 73,
+      "totalTokenCount": 3365,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1056
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 338
+        }
+      ],
+      "thoughtsTokenCount": 1898,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "Dp9narL9OqWp1MkP2qXJ4Q8"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "record": {
+    "model_key": "flash_25_stable",
+    "model_id": "gemini-2.5-flash",
+    "tier": "flash (pinned stable generation)",
+    "weights": "hosted-stable",
+    "channel": "density_only",
+    "problem": "cantilever_15pct",
+    "repeat": 1,
+    "latency_s": 16.789,
+    "ground_truth": {
+      "cx": 0.7833333333333333,
+      "cy": 0.9833333333333333
+    },
+    "model_version": "gemini-2.5-flash",
+    "response_id": "JKFnauLjA8Oy1MkPrICD6Qk",
+    "usage": {
+      "promptTokenCount": 599,
+      "candidatesTokenCount": 90,
+      "totalTokenCount": 4518,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 341
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 3829,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.31666666666666665,
+      "cy": 0.8833333333333333,
+      "confidence": 0.9,
+      "reason": "Re-entrant corner of internal void on top arm, near fixed support, typical for cantilever bending."
+    },
+    "cx_clipped": 0.31666666666666665,
+    "cy_clipped": 0.8833333333333333,
+    "out_of_domain": false,
+    "err_norm": 0.21343747458109497,
+    "elem_index": 296,
+    "sigma_at_pred": 5.798221060022526e-06,
+    "sigma_pct_rank": 0.0,
+    "in_solid": false,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 844,
+              "source_file": "cantilever_15pct_density.png"
+            }
+          },
+          {
+            "text": "PROBLEM: cantilever_15pct\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 60 x 30 bilinear plane-stress elements\nVolume fraction target: 0.120\nCompliance of the displayed state: 11903.2198\nNumber of solid elements: 216\nMean von Mises stress over solid elements: 2451.4911\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = density field: black = solid material, white = void.\nNo stress image is provided; infer the most likely stress concentration from the geometry and the stated loads and supports.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 0.31666666666666665,\n  \"cy\": 0.8833333333333333,\n  \"confidence\": 0.9,\n  \"reason\": \"Re-entrant corner of internal void on top arm, near fixed support, typical for cantilever bending.\"\n}"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 599,
+      "candidatesTokenCount": 90,
+      "totalTokenCount": 4518,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 341
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 3829,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "JKFnauLjA8Oy1MkPrICD6Qk"
+  }
+}

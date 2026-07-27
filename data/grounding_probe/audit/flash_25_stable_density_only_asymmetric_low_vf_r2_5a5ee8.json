@@ -1,0 +1,121 @@
+{
+  "record": {
+    "model_key": "flash_25_stable",
+    "model_id": "gemini-2.5-flash",
+    "tier": "flash (pinned stable generation)",
+    "weights": "hosted-stable",
+    "channel": "density_only",
+    "problem": "asymmetric_low_vf",
+    "repeat": 2,
+    "latency_s": 20.119,
+    "ground_truth": {
+      "cx": 1.35,
+      "cy": 0.9833333333333333
+    },
+    "model_version": "gemini-2.5-flash",
+    "response_id": "B6FnavHSAZa3mtkP5N_wsQw",
+    "usage": {
+      "promptTokenCount": 598,
+      "candidatesTokenCount": 93,
+      "totalTokenCount": 4757,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 340
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 4066,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.016666666666666666,
+      "cy": 0.9833333333333333,
+      "confidence": 0.9,
+      "reason": "Highest stress typically occurs at the top-left corner of the fixed support in a cantilever beam under downward loading."
+    },
+    "cx_clipped": 0.016666666666666666,
+    "cy_clipped": 0.9833333333333333,
+    "out_of_domain": false,
+    "err_norm": 0.42163702135578396,
+    "elem_index": 29,
+    "sigma_at_pred": 167.84811910537564,
+    "sigma_pct_rank": 16.049382716049383,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1120,
+              "source_file": "asymmetric_low_vf_density.png"
+            }
+          },
+          {
+            "text": "PROBLEM: asymmetric_low_vf\nDomain: Lx = 3.000, Ly = 1.000\nMesh: 90 x 30 bilinear plane-stress elements\nVolume fraction target: 0.180\nCompliance of the displayed state: 3525.3235\nNumber of solid elements: 486\nMean von Mises stress over solid elements: 1232.1842\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = density field: black = solid material, white = void.\nNo stress image is provided; infer the most likely stress concentration from the geometry and the stated loads and supports.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 0.016666666666666666,\n  \"cy\": 0.9833333333333333,\n  \"confidence\": 0.9,\n  \"reason\": \"Highest stress typically occurs at the top-left corner of the fixed support in a cantilever beam under downward loading.\"\n}"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 598,
+      "candidatesTokenCount": 93,
+      "totalTokenCount": 4757,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 340
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 4066,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "B6FnavHSAZa3mtkP5N_wsQw"
+  }
+}

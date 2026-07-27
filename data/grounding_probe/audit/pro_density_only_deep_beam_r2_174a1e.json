@@ -1,0 +1,122 @@
+{
+  "record": {
+    "model_key": "pro",
+    "model_id": "gemini-3.1-pro-preview",
+    "tier": "pro",
+    "weights": "hosted-preview",
+    "channel": "density_only",
+    "problem": "deep_beam",
+    "repeat": 2,
+    "latency_s": 9.459,
+    "ground_truth": {
+      "cx": 0.016666666666666666,
+      "cy": 0.016666666666666666
+    },
+    "model_version": "gemini-3.1-pro-preview",
+    "response_id": "eZ9naqPDEfLO_uMP2JDhkAI",
+    "usage": {
+      "promptTokenCount": 1415,
+      "candidatesTokenCount": 71,
+      "totalTokenCount": 2297,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 334
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1081
+        }
+      ],
+      "thoughtsTokenCount": 811,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 1.0,
+      "cy": 1.0,
+      "confidence": 0.8,
+      "reason": "In a standard deep beam problem, the highest stress concentration typically occurs at the point of load application, which is at the top center of the domain."
+    },
+    "cx_clipped": 1.0,
+    "cy_clipped": 1.0,
+    "out_of_domain": false,
+    "err_norm": 0.6219146064997811,
+    "elem_index": 929,
+    "sigma_at_pred": 23.839600054340636,
+    "sigma_pct_rank": 95.3968253968254,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1000,
+              "source_file": "deep_beam_density.png"
+            }
+          },
+          {
+            "text": "PROBLEM: deep_beam\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 60 x 30 bilinear plane-stress elements\nVolume fraction target: 0.350\nCompliance of the displayed state: 35.0791\nNumber of solid elements: 630\nMean von Mises stress over solid elements: 15.4409\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = density field: black = solid material, white = void.\nNo stress image is provided; infer the most likely stress concentration from the geometry and the stated loads and supports.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 1.0,\n  \"cy\": 1.0,\n  \"confidence\": 0.8,\n  \"reason\": \"In a standard deep beam problem, the highest stress concentration typically occurs at the point of load application, which is at the top center of the domain.\"\n}\n}",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1415,
+      "candidatesTokenCount": 71,
+      "totalTokenCount": 2297,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 334
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1081
+        }
+      ],
+      "thoughtsTokenCount": 811,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.1-pro-preview",
+    "responseId": "eZ9naqPDEfLO_uMP2JDhkAI"
+  }
+}

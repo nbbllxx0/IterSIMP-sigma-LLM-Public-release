@@ -418,7 +418,9 @@ the implementation. It is not a raw data supplement.
 Important boundaries:
 
 - Hosted-model behavior may drift behind a pinned model identifier.
-- Historical raw provider payloads are not included.
+- Raw provider payloads are included for the grounding probe
+  (`data/grounding_probe/audit/`, 948 records) and are not included for the
+  other historical runs.
 - Numerical reruns are expected to be structurally reproducible under the
   documented settings, but not bitwise identical across OS, BLAS/SciPy, GPU,
   or hosted-model revisions.

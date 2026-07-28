@@ -57,6 +57,7 @@ TRACE = os.path.join(
     "michell_truss", "iteration_trace.json")
 
 PROBLEM = "michell_truss"
+PROBLEM_LABEL = "Michell truss"      # reader-facing name used in the manuscript
 
 
 def find_step(trace: dict) -> dict:
@@ -263,7 +264,9 @@ def main() -> int:
     ax.imshow(as_img(np.where(solid, sigma, np.nan)), cmap="jet",
               extent=extent, aspect="equal")
     ax.plot(gt_x, gt_y, "kx", ms=11, mew=2.5)
-    ax.set_title(f"(b) Stress field; numerical max at ({gt_x:.2f}, {gt_y:.2f})",
+    # Three decimals, matching the audit trail in panel (f); at two the
+    # bottom-corner singularity reads as a different point in each panel.
+    ax.set_title(f"(b) Stress field; numerical max at ({gt_x:.3f}, {gt_y:.3f})",
                  fontsize=10)
 
     ax = axes[0, 2]
@@ -293,11 +296,12 @@ def main() -> int:
         "Coordinate resolution\n"
         "─────────────────────\n"
         f"domain      Lx={Lx}, Ly={Ly}\n"
-        f"mesh        {nelx} x {nely}   hx={hx:g}, hy={hy:g}\n"
+        f"mesh        nx x ny = {nelx} x {nely}\n"
+        f"            hx={hx:g}, hy={hy:g}\n"
         f"proposal    cx={cx}, cy={cy}, r={radius}\n\n"
         f"col = floor(cx/hx) = floor({cx}/{hx:g}) = {col_c}\n"
         f"row = floor(cy/hy) = floor({cy}/{hy:g}) = {row_c}\n"
-        f"e   = col*nely + row = {e_centre}\n\n"
+        f"e   = col*ny + row = {e_centre}      [Eq. (4)]\n\n"
         f"r/hx = {radius/hx:.1f} elements\n"
         f"seeded elements = {n_seed}"
         f"  (ideal disc {np.pi*radius**2/(hx*hy):.1f})\n\n"
@@ -317,10 +321,12 @@ def main() -> int:
 
     for a in axes.ravel()[:5]:
         a.set_xticks([]); a.set_yticks([])
+    # The figure is a published artifact: it carries the problem's
+    # reader-facing name, not the benchmark's internal key.
     fig.suptitle(
         "Worked example: one accepted spatial intervention, from rendered "
         "input to seeded elements\n"
-        f"{PROBLEM}, fixed-volume soft-seed LLM condition, design step "
+        f"{PROBLEM_LABEL}, fixed-volume soft-seed LLM condition, design step "
         f"{step['step_number']} (retained audit record)", fontsize=11)
     fig.tight_layout(rect=[0, 0, 1, 0.93])
     fig_path = os.path.join(args.out, "fig_worked_example.png")

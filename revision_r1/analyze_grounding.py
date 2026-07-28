@@ -60,6 +60,33 @@ CHANNEL_ORDER = ["dual", "stress_only", "density_only", "no_image"]
 MODEL_ORDER = ["gemma_open", "flash_25_stable", "flash_lite_stable",
                "flash_lite_preview", "flash", "pro"]
 
+# Figure labels.  The keys above are the probe's internal registry names; the
+# figure is a published artifact and must carry the pinned model identifiers the
+# manuscript tables use, not those keys.
+MODEL_LABELS = {
+    "gemma_open":         "gemma-4-31b-it",
+    "flash_25_stable":    "gemini-2.5-flash",
+    "flash_lite_stable":  "gemini-3.1-flash-lite",
+    "flash_lite_preview": "gemini-3.1-flash-lite-preview",
+    "flash":              "gemini-3-flash-preview",
+    "pro":                "gemini-3.1-pro-preview",
+}
+CHANNEL_LABELS = {
+    "dual":         "dual image",
+    "stress_only":  "stress only",
+    "density_only": "density only",
+    "no_image":     "no image",
+}
+
+
+def model_label(key: str, rows: list[dict] | None = None) -> str:
+    """Pinned identifier for a registry key, preferring the served one."""
+    if rows:
+        for r in rows:
+            if r.get("model_key") == key and r.get("model_id"):
+                return str(r["model_id"])
+    return MODEL_LABELS.get(key, key)
+
 
 def point_singularities(spec) -> list[tuple[float, float]]:
     pts = []
@@ -402,9 +429,17 @@ def main() -> int:
     print(txt)
 
     # ------------------------------------------------------------- figure
-    fig, axes = plt.subplots(1, 3, figsize=(16, 4.8))
-    x = np.arange(len(models))
-    width = 0.2
+    # Models run along the vertical axis of (a) and (b) so that the pinned
+    # identifiers -- which are what the manuscript tables cite -- fit at a
+    # legible size once the figure is scaled into a journal column.
+    labels = [model_label(m, rows) for m in models]
+    fig, axes = plt.subplots(
+        1, 3, figsize=(9.8, 3.7),
+        gridspec_kw={"width_ratios": [1.0, 1.0, 1.12]})
+    fig.subplots_adjust(left=0.225, right=0.985, top=0.845, bottom=0.225,
+                        wspace=0.36)
+    y = np.arange(len(models))[::-1]
+    height = 0.2
     colours = {"dual": "#1f77b4", "stress_only": "#d62728",
                "density_only": "#2ca02c", "no_image": "#7f7f7f"}
 
@@ -416,19 +451,22 @@ def main() -> int:
             vals = [(summary["no_singular"].get(m, {}).get(c) or {}).get(key,
                                                                          np.nan)
                     for m in models]
-            ax.bar(x + (i - 1.5) * width, vals, width, label=c,
-                   color=colours[c])
-        ax.set_xticks(x)
-        ax.set_xticklabels(models, rotation=25, ha="right", fontsize=8)
-        ax.set_ylabel(lab, fontsize=9)
-        ax.grid(axis="y", alpha=0.3)
-    axes[0].axhline(base["no_singular"]["random_solid"]["mean_err"],
+            ax.barh(y + (1.5 - i) * height, vals, height,
+                    label=CHANNEL_LABELS[c], color=colours[c])
+        ax.set_yticks(y)
+        ax.set_ylim(y.min() - 0.55, y.max() + 0.55)
+        ax.set_xlabel(lab, fontsize=9.5)
+        ax.grid(axis="x", alpha=0.3)
+        ax.tick_params(axis="x", labelsize=8.8)
+    axes[0].set_yticklabels(labels, fontsize=8.6, family="monospace")
+    axes[1].set_yticklabels([])
+
+    axes[0].axvline(base["no_singular"]["random_solid"]["mean_err"],
                     color="k", ls=":", lw=1.2, label="random solid element")
-    axes[0].legend(fontsize=7)
-    axes[0].set_title("(a) Localization error (lower is better)", fontsize=10)
-    axes[1].axhline(base["no_singular"]["random_solid"]["hit5"],
+    axes[0].set_title("(a) Localization error\n(lower is better)", fontsize=10)
+    axes[1].axvline(base["no_singular"]["random_solid"]["hit5"],
                     color="k", ls=":", lw=1.2)
-    axes[1].set_title("(b) Top-5% stress hit rate (higher is better)",
+    axes[1].set_title("(b) Top-5% stress hit rate\n(higher is better)",
                       fontsize=10)
 
     ax = axes[2]
@@ -436,32 +474,46 @@ def main() -> int:
         "mean_err", np.nan) for m in models]
     stress = [(summary["no_singular"].get(m, {}).get("stress_only") or {}).get(
         "mean_err", np.nan) for m in models]
-    ax.plot(dual, stress, "o", ms=9)
-    # Identifiers that resolve to the same served weights land on top of each
-    # other; alternate the label offset so both stay legible.
-    seen: dict[tuple[float, float], int] = {}
+    ax.plot(dual, stress, "o", ms=6)
+    # Identifiers that resolve to the same served weights land exactly on top of
+    # each other; label such a group once rather than stacking two captions.
+    groups: dict[tuple[float, float], list[str]] = {}
     for i, m in enumerate(models):
         if np.isnan(dual[i]) or np.isnan(stress[i]):
             continue
-        key = (round(dual[i], 4), round(stress[i], 4))
-        k = seen.get(key, 0)
-        seen[key] = k + 1
-        ax.annotate(m, (dual[i], stress[i]), fontsize=7,
-                    xytext=(6, 5 - 11 * k), textcoords="offset points")
-    lo = np.nanmin(dual + stress) * 0.9
-    hi = np.nanmax(dual + stress) * 1.1
-    ax.plot([lo, hi], [lo, hi], "k--", lw=1)
-    ax.set_xlabel("dual-image error", fontsize=9)
-    ax.set_ylabel("stress-only error", fontsize=9)
-    ax.set_title("(c) Does a second image hurt?\n(above the line = dual is "
-                 "better)", fontsize=10)
+        groups.setdefault((round(dual[i], 4), round(stress[i], 4)),
+                          []).append(labels[i])
+    dx_all = [d for d in dual if not np.isnan(d)]
+    lo, hi = float(min(dx_all + stress)), float(max(dx_all + stress))
+    pad = 0.14 * (hi - lo)
+    # Captions sit to the right of their point; the rightmost point would run
+    # its caption back across the others, so that one is dropped underneath.
+    x_last = max(dx for dx, _ in groups)
+    for (dx, sy), names in groups.items():
+        below = dx == x_last
+        # A group of coincident identifiers is a stack of lines; anchor it by
+        # its foot so the stack grows upward, clear of neighbouring markers.
+        va = "top" if below else ("bottom" if len(names) > 1 else "center")
+        ax.annotate("\n".join(names), (dx, sy), fontsize=7.0,
+                    family="monospace",
+                    ha="center" if below else "left", va=va,
+                    xytext=(0, -8) if below else (7, -3),
+                    textcoords="offset points")
+    ax.plot([lo - pad, hi + pad], [lo - pad, hi + pad], "k--", lw=1)
+    ax.set_xlim(lo - pad, hi + 3.4 * pad)
+    ax.set_ylim(lo - 1.7 * pad, hi + pad)
+    ax.set_xlabel("dual-image error", fontsize=9.5)
+    ax.set_ylabel("stress-only error", fontsize=9.5)
+    ax.tick_params(labelsize=8.8)
+    ax.set_title("(c) Two-image effect\n(above the diagonal: dual is better)",
+                 fontsize=10)
     ax.grid(alpha=0.3)
 
-    fig.suptitle("Spatial grounding probe: locating the load-path stress "
-                 "hotspot from the controller's own rendered inputs",
-                 fontsize=12)
-    fig.tight_layout(rect=[0, 0, 1, 0.92])
-    fig.savefig(os.path.join(args.out, "fig_grounding_probe.png"), dpi=200)
+    handles, hlabels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, hlabels, loc="lower center", ncol=5, fontsize=8.6,
+               frameon=False, columnspacing=1.6, handlelength=1.5,
+               handletextpad=0.5, bbox_to_anchor=(0.55, 0.005))
+    fig.savefig(os.path.join(args.out, "fig_grounding_probe.png"), dpi=300)
     plt.close(fig)
     print(f"\n[grounding] wrote figure and summary to {args.out}")
     return 0

@@ -75,12 +75,11 @@ grounding results:
   together with the numerical fields and the ground-truth hotspot table
 - `audit/` — 960 per-call audit records, one per model call. Every record holds
   the redacted request, the rendered panels that condition supplied, the
-  provider response and the latency. The **906** calls the provider completed
-  also carry the served `modelVersion`, token counts by modality and the finish
-  reason, and **887** of those returned a schema-valid answer. The remaining
-  **42** were refused at the provider's rate limit before reaching the model, so
-  they carry the request, the refusal and the latency but no model version or
-  token counts
+  provider response and the latency. All **960** calls were completed by the
+  provider, so every record carries the served `modelVersion`, token counts by
+  modality and the finish reason. **941** returned a schema-valid answer; the
+  remaining **19**, all at the pro tier, were emitted without a closing brace
+  and their `cx`/`cy` fields are recovered by `analyze_grounding.py`
 - `grounding_results.json` — the consolidated result table
 
 The reported numbers can be regenerated from these records alone:

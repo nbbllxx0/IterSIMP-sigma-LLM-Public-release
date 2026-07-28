@@ -49,7 +49,7 @@ The public release intentionally excludes:
 - API keys, `.env.local`, `.gemini_key`, private config files, and shell history.
 - Raw hosted-model request/response payloads from historical runs, **other than
   the grounding-probe archive** in `data/grounding_probe/`, which is published
-  in full (948 per-call records).
+  in full (960 per-call records).
 - Generated `results/`, `outputs/`, `llm_audit/`, cache folders, and bytecode,
   excluding the published grounding-probe archive above.
 - Manuscript build folders, compiled PDFs, TeX intermediates, and upload ZIPs.

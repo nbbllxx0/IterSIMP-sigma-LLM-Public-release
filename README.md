@@ -73,7 +73,7 @@ grounding results:
 - `fields/` — the rendered density and von Mises stress panels for all 16 2D
   benchmark problems, exactly as the controller presents them to the model,
   together with the numerical fields and the ground-truth hotspot table
-- `audit/` — 948 per-call audit records, one per model call. Every record holds
+- `audit/` — 960 per-call audit records, one per model call. Every record holds
   the redacted request, the rendered panels that condition supplied, the
   provider response and the latency. The **906** calls the provider completed
   also carry the served `modelVersion`, token counts by modality and the finish
@@ -93,11 +93,12 @@ python revision_r1/analyze_grounding.py \
     --out       out/grounding
 ```
 
-Forty-two of the 948 calls were refused by the provider with HTTP 429. Those
-refusals are recorded in full — code, `RESOURCE_EXHAUSTED` status and the
-affected call — but the provider's human-readable message concerned the
-account's billing state rather than the experiment, and has been replaced with
-a redaction marker.
+All 960 calls were completed by the provider. An earlier version of this
+archive carried 42 calls refused with HTTP 429 against an account quota; those
+calls have since been re-run and the archive is complete. Should a refusal ever
+appear here it is recorded in full — code, `RESOURCE_EXHAUSTED` status and the
+affected call — with only the provider's human-readable billing message
+replaced by a redaction marker.
 
 ## What Is Excluded
 
@@ -184,7 +185,7 @@ accordingly:
   provider payloads were not retained, so exact provider-level replay of that
   block is unavailable.
 - **Grounding probe** — fully auditable and deterministically re-analyzable
-  from retained records. The 948 per-call records under
+  from retained records. The 960 per-call records under
   `data/grounding_probe/audit/` are in this repository, and
   `revision_r1/analyze_grounding.py` regenerates the reported numbers from them.
   This is not bit-exact hosted-model replay, which no retained archive can
@@ -427,7 +428,7 @@ Important boundaries:
 
 - Hosted-model behavior may drift behind a pinned model identifier.
 - Raw provider payloads are included for the grounding probe
-  (`data/grounding_probe/audit/`, 948 records) and are not included for the
+  (`data/grounding_probe/audit/`, 960 records) and are not included for the
   other historical runs.
 - Numerical reruns are expected to be structurally reproducible under the
   documented settings, but not bitwise identical across OS, BLAS/SciPy, GPU,

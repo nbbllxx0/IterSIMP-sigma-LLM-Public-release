@@ -188,13 +188,15 @@ _CY = re.compile(r'"cy"\s*:\s*(' + _NUM + r')')
 def salvage(audit_dir: str, r: dict) -> dict | None:
     """Recover coordinates from a response whose trailing JSON was cut off.
 
-    Reasoning-tier models spend a variable share of the output budget on
-    internal thoughts; when that budget runs out the emitted object can lose its
-    closing brace even though ``cx`` and ``cy`` were already written. Scoring
-    such a call as a localization failure would confound output-budget
-    exhaustion with an inability to point at the hotspot, so the coordinates are
-    recovered by direct field extraction. Salvaged calls are counted separately
-    from strictly parsed ones in the reported parse rates.
+    A response can finish normally and still be emitted without its closing
+    brace, leaving the object unparseable even though ``cx`` and ``cy`` -- its
+    first two fields -- were written intact. Every such call in this probe
+    reports ``finishReason`` ``STOP`` well inside the output budget, so the
+    cause is a response-formatting defect rather than budget exhaustion.
+    Scoring the call as a localization failure would confound that defect with
+    an inability to point at the hotspot, so the coordinates are recovered by
+    direct field extraction. Salvaged calls are counted separately from strictly
+    parsed ones in the reported parse rates.
     """
     pat = os.path.join(
         audit_dir,

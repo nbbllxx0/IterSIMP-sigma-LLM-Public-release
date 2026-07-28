@@ -1,0 +1,106 @@
+{
+  "record": {
+    "model_key": "flash_25_stable",
+    "model_id": "gemini-2.5-flash",
+    "tier": "flash (pinned stable generation)",
+    "weights": "hosted-stable",
+    "channel": "no_image",
+    "problem": "cantilever_basic",
+    "repeat": 1,
+    "latency_s": 9.103,
+    "ground_truth": {
+      "cx": 1.9833333333333334,
+      "cy": 0.5166666666666666
+    },
+    "model_version": "gemini-2.5-flash",
+    "response_id": "KTBoaoD8DcXajMcP69zf2Ag",
+    "usage": {
+      "promptTokenCount": 302,
+      "candidatesTokenCount": 77,
+      "totalTokenCount": 2129,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 302
+        }
+      ],
+      "thoughtsTokenCount": 1750,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.0,
+      "cy": 1.0,
+      "confidence": 0.8,
+      "reason": "Inferred from common 'cantilever_basic' topology optimization problem setup: fixed at left edge, downward point load at bottom-right corner, leading to highest stress at top-left."
+    },
+    "cx_clipped": 0.0,
+    "cy_clipped": 1.0,
+    "out_of_domain": false,
+    "err_norm": 0.912931785208755,
+    "elem_index": 29,
+    "sigma_at_pred": 69.2068218263433,
+    "sigma_pct_rank": 99.04761904761905,
+    "in_solid": true,
+    "hit_top1": true,
+    "hit_top5": true,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: cantilever_basic\nDomain: Lx = 2.000, Ly = 1.000\nMesh: 60 x 30 bilinear plane-stress elements\nVolume fraction target: 0.350\nCompliance of the displayed state: 94.7501\nNumber of solid elements: 630\nMean von Mises stress over solid elements: 36.8059\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 0.0,\n  \"cy\": 1.0,\n  \"confidence\": 0.8,\n  \"reason\": \"Inferred from common 'cantilever_basic' topology optimization problem setup: fixed at left edge, downward point load at bottom-right corner, leading to highest stress at top-left.\"\n}"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 302,
+      "candidatesTokenCount": 77,
+      "totalTokenCount": 2129,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 302
+        }
+      ],
+      "thoughtsTokenCount": 1750,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "KTBoaoD8DcXajMcP69zf2Ag"
+  }
+}

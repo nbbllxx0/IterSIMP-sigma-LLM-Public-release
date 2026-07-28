@@ -1,0 +1,106 @@
+{
+  "record": {
+    "model_key": "flash_25_stable",
+    "model_id": "gemini-2.5-flash",
+    "tier": "flash (pinned stable generation)",
+    "weights": "hosted-stable",
+    "channel": "no_image",
+    "problem": "frame_structure",
+    "repeat": 0,
+    "latency_s": 15.688,
+    "ground_truth": {
+      "cx": 0.9833333333333333,
+      "cy": 1.9833333333333334
+    },
+    "model_version": "gemini-2.5-flash",
+    "response_id": "VTBoaqSuLOCTjMcP9vXroQk",
+    "usage": {
+      "promptTokenCount": 301,
+      "candidatesTokenCount": 58,
+      "totalTokenCount": 3299,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 301
+        }
+      ],
+      "thoughtsTokenCount": 2940,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 0.0,
+      "cy": 0.0,
+      "confidence": 0.01,
+      "reason": "No load or boundary conditions specified; corners are common stress concentration points in general frame structures."
+    },
+    "cx_clipped": 0.0,
+    "cy_clipped": 0.0,
+    "out_of_domain": false,
+    "err_norm": 0.7826681572955708,
+    "elem_index": 0,
+    "sigma_at_pred": 11.803660914053097,
+    "sigma_pct_rank": 90.78282828282829,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": true,
+    "hit_top25": true
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "PROBLEM: frame_structure\nDomain: Lx = 2.000, Ly = 2.000\nMesh: 60 x 60 bilinear plane-stress elements\nVolume fraction target: 0.220\nCompliance of the displayed state: 18.1992\nNumber of solid elements: 792\nMean von Mises stress over solid elements: 8.3524\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nNO image is provided.  Infer the most likely stress concentration from the numerical description alone.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 0.0,\n  \"cy\": 0.0,\n  \"confidence\": 0.01,\n  \"reason\": \"No load or boundary conditions specified; corners are common stress concentration points in general frame structures.\"\n}"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 301,
+      "candidatesTokenCount": 58,
+      "totalTokenCount": 3299,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 301
+        }
+      ],
+      "thoughtsTokenCount": 2940,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "VTBoaqSuLOCTjMcP9vXroQk"
+  }
+}

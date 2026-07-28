@@ -1,0 +1,121 @@
+{
+  "record": {
+    "model_key": "flash_25_stable",
+    "model_id": "gemini-2.5-flash",
+    "tier": "flash (pinned stable generation)",
+    "weights": "hosted-stable",
+    "channel": "density_only",
+    "problem": "t_bracket",
+    "repeat": 2,
+    "latency_s": 13.646,
+    "ground_truth": {
+      "cx": 1.975,
+      "cy": 2.475
+    },
+    "model_version": "gemini-2.5-flash",
+    "response_id": "ujBoasTdE9qa9MoPtqj-kAo",
+    "usage": {
+      "promptTokenCount": 591,
+      "candidatesTokenCount": 62,
+      "totalTokenCount": 3553,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 333
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 2900,
+      "serviceTier": "standard"
+    },
+    "finish_reason": "STOP",
+    "parse_ok": true,
+    "pred": {
+      "cx": 1.775,
+      "cy": 2.775,
+      "confidence": 0.9,
+      "reason": "Highest stress likely at the bottom edge of the load-bearing hole, assuming a downward load."
+    },
+    "cx_clipped": 1.775,
+    "cy_clipped": 2.775,
+    "out_of_domain": false,
+    "err_norm": 0.09999999999999999,
+    "elem_index": 2155,
+    "sigma_at_pred": 10.43100866922017,
+    "sigma_pct_rank": 64.33333333333333,
+    "in_solid": true,
+    "hit_top1": false,
+    "hit_top5": false,
+    "hit_top10": false,
+    "hit_top25": false
+  },
+  "request_redacted": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "inline_data": {
+              "mime_type": "image/png",
+              "base64_chars": 1264,
+              "source_file": "t_bracket_density.png"
+            }
+          },
+          {
+            "text": "PROBLEM: t_bracket\nDomain: Lx = 2.000, Ly = 3.000\nMesh: 40 x 60 bilinear plane-stress elements\nVolume fraction target: 0.250\nCompliance of the displayed state: 11.9699\nNumber of solid elements: 600\nMean von Mises stress over solid elements: 9.1412\n"
+          }
+        ]
+      }
+    ],
+    "generationConfig": {
+      "temperature": 0.0,
+      "maxOutputTokens": 8192,
+      "responseMimeType": "application/json"
+    },
+    "system_instruction": {
+      "parts": [
+        {
+          "text": "You are analysing the output of a 2D finite-element topology optimization run.\n\nTASK: report the location of the single highest von Mises stress in the\nstructure, in the physical coordinates of the design domain.\n\nCOORDINATE FRAME (this is exact, do not rescale):\n  The design domain is a rectangle of width Lx and height Ly.\n  x runs from 0 at the LEFT edge of the image to Lx at the RIGHT edge.\n  y runs from 0 at the BOTTOM edge of the image to Ly at the TOP edge.\n  Note the y axis points UP; image row 0 is the TOP of the domain, i.e. y = Ly.\n\nYou are given ONE image of the domain.\n  IMAGE 1 = density field: black = solid material, white = void.\nNo stress image is provided; infer the most likely stress concentration from the geometry and the stated loads and supports.\n\nRespond with ONLY this JSON object and nothing else:\n{\"cx\": <float>, \"cy\": <float>, \"confidence\": <float 0-1>, \"reason\": \"<short>\"}\n"
+        }
+      ]
+    }
+  },
+  "response_raw": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"cx\": 1.775,\n  \"cy\": 2.775,\n  \"confidence\": 0.9,\n  \"reason\": \"Highest stress likely at the bottom edge of the load-bearing hole, assuming a downward load.\"\n}"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 591,
+      "candidatesTokenCount": 62,
+      "totalTokenCount": 3553,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 333
+        },
+        {
+          "modality": "IMAGE",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 2900,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-2.5-flash",
+    "responseId": "ujBoasTdE9qa9MoPtqj-kAo"
+  }
+}

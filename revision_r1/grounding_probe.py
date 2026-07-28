@@ -172,7 +172,8 @@ def _b64(path: str) -> str:
 
 
 def build_payload(model_id: str, channel: str, context: str,
-                  dens_b64: str, strs_b64: str) -> dict:
+                  dens_b64: str, strs_b64: str,
+                  max_output_tokens: int = 8192) -> dict:
     """Assemble the provider request.
 
     Gemma served through the Generative Language API does not accept a
@@ -199,7 +200,8 @@ def build_payload(model_id: str, channel: str, context: str,
     # and a tight cap truncates the JSON mid-string, which would be scored as a
     # grounding failure when it is really a budget failure.  No thinkingConfig
     # is set, so every model reasons at its own default depth.
-    gen_cfg: dict = {"temperature": 0.0, "maxOutputTokens": 8192}
+    gen_cfg: dict = {"temperature": 0.0,
+                     "maxOutputTokens": max_output_tokens}
     payload: dict = {"contents": [{"role": "user", "parts": parts}],
                      "generationConfig": gen_cfg}
     if not is_gemma:
@@ -299,6 +301,16 @@ def main() -> int:
     ap.add_argument("--channels", nargs="+", default=list(CHANNELS))
     ap.add_argument("--repeats", type=int, default=3)
     ap.add_argument("--workers", type=int, default=4)
+    # Read timeout per HTTP attempt.  120 s is ample for the hosted
+    # Gemini tiers but sits inside the open-weights tail, so that
+    # condition needs a larger value; the default is unchanged.
+    ap.add_argument("--timeout", type=int, default=120)
+    # Output budget.  A reasoning model that exhausts it returns
+    # truncated JSON, which scores as a grounding failure when it is
+    # really a budget failure, so the value is recorded per run.
+    ap.add_argument("--max-output-tokens", type=int, default=8192)
+    ap.add_argument("--problems", nargs="+", default=None,
+                    help="subset of problem names (default: all)")
     args = ap.parse_args()
 
     api_key = load_gemini_api_key()
@@ -324,10 +336,14 @@ def main() -> int:
             "context": build_context(name, index["problems"][name]),
         }
 
+    probs = args.problems or list(index["problems"])
+    unknown = [p for p in probs if p not in index["problems"]]
+    if unknown:
+        sys.exit("unknown problem(s): %s" % ", ".join(unknown))
     jobs = [(m, c, p, r)
             for m in args.models
             for c in args.channels
-            for p in index["problems"]
+            for p in probs
             for r in range(args.repeats)]
     print(f"[grounding-probe] {len(jobs)} calls "
           f"({len(args.models)} models x {len(args.channels)} channels x "
@@ -351,8 +367,10 @@ def main() -> int:
             cc = cache[prob]
             model_id = MODELS[model_key]["id"]
             payload = build_payload(model_id, channel, cc["context"],
-                                    cc["dens_b64"], cc["strs_b64"])
-            resp, latency = call_model(api_key, model_id, payload)
+                                    cc["dens_b64"], cc["strs_b64"],
+                                    args.max_output_tokens)
+            resp, latency = call_model(api_key, model_id, payload,
+                                       timeout=args.timeout)
 
             rec: dict = {
                 "model_key": model_key, "model_id": model_id,

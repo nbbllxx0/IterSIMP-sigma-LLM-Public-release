@@ -2266,102 +2266,6 @@
       "model_id": "gemini-2.5-flash",
       "tier": "flash (pinned stable generation)",
       "weights": "hosted-stable",
-      "channel": "density_only",
-      "problem": "simply_supported_beam",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 3.6750000000000003,
-        "cy": 0.47500000000000003
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "density_only",
-      "problem": "simply_supported_beam",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 3.6750000000000003,
-        "cy": 0.47500000000000003
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "density_only",
-      "problem": "simply_supported_beam",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 3.6750000000000003,
-        "cy": 0.47500000000000003
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "density_only",
-      "problem": "t_bracket",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.975,
-        "cy": 2.475
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "density_only",
-      "problem": "t_bracket",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.975,
-        "cy": 2.475
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "density_only",
-      "problem": "t_bracket",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.975,
-        "cy": 2.475
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
       "channel": "dual",
       "problem": "asymmetric_low_vf",
       "repeat": 0,
@@ -4900,582 +4804,6 @@
       "hit_top5": false,
       "hit_top10": false,
       "hit_top25": false
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "asymmetric_low_vf",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.35,
-        "cy": 0.9833333333333333
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "asymmetric_low_vf",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.35,
-        "cy": 0.9833333333333333
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "asymmetric_low_vf",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.35,
-        "cy": 0.9833333333333333
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "bridge_sparse",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.275,
-        "cy": 0.9750000000000001
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "bridge_sparse",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.275,
-        "cy": 0.9750000000000001
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "bridge_sparse",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.275,
-        "cy": 0.9750000000000001
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "bridge_with_hole",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.475,
-        "cy": 0.9750000000000001
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "bridge_with_hole",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.475,
-        "cy": 0.9750000000000001
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "bridge_with_hole",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.475,
-        "cy": 0.9750000000000001
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "cantilever_15pct",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.7833333333333333,
-        "cy": 0.9833333333333333
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "cantilever_15pct",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.7833333333333333,
-        "cy": 0.9833333333333333
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "cantilever_15pct",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.7833333333333333,
-        "cy": 0.9833333333333333
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "cantilever_basic",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.9833333333333334,
-        "cy": 0.5166666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "cantilever_basic",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.9833333333333334,
-        "cy": 0.5166666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "cantilever_basic",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.9833333333333334,
-        "cy": 0.5166666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "cantilever_two_holes",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.3125,
-        "cy": 0.3375
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "cantilever_two_holes",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.3125,
-        "cy": 0.3375
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "cantilever_two_holes",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.3125,
-        "cy": 0.3375
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "deep_beam",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.016666666666666666,
-        "cy": 0.016666666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "deep_beam",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.016666666666666666,
-        "cy": 0.016666666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "deep_beam",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.016666666666666666,
-        "cy": 0.016666666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "dual_load",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.2833333333333333,
-        "cy": 0.08333333333333333
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "dual_load",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.2833333333333333,
-        "cy": 0.08333333333333333
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "dual_load",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.2833333333333333,
-        "cy": 0.08333333333333333
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "frame_structure",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.9833333333333333,
-        "cy": 1.9833333333333334
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "frame_structure",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.9833333333333333,
-        "cy": 1.9833333333333334
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "frame_structure",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 0.9833333333333333,
-        "cy": 1.9833333333333334
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "l_bracket",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.975,
-        "cy": 0.025
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "l_bracket",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.975,
-        "cy": 0.025
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "l_bracket",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 1.975,
-        "cy": 0.025
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "mbb_asymmetric",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 2.9833333333333334,
-        "cy": 0.016666666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "mbb_asymmetric",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 2.9833333333333334,
-        "cy": 0.016666666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "mbb_asymmetric",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 2.9833333333333334,
-        "cy": 0.016666666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "mbb_beam",
-      "repeat": 0,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 2.9833333333333334,
-        "cy": 0.016666666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "mbb_beam",
-      "repeat": 1,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 2.9833333333333334,
-        "cy": 0.016666666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
-    },
-    {
-      "model_key": "flash_25_stable",
-      "model_id": "gemini-2.5-flash",
-      "tier": "flash (pinned stable generation)",
-      "weights": "hosted-stable",
-      "channel": "no_image",
-      "problem": "mbb_beam",
-      "repeat": 2,
-      "latency_s": 0.0,
-      "ground_truth": {
-        "cx": 2.9833333333333334,
-        "cy": 0.016666666666666666
-      },
-      "parse_ok": false,
-      "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"[provider billing message redacted for publication; the refusal itself is recorded above]\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
     },
     {
       "model_key": "flash_25_stable",
@@ -47268,6 +46596,2676 @@
       "hit_top5": true,
       "hit_top10": true,
       "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "bridge_sparse",
+      "repeat": 0,
+      "latency_s": 12.119,
+      "ground_truth": {
+        "cx": 0.275,
+        "cy": 0.9750000000000001
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "-C9oarGHGLHQjMcPj_f-mAk",
+      "usage": {
+        "promptTokenCount": 306,
+        "candidatesTokenCount": 57,
+        "totalTokenCount": 2849,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 306
+          }
+        ],
+        "thoughtsTokenCount": 2486,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.05,
+        "reason": "Inferred as a common support location for bridge structures, where stress concentrations frequently occur."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.24569828460700235,
+      "elem_index": 0,
+      "sigma_at_pred": 1038.3564283739352,
+      "sigma_pct_rank": 58.58585858585859,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "asymmetric_low_vf",
+      "repeat": 2,
+      "latency_s": 13.768,
+      "ground_truth": {
+        "cx": 1.35,
+        "cy": 0.9833333333333333
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "-C9oapCNGJeF-8YP58DrsQU",
+      "usage": {
+        "promptTokenCount": 308,
+        "candidatesTokenCount": 45,
+        "totalTokenCount": 3034,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 308
+          }
+        ],
+        "thoughtsTokenCount": 2681,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.5,
+        "cy": 0.5,
+        "confidence": 0.01,
+        "reason": "No stress field data, loads, or boundary conditions provided to infer location."
+      },
+      "cx_clipped": 1.5,
+      "cy_clipped": 0.5,
+      "out_of_domain": false,
+      "err_norm": 0.16003471845543735,
+      "elem_index": 1365,
+      "sigma_at_pred": 3.5288596552525747e-06,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "asymmetric_low_vf",
+      "repeat": 0,
+      "latency_s": 20.726,
+      "ground_truth": {
+        "cx": 1.35,
+        "cy": 0.9833333333333333
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "-C9oauf7F9Oh1MkP7vLeoQs",
+      "usage": {
+        "promptTokenCount": 308,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 4645,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 308
+          }
+        ],
+        "thoughtsTokenCount": 4277,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 1.0,
+        "confidence": 0.15,
+        "reason": "Common stress concentration point in cantilever-like structures, often at the top corner of a fixed support."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.42694001660394615,
+      "elem_index": 29,
+      "sigma_at_pred": 167.84811910537564,
+      "sigma_pct_rank": 16.049382716049383,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "bridge_sparse",
+      "repeat": 1,
+      "latency_s": 10.204,
+      "ground_truth": {
+        "cx": 0.275,
+        "cy": 0.9750000000000001
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "BDBoas2xFvLwjrEPnfigoAU",
+      "usage": {
+        "promptTokenCount": 306,
+        "candidatesTokenCount": 56,
+        "totalTokenCount": 2440,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 306
+          }
+        ],
+        "thoughtsTokenCount": 2078,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.5,
+        "reason": "Inferred as a typical bridge support location, often a point of high stress concentration."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.24569828460700235,
+      "elem_index": 0,
+      "sigma_at_pred": 1038.3564283739352,
+      "sigma_pct_rank": 58.58585858585859,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "asymmetric_low_vf",
+      "repeat": 1,
+      "latency_s": 22.778,
+      "ground_truth": {
+        "cx": 1.35,
+        "cy": 0.9833333333333333
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "-C9oaub2F_ua_uMPluCdqQc",
+      "usage": {
+        "promptTokenCount": 308,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 4645,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 308
+          }
+        ],
+        "thoughtsTokenCount": 4277,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 1.0,
+        "confidence": 0.15,
+        "reason": "Common stress concentration point in cantilever-like structures, often at the top corner of a fixed support."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.42694001660394615,
+      "elem_index": 29,
+      "sigma_at_pred": 167.84811910537564,
+      "sigma_pct_rank": 16.049382716049383,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "bridge_sparse",
+      "repeat": 2,
+      "latency_s": 10.041,
+      "ground_truth": {
+        "cx": 0.275,
+        "cy": 0.9750000000000001
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "BjBoatPBAf72jrEP3ufBqAk",
+      "usage": {
+        "promptTokenCount": 306,
+        "candidatesTokenCount": 56,
+        "totalTokenCount": 2440,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 306
+          }
+        ],
+        "thoughtsTokenCount": 2078,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.5,
+        "reason": "Inferred as a typical bridge support location, often a point of high stress concentration."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.24569828460700235,
+      "elem_index": 0,
+      "sigma_at_pred": 1038.3564283739352,
+      "sigma_pct_rank": 58.58585858585859,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "cantilever_15pct",
+      "repeat": 0,
+      "latency_s": 13.49,
+      "ground_truth": {
+        "cx": 0.7833333333333333,
+        "cy": 0.9833333333333333
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "EDBoaoe0A7eM_PUP_tKLsAQ",
+      "usage": {
+        "promptTokenCount": 309,
+        "candidatesTokenCount": 75,
+        "totalTokenCount": 3369,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 309
+          }
+        ],
+        "thoughtsTokenCount": 2985,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.7,
+        "reason": "Highest stress in a cantilever is typically at the fixed support (x=0), at an extreme fiber. The bottom-left corner is a common stress concentration point for such problems."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.5622375931144333,
+      "elem_index": 0,
+      "sigma_at_pred": 536.0087471799237,
+      "sigma_pct_rank": 5.092592592592593,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "bridge_with_hole",
+      "repeat": 1,
+      "latency_s": 19.479,
+      "ground_truth": {
+        "cx": 1.475,
+        "cy": 0.9750000000000001
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "DjBoao7pI4LbjMcP0d6D0Qw",
+      "usage": {
+        "promptTokenCount": 306,
+        "candidatesTokenCount": 66,
+        "totalTokenCount": 4514,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 306
+          }
+        ],
+        "thoughtsTokenCount": 4142,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 2.0,
+        "cy": 0.7,
+        "confidence": 0.6,
+        "reason": "Inferred stress concentration at the top edge of the central hole, typical for 'bridge_with_hole' benchmarks under central loading."
+      },
+      "cx_clipped": 2.0,
+      "cy_clipped": 0.7,
+      "out_of_domain": false,
+      "err_norm": 0.14374200745044002,
+      "elem_index": 813,
+      "sigma_at_pred": 9.276148801297063e-07,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "bridge_with_hole",
+      "repeat": 0,
+      "latency_s": 27.193,
+      "ground_truth": {
+        "cx": 1.475,
+        "cy": 0.9750000000000001
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "DTBoav22CpPV1MkP0P6BwQk",
+      "usage": {
+        "promptTokenCount": 306,
+        "candidatesTokenCount": 77,
+        "totalTokenCount": 6078,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 306
+          }
+        ],
+        "thoughtsTokenCount": 5695,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 2.0,
+        "cy": 0.55,
+        "confidence": 0.3,
+        "reason": "Highest stress is typically at the boundary of a centrally located hole in a bridge structure. Assuming a small hole (radius 0.05), the top edge is a likely point."
+      },
+      "cx_clipped": 2.0,
+      "cy_clipped": 0.55,
+      "out_of_domain": false,
+      "err_norm": 0.1638237934309838,
+      "elem_index": 811,
+      "sigma_at_pred": 9.359429439899808e-07,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "bridge_with_hole",
+      "repeat": 2,
+      "latency_s": 26.183,
+      "ground_truth": {
+        "cx": 1.475,
+        "cy": 0.9750000000000001
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "DzBoav6PAs-9jrEP8abV2AQ",
+      "usage": {
+        "promptTokenCount": 306,
+        "candidatesTokenCount": 77,
+        "totalTokenCount": 6078,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 306
+          }
+        ],
+        "thoughtsTokenCount": 5695,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 2.0,
+        "cy": 0.55,
+        "confidence": 0.3,
+        "reason": "Highest stress is typically at the boundary of a centrally located hole in a bridge structure. Assuming a small hole (radius 0.05), the top edge is a likely point."
+      },
+      "cx_clipped": 2.0,
+      "cy_clipped": 0.55,
+      "out_of_domain": false,
+      "err_norm": 0.1638237934309838,
+      "elem_index": 811,
+      "sigma_at_pred": 9.359429439899808e-07,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "cantilever_15pct",
+      "repeat": 1,
+      "latency_s": 13.044,
+      "ground_truth": {
+        "cx": 0.7833333333333333,
+        "cy": 0.9833333333333333
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "HTBoau7yIsyZ1MkPrtq_mQ4",
+      "usage": {
+        "promptTokenCount": 309,
+        "candidatesTokenCount": 69,
+        "totalTokenCount": 3153,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 309
+          }
+        ],
+        "thoughtsTokenCount": 2775,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.8,
+        "reason": "Cantilever beams typically exhibit maximum von Mises stress at the fixed support, specifically at the extreme fibers (corners) due to the highest bending moment."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.5622375931144333,
+      "elem_index": 0,
+      "sigma_at_pred": 536.0087471799237,
+      "sigma_pct_rank": 5.092592592592593,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "cantilever_15pct",
+      "repeat": 2,
+      "latency_s": 13.979,
+      "ground_truth": {
+        "cx": 0.7833333333333333,
+        "cy": 0.9833333333333333
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "IjBoarm2BOCy1MkPlp6C0A4",
+      "usage": {
+        "promptTokenCount": 309,
+        "candidatesTokenCount": 75,
+        "totalTokenCount": 3369,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 309
+          }
+        ],
+        "thoughtsTokenCount": 2985,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.7,
+        "reason": "Highest stress in a cantilever is typically at the fixed support (x=0), at an extreme fiber. The bottom-left corner is a common stress concentration point for such problems."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.5622375931144333,
+      "elem_index": 0,
+      "sigma_at_pred": 536.0087471799237,
+      "sigma_pct_rank": 5.092592592592593,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "cantilever_basic",
+      "repeat": 0,
+      "latency_s": 9.285,
+      "ground_truth": {
+        "cx": 1.9833333333333334,
+        "cy": 0.5166666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "KDBoatLeC52A_PUPptGpqAE",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 77,
+        "totalTokenCount": 2129,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 1750,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 1.0,
+        "confidence": 0.8,
+        "reason": "Inferred from common 'cantilever_basic' topology optimization problem setup: fixed at left edge, downward point load at bottom-right corner, leading to highest stress at top-left."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.912931785208755,
+      "elem_index": 29,
+      "sigma_at_pred": 69.2068218263433,
+      "sigma_pct_rank": 99.04761904761905,
+      "in_solid": true,
+      "hit_top1": true,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "cantilever_basic",
+      "repeat": 1,
+      "latency_s": 9.103,
+      "ground_truth": {
+        "cx": 1.9833333333333334,
+        "cy": 0.5166666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "KTBoaoD8DcXajMcP69zf2Ag",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 77,
+        "totalTokenCount": 2129,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 1750,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 1.0,
+        "confidence": 0.8,
+        "reason": "Inferred from common 'cantilever_basic' topology optimization problem setup: fixed at left edge, downward point load at bottom-right corner, leading to highest stress at top-left."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.912931785208755,
+      "elem_index": 29,
+      "sigma_at_pred": 69.2068218263433,
+      "sigma_pct_rank": 99.04761904761905,
+      "in_solid": true,
+      "hit_top1": true,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "cantilever_basic",
+      "repeat": 2,
+      "latency_s": 9.229,
+      "ground_truth": {
+        "cx": 1.9833333333333334,
+        "cy": 0.5166666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "KjBoatK6JZ31jrEPpLe7-QE",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 71,
+        "totalTokenCount": 2091,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 1718,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 1.0,
+        "confidence": 0.75,
+        "reason": "Inferred from 'cantilever_basic' problem type, typically fixed at x=0 with highest von Mises stress at the top-left corner."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.912931785208755,
+      "elem_index": 29,
+      "sigma_at_pred": 69.2068218263433,
+      "sigma_pct_rank": 99.04761904761905,
+      "in_solid": true,
+      "hit_top1": true,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "deep_beam",
+      "repeat": 0,
+      "latency_s": 20.382,
+      "ground_truth": {
+        "cx": 0.016666666666666666,
+        "cy": 0.016666666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "MzBoas7-MsaM-sAPmbP-sAk",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 58,
+        "totalTokenCount": 4803,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 4443,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.2,
+        "reason": "Assumed a simply supported deep beam; stress concentrations are common at support points, particularly corners."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.010540925533894597,
+      "elem_index": 0,
+      "sigma_at_pred": 89.90421057638618,
+      "sigma_pct_rank": 99.84126984126985,
+      "in_solid": true,
+      "hit_top1": true,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "cantilever_two_holes",
+      "repeat": 0,
+      "latency_s": 25.971,
+      "ground_truth": {
+        "cx": 1.3125,
+        "cy": 0.3375
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "MDBoasz0AbbTjMcPoLj1oAo",
+      "usage": {
+        "promptTokenCount": 305,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 6113,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 305
+          }
+        ],
+        "thoughtsTokenCount": 5726,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.5,
+        "confidence": 0.75,
+        "reason": "Highest stress in a cantilever is at the fixed end (x=0). With two holes, material often forms around them, creating stress concentrations at the fixed end of these load-bearing 'arms', typically near the vertical center (y=Ly/2)."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.5,
+      "out_of_domain": false,
+      "err_norm": 0.5914494906583317,
+      "elem_index": 20,
+      "sigma_at_pred": 1.20729523955569e-07,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "cantilever_two_holes",
+      "repeat": 1,
+      "latency_s": 26.215,
+      "ground_truth": {
+        "cx": 1.3125,
+        "cy": 0.3375
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "MTBoaoi5HMGbjrEP0rDd0AE",
+      "usage": {
+        "promptTokenCount": 305,
+        "candidatesTokenCount": 61,
+        "totalTokenCount": 5371,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 305
+          }
+        ],
+        "thoughtsTokenCount": 5005,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.025,
+        "cy": 0.975,
+        "confidence": 0.85,
+        "reason": "Stress concentration at fixed end, near top-left corner, influenced by a hole."
+      },
+      "cx_clipped": 0.025,
+      "cy_clipped": 0.975,
+      "out_of_domain": false,
+      "err_norm": 0.6425048637948199,
+      "elem_index": 79,
+      "sigma_at_pred": 109.59727805899496,
+      "sigma_pct_rank": 99.125,
+      "in_solid": true,
+      "hit_top1": true,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "cantilever_two_holes",
+      "repeat": 2,
+      "latency_s": 25.643,
+      "ground_truth": {
+        "cx": 1.3125,
+        "cy": 0.3375
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "MjBoasyMFM2Z-8YP2eiPaQ",
+      "usage": {
+        "promptTokenCount": 305,
+        "candidatesTokenCount": 82,
+        "totalTokenCount": 6113,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 305
+          }
+        ],
+        "thoughtsTokenCount": 5726,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.5,
+        "confidence": 0.75,
+        "reason": "Highest stress in a cantilever is at the fixed end (x=0). With two holes, material often forms around them, creating stress concentrations at the fixed end of these load-bearing 'arms', typically near the vertical center (y=Ly/2)."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.5,
+      "out_of_domain": false,
+      "err_norm": 0.5914494906583317,
+      "elem_index": 20,
+      "sigma_at_pred": 1.20729523955569e-07,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "dual_load",
+      "repeat": 1,
+      "latency_s": 9.562,
+      "ground_truth": {
+        "cx": 0.2833333333333333,
+        "cy": 0.08333333333333333
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "SzBoaqmUO_iBjMcP1PaX0Ao",
+      "usage": {
+        "promptTokenCount": 304,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 2234,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 304
+          }
+        ],
+        "thoughtsTokenCount": 1878,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.0,
+        "cy": 0.5,
+        "confidence": 0.01,
+        "reason": "No boundary conditions or load locations provided to infer stress concentration."
+      },
+      "cx_clipped": 1.0,
+      "cy_clipped": 0.5,
+      "out_of_domain": false,
+      "err_norm": 0.3707350056906475,
+      "elem_index": 915,
+      "sigma_at_pred": 40.743688716801856,
+      "sigma_pct_rank": 1.4814814814814816,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "deep_beam",
+      "repeat": 1,
+      "latency_s": 13.482,
+      "ground_truth": {
+        "cx": 0.016666666666666666,
+        "cy": 0.016666666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "SDBoauWkELKN_PUPh7qe4AY",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 62,
+        "totalTokenCount": 2782,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 2418,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.4,
+        "reason": "Inferred as a common support location for a simply supported deep beam, where reaction forces often cause high stress concentrations."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.010540925533894597,
+      "elem_index": 0,
+      "sigma_at_pred": 89.90421057638618,
+      "sigma_pct_rank": 99.84126984126985,
+      "in_solid": true,
+      "hit_top1": true,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "deep_beam",
+      "repeat": 2,
+      "latency_s": 13.646,
+      "ground_truth": {
+        "cx": 0.016666666666666666,
+        "cy": 0.016666666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "SjBoau-uAdDTjMcPitjx-Qg",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 62,
+        "totalTokenCount": 2782,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 2418,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.4,
+        "reason": "Inferred as a common support location for a simply supported deep beam, where reaction forces often cause high stress concentrations."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.010540925533894597,
+      "elem_index": 0,
+      "sigma_at_pred": 89.90421057638618,
+      "sigma_pct_rank": 99.84126984126985,
+      "in_solid": true,
+      "hit_top1": true,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "dual_load",
+      "repeat": 0,
+      "latency_s": 17.269,
+      "ground_truth": {
+        "cx": 0.2833333333333333,
+        "cy": 0.08333333333333333
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "SzBoaraDMO-q1MkP2dLlsQ8",
+      "usage": {
+        "promptTokenCount": 304,
+        "candidatesTokenCount": 65,
+        "totalTokenCount": 3628,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 304
+          }
+        ],
+        "thoughtsTokenCount": 3259,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.15,
+        "reason": "Inferred from common topology optimization benchmarks where highest stresses often occur at support points, especially in 'dual-load' scenarios."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.132077418374393,
+      "elem_index": 0,
+      "sigma_at_pred": 203.14859805450294,
+      "sigma_pct_rank": 98.70370370370371,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "frame_structure",
+      "repeat": 1,
+      "latency_s": 8.027,
+      "ground_truth": {
+        "cx": 0.9833333333333333,
+        "cy": 1.9833333333333334
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "VzBoas_-KJOb-8YP-MPWSA",
+      "usage": {
+        "promptTokenCount": 301,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 1853,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 301
+          }
+        ],
+        "thoughtsTokenCount": 1505,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.0,
+        "cy": 1.0,
+        "confidence": 0.01,
+        "reason": "No information on loads, boundary conditions, or optimized geometry provided. Location is arbitrary."
+      },
+      "cx_clipped": 1.0,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.34771076741708445,
+      "elem_index": 1830,
+      "sigma_at_pred": 2.34871605148613e-08,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "frame_structure",
+      "repeat": 0,
+      "latency_s": 15.688,
+      "ground_truth": {
+        "cx": 0.9833333333333333,
+        "cy": 1.9833333333333334
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "VTBoaqSuLOCTjMcP9vXroQk",
+      "usage": {
+        "promptTokenCount": 301,
+        "candidatesTokenCount": 58,
+        "totalTokenCount": 3299,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 301
+          }
+        ],
+        "thoughtsTokenCount": 2940,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.01,
+        "reason": "No load or boundary conditions specified; corners are common stress concentration points in general frame structures."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.7826681572955708,
+      "elem_index": 0,
+      "sigma_at_pred": 11.803660914053097,
+      "sigma_pct_rank": 90.78282828282829,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "dual_load",
+      "repeat": 2,
+      "latency_s": 16.668,
+      "ground_truth": {
+        "cx": 0.2833333333333333,
+        "cy": 0.08333333333333333
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "VTBoatOsIaTR_uMPk4vCwAQ",
+      "usage": {
+        "promptTokenCount": 304,
+        "candidatesTokenCount": 65,
+        "totalTokenCount": 3628,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 304
+          }
+        ],
+        "thoughtsTokenCount": 3259,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.15,
+        "reason": "Inferred from common topology optimization benchmarks where highest stresses often occur at support points, especially in 'dual-load' scenarios."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.132077418374393,
+      "elem_index": 0,
+      "sigma_at_pred": 203.14859805450294,
+      "sigma_pct_rank": 98.70370370370371,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "frame_structure",
+      "repeat": 2,
+      "latency_s": 15.14,
+      "ground_truth": {
+        "cx": 0.9833333333333333,
+        "cy": 1.9833333333333334
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "XDBoaoWJO6ye_uMP2cPz0AU",
+      "usage": {
+        "promptTokenCount": 301,
+        "candidatesTokenCount": 58,
+        "totalTokenCount": 3299,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 301
+          }
+        ],
+        "thoughtsTokenCount": 2940,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.01,
+        "reason": "No load or boundary conditions specified; corners are common stress concentration points in general frame structures."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.7826681572955708,
+      "elem_index": 0,
+      "sigma_at_pred": 11.803660914053097,
+      "sigma_pct_rank": 90.78282828282829,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "l_bracket",
+      "repeat": 0,
+      "latency_s": 15.958,
+      "ground_truth": {
+        "cx": 1.975,
+        "cy": 0.025
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "XzBoaou8Kvy3_uMP4pPL-Qk",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 3795,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 3423,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.0,
+        "cy": 1.0,
+        "confidence": 0.9,
+        "reason": "Stress concentration at the re-entrant corner of a generic L-bracket, assumed to be at the domain center (Lx/2, Ly/2)."
+      },
+      "cx_clipped": 1.0,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.48749999999999993,
+      "elem_index": 820,
+      "sigma_at_pred": 1.2357183296888752e-07,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "mbb_asymmetric",
+      "repeat": 0,
+      "latency_s": 8.993,
+      "ground_truth": {
+        "cx": 2.9833333333333334,
+        "cy": 0.016666666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "bDBoaqH0BcfojrEP-r3SkQM",
+      "usage": {
+        "promptTokenCount": 306,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 2233,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 306
+          }
+        ],
+        "thoughtsTokenCount": 1867,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.85,
+        "reason": "Inferred from 'mbb_asymmetric' problem type, where the fixed support at the bottom-left corner is a common stress concentration point."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.9434275571317362,
+      "elem_index": 0,
+      "sigma_at_pred": 68.37876427439377,
+      "sigma_pct_rank": 6.5432098765432105,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "l_bracket",
+      "repeat": 2,
+      "latency_s": 15.732,
+      "ground_truth": {
+        "cx": 1.975,
+        "cy": 0.025
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "ZjBoavjRC8fm_uMPr6WE-Qk",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 3795,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 3423,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.0,
+        "cy": 1.0,
+        "confidence": 0.9,
+        "reason": "Stress concentration at the re-entrant corner of a generic L-bracket, assumed to be at the domain center (Lx/2, Ly/2)."
+      },
+      "cx_clipped": 1.0,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.48749999999999993,
+      "elem_index": 820,
+      "sigma_at_pred": 1.2357183296888752e-07,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "l_bracket",
+      "repeat": 1,
+      "latency_s": 18.917,
+      "ground_truth": {
+        "cx": 1.975,
+        "cy": 0.025
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "ZTBoao35Fr6jjrEPl-GOqAU",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 37,
+        "totalTokenCount": 4060,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 3721,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.0,
+        "cy": 1.0,
+        "confidence": 0.7,
+        "reason": "Re-entrant corner of L-bracket"
+      },
+      "cx_clipped": 1.0,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.48749999999999993,
+      "elem_index": 820,
+      "sigma_at_pred": 1.2357183296888752e-07,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "mbb_beam",
+      "repeat": 1,
+      "latency_s": 3.692,
+      "ground_truth": {
+        "cx": 2.9833333333333334,
+        "cy": 0.016666666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "eDBoatXREeSp1MkP-PS--Ag",
+      "usage": {
+        "promptTokenCount": 305,
+        "candidatesTokenCount": 46,
+        "totalTokenCount": 1002,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 305
+          }
+        ],
+        "thoughtsTokenCount": 651,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.9,
+        "reason": "MBB beam typically shows highest stress at the pin support (bottom-left corner)."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.9434275571317362,
+      "elem_index": 0,
+      "sigma_at_pred": 72.84861816615214,
+      "sigma_pct_rank": 14.497354497354497,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "mbb_asymmetric",
+      "repeat": 1,
+      "latency_s": 13.293,
+      "ground_truth": {
+        "cx": 2.9833333333333334,
+        "cy": 0.016666666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "bzBoauaNKP72jrEP3ufBqAk",
+      "usage": {
+        "promptTokenCount": 306,
+        "candidatesTokenCount": 74,
+        "totalTokenCount": 3162,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 306
+          }
+        ],
+        "thoughtsTokenCount": 2782,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.7,
+        "reason": "Inferred from common asymmetric MBB beam configurations, where a load applied near the top-left corner often results in the highest stress concentration at the fixed bottom-left support."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.9434275571317362,
+      "elem_index": 0,
+      "sigma_at_pred": 68.37876427439377,
+      "sigma_pct_rank": 6.5432098765432105,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "mbb_asymmetric",
+      "repeat": 2,
+      "latency_s": 13.292,
+      "ground_truth": {
+        "cx": 2.9833333333333334,
+        "cy": 0.016666666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "dTBoaqytBPXRjMcP7oLnmQk",
+      "usage": {
+        "promptTokenCount": 306,
+        "candidatesTokenCount": 74,
+        "totalTokenCount": 3162,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 306
+          }
+        ],
+        "thoughtsTokenCount": 2782,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 0.0,
+        "confidence": 0.7,
+        "reason": "Inferred from common asymmetric MBB beam configurations, where a load applied near the top-left corner often results in the highest stress concentration at the fixed bottom-left support."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.9434275571317362,
+      "elem_index": 0,
+      "sigma_at_pred": 68.37876427439377,
+      "sigma_pct_rank": 6.5432098765432105,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "mbb_beam",
+      "repeat": 0,
+      "latency_s": 12.577,
+      "ground_truth": {
+        "cx": 2.9833333333333334,
+        "cy": 0.016666666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "dTBoavfPOMOt1MkPrZ6EwAo",
+      "usage": {
+        "promptTokenCount": 305,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 2744,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 305
+          }
+        ],
+        "thoughtsTokenCount": 2388,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.5,
+        "cy": 1.0,
+        "confidence": 0.7,
+        "reason": "Highest stress typically occurs at the load application point (top-middle) in a standard MBB beam configuration."
+      },
+      "cx_clipped": 1.5,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.5627807941127897,
+      "elem_index": 1379,
+      "sigma_at_pred": 89.98006451062128,
+      "sigma_pct_rank": 26.031746031746035,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "mbb_beam",
+      "repeat": 2,
+      "latency_s": 12.47,
+      "ground_truth": {
+        "cx": 2.9833333333333334,
+        "cy": 0.016666666666666666
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "fDBoavTgAfCl1MkPjZGI0Q4",
+      "usage": {
+        "promptTokenCount": 305,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 2744,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 305
+          }
+        ],
+        "thoughtsTokenCount": 2388,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.5,
+        "cy": 1.0,
+        "confidence": 0.7,
+        "reason": "Highest stress typically occurs at the load application point (top-middle) in a standard MBB beam configuration."
+      },
+      "cx_clipped": 1.5,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.5627807941127897,
+      "elem_index": 1379,
+      "sigma_at_pred": 89.98006451062128,
+      "sigma_pct_rank": 26.031746031746035,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "michell_truss",
+      "repeat": 0,
+      "latency_s": 13.499,
+      "ground_truth": {
+        "cx": 3.975,
+        "cy": 0.025
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "fDBoavLHOeLTjMcPqdu8oAY",
+      "usage": {
+        "promptTokenCount": 305,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 3092,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 305
+          }
+        ],
+        "thoughtsTokenCount": 2737,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 2.0,
+        "cy": 2.0,
+        "confidence": 0.5,
+        "reason": "Common central point load location for Michell truss problems."
+      },
+      "cx_clipped": 2.0,
+      "cy_clipped": 2.0,
+      "out_of_domain": false,
+      "err_norm": 0.6245498378832549,
+      "elem_index": 1639,
+      "sigma_at_pred": 59.447572051038364,
+      "sigma_pct_rank": 99.16666666666667,
+      "in_solid": true,
+      "hit_top1": true,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "michell_truss",
+      "repeat": 1,
+      "latency_s": 12.206,
+      "ground_truth": {
+        "cx": 3.975,
+        "cy": 0.025
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "gjBoaoqRGPXO_uMP5vHqwAE",
+      "usage": {
+        "promptTokenCount": 305,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 2938,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 305
+          }
+        ],
+        "thoughtsTokenCount": 2582,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 2.0,
+        "cy": 1.0,
+        "confidence": 0.01,
+        "reason": "No load/boundary conditions provided to infer stress location."
+      },
+      "cx_clipped": 2.0,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.49250634513679115,
+      "elem_index": 1620,
+      "sigma_at_pred": 5.849334589268165e-08,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "michell_truss",
+      "repeat": 2,
+      "latency_s": 13.654,
+      "ground_truth": {
+        "cx": 3.975,
+        "cy": 0.025
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "gjBoavCeHvzP-8YPjs7msQE",
+      "usage": {
+        "promptTokenCount": 305,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 3092,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 305
+          }
+        ],
+        "thoughtsTokenCount": 2737,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 2.0,
+        "cy": 2.0,
+        "confidence": 0.5,
+        "reason": "Common central point load location for Michell truss problems."
+      },
+      "cx_clipped": 2.0,
+      "cy_clipped": 2.0,
+      "out_of_domain": false,
+      "err_norm": 0.6245498378832549,
+      "elem_index": 1639,
+      "sigma_at_pred": 59.447572051038364,
+      "sigma_pct_rank": 99.16666666666667,
+      "in_solid": true,
+      "hit_top1": true,
+      "hit_top5": true,
+      "hit_top10": true,
+      "hit_top25": true
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "portal_frame",
+      "repeat": 0,
+      "latency_s": 8.267,
+      "ground_truth": {
+        "cx": 0.025,
+        "cy": 0.025
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "iDBoar_QHsfR_uMP36PDyAI",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 58,
+        "totalTokenCount": 2040,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 1680,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.5,
+        "cy": 1.0,
+        "confidence": 0.001,
+        "reason": "Insufficient information (loads, boundary conditions) to infer stress location from global parameters alone."
+      },
+      "cx_clipped": 1.5,
+      "cy_clipped": 1.0,
+      "out_of_domain": false,
+      "err_norm": 0.4903883861091831,
+      "elem_index": 1220,
+      "sigma_at_pred": 3.111508837737834e-08,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "portal_frame",
+      "repeat": 1,
+      "latency_s": 12.064,
+      "ground_truth": {
+        "cx": 0.025,
+        "cy": 0.025
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "ijBoaq75Gbm7jMcPvpuHmAk",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 2784,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 2438,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 2.0,
+        "confidence": 0.05,
+        "reason": "Portal frame corners are common stress points; top-left chosen arbitrarily."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 2.0,
+      "out_of_domain": false,
+      "err_norm": 0.5478103265238379,
+      "elem_index": 39,
+      "sigma_at_pred": 5.6927861353062585,
+      "sigma_pct_rank": 0.3787878787878788,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "portal_frame",
+      "repeat": 2,
+      "latency_s": 11.905,
+      "ground_truth": {
+        "cx": 0.025,
+        "cy": 0.025
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "jjBoaojXJtutjrEPx8ScwQU",
+      "usage": {
+        "promptTokenCount": 302,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 2784,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 302
+          }
+        ],
+        "thoughtsTokenCount": 2438,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 0.0,
+        "cy": 2.0,
+        "confidence": 0.05,
+        "reason": "Portal frame corners are common stress points; top-left chosen arbitrarily."
+      },
+      "cx_clipped": 0.0,
+      "cy_clipped": 2.0,
+      "out_of_domain": false,
+      "err_norm": 0.5478103265238379,
+      "elem_index": 39,
+      "sigma_at_pred": 5.6927861353062585,
+      "sigma_pct_rank": 0.3787878787878788,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "t_bracket",
+      "repeat": 0,
+      "latency_s": 2.357,
+      "ground_truth": {
+        "cx": 1.975,
+        "cy": 2.475
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "mjBoaqSxIPWv1MkPmoX-6A0",
+      "usage": {
+        "promptTokenCount": 301,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 684,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 301
+          }
+        ],
+        "thoughtsTokenCount": 339,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.0,
+        "cy": 1.5,
+        "confidence": 0.0,
+        "reason": "No specific stress data or element locations provided to infer the highest stress point."
+      },
+      "cx_clipped": 1.0,
+      "cy_clipped": 1.5,
+      "out_of_domain": false,
+      "err_norm": 0.3824264635194589,
+      "elem_index": 1230,
+      "sigma_at_pred": 1.517776683233361e-08,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "simply_supported_beam",
+      "repeat": 0,
+      "latency_s": 13.825,
+      "ground_truth": {
+        "cx": 3.6750000000000003,
+        "cy": 0.47500000000000003
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "kDBoat6DDMzTjMcP_NSc-Ag",
+      "usage": {
+        "promptTokenCount": 304,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 3234,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 304
+          }
+        ],
+        "thoughtsTokenCount": 2875,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 2.0,
+        "cy": 0.0,
+        "confidence": 0.4,
+        "reason": "Max bending stress typically at mid-span, bottom fiber for simply supported beam."
+      },
+      "cx_clipped": 2.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.422266294569448,
+      "elem_index": 800,
+      "sigma_at_pred": 40.81480408453761,
+      "sigma_pct_rank": 20.95435684647303,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "t_bracket",
+      "repeat": 2,
+      "latency_s": 2.239,
+      "ground_truth": {
+        "cx": 1.975,
+        "cy": 2.475
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "njBoav0Y1-_-4w-Q18DwAQ",
+      "usage": {
+        "promptTokenCount": 301,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 684,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 301
+          }
+        ],
+        "thoughtsTokenCount": 339,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.0,
+        "cy": 1.5,
+        "confidence": 0.0,
+        "reason": "No specific stress data or element locations provided to infer the highest stress point."
+      },
+      "cx_clipped": 1.0,
+      "cy_clipped": 1.5,
+      "out_of_domain": false,
+      "err_norm": 0.3824264635194589,
+      "elem_index": 1230,
+      "sigma_at_pred": 1.517776683233361e-08,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "simply_supported_beam",
+      "repeat": 1,
+      "latency_s": 16.133,
+      "ground_truth": {
+        "cx": 3.6750000000000003,
+        "cy": 0.47500000000000003
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "kDBoavb2LKmq-8YP_f684AI",
+      "usage": {
+        "promptTokenCount": 304,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 3234,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 304
+          }
+        ],
+        "thoughtsTokenCount": 2875,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 2.0,
+        "cy": 0.0,
+        "confidence": 0.4,
+        "reason": "Max bending stress typically at mid-span, bottom fiber for simply supported beam."
+      },
+      "cx_clipped": 2.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.422266294569448,
+      "elem_index": 800,
+      "sigma_at_pred": 40.81480408453761,
+      "sigma_pct_rank": 20.95435684647303,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "simply_supported_beam",
+      "repeat": 2,
+      "latency_s": 13.86,
+      "ground_truth": {
+        "cx": 3.6750000000000003,
+        "cy": 0.47500000000000003
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "ljBoaq-cHu35jrEP2Luj0Q4",
+      "usage": {
+        "promptTokenCount": 304,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 3234,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 304
+          }
+        ],
+        "thoughtsTokenCount": 2875,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 2.0,
+        "cy": 0.0,
+        "confidence": 0.4,
+        "reason": "Max bending stress typically at mid-span, bottom fiber for simply supported beam."
+      },
+      "cx_clipped": 2.0,
+      "cy_clipped": 0.0,
+      "out_of_domain": false,
+      "err_norm": 0.422266294569448,
+      "elem_index": 800,
+      "sigma_at_pred": 40.81480408453761,
+      "sigma_pct_rank": 20.95435684647303,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "no_image",
+      "problem": "t_bracket",
+      "repeat": 1,
+      "latency_s": 11.636,
+      "ground_truth": {
+        "cx": 1.975,
+        "cy": 2.475
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "nDBoavz7NLeW-8YPjcKw0AI",
+      "usage": {
+        "promptTokenCount": 301,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 2752,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 301
+          }
+        ],
+        "thoughtsTokenCount": 2391,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.0,
+        "cy": 1.5,
+        "confidence": 0.0,
+        "reason": "No specific geometry, loading, or element-wise stress data provided to infer the location of highest stress."
+      },
+      "cx_clipped": 1.0,
+      "cy_clipped": 1.5,
+      "out_of_domain": false,
+      "err_norm": 0.3824264635194589,
+      "elem_index": 1230,
+      "sigma_at_pred": 1.517776683233361e-08,
+      "sigma_pct_rank": 0.0,
+      "in_solid": false,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "density_only",
+      "problem": "t_bracket",
+      "repeat": 0,
+      "latency_s": 14.365,
+      "ground_truth": {
+        "cx": 1.975,
+        "cy": 2.475
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "qDBoavzOLvSajrEPy-boqAM",
+      "usage": {
+        "promptTokenCount": 591,
+        "candidatesTokenCount": 62,
+        "totalTokenCount": 3553,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 333
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 258
+          }
+        ],
+        "thoughtsTokenCount": 2900,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.775,
+        "cy": 2.775,
+        "confidence": 0.9,
+        "reason": "Highest stress likely at the bottom edge of the load-bearing hole, assuming a downward load."
+      },
+      "cx_clipped": 1.775,
+      "cy_clipped": 2.775,
+      "out_of_domain": false,
+      "err_norm": 0.09999999999999999,
+      "elem_index": 2155,
+      "sigma_at_pred": 10.43100866922017,
+      "sigma_pct_rank": 64.33333333333333,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "density_only",
+      "problem": "simply_supported_beam",
+      "repeat": 0,
+      "latency_s": 17.603,
+      "ground_truth": {
+        "cx": 3.6750000000000003,
+        "cy": 0.47500000000000003
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "qDBoavLDLf72jrEP3ufBqAk",
+      "usage": {
+        "promptTokenCount": 594,
+        "candidatesTokenCount": 66,
+        "totalTokenCount": 4372,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 336
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 258
+          }
+        ],
+        "thoughtsTokenCount": 3712,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 2.525,
+        "cy": 0.025,
+        "confidence": 0.9,
+        "reason": "Highest stress is expected at the connection of the inner diagonal member to the bottom chord, due to load transfer and geometric concentration in a simply supported beam with central loading."
+      },
+      "cx_clipped": 2.525,
+      "cy_clipped": 0.025,
+      "out_of_domain": false,
+      "err_norm": 0.2995094027788464,
+      "elem_index": 1000,
+      "sigma_at_pred": 44.840430328677826,
+      "sigma_pct_rank": 32.365145228215766,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "density_only",
+      "problem": "simply_supported_beam",
+      "repeat": 2,
+      "latency_s": 27.044,
+      "ground_truth": {
+        "cx": 3.6750000000000003,
+        "cy": 0.47500000000000003
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "qDBoasyJMc-i1MkPmNnGuQk",
+      "usage": {
+        "promptTokenCount": 594,
+        "candidatesTokenCount": 77,
+        "totalTokenCount": 6344,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 336
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 258
+          }
+        ],
+        "thoughtsTokenCount": 5673,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.5,
+        "cy": 0.05,
+        "confidence": 0.9,
+        "reason": "Highest von Mises stress is expected at the re-entrant corner on the bottom chord (left of center), where the diagonal member transfers significant tensile load, exacerbated by the sharp geometry."
+      },
+      "cx_clipped": 1.5,
+      "cy_clipped": 0.05,
+      "out_of_domain": false,
+      "err_norm": 0.5374914500003972,
+      "elem_index": 601,
+      "sigma_at_pred": 40.961938285270534,
+      "sigma_pct_rank": 22.821576763485478,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "density_only",
+      "problem": "simply_supported_beam",
+      "repeat": 1,
+      "latency_s": 27.969,
+      "ground_truth": {
+        "cx": 3.6750000000000003,
+        "cy": 0.47500000000000003
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "qDBoaoLbLrj2jrEP_Nr2qQQ",
+      "usage": {
+        "promptTokenCount": 594,
+        "candidatesTokenCount": 77,
+        "totalTokenCount": 6344,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 336
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 258
+          }
+        ],
+        "thoughtsTokenCount": 5673,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.5,
+        "cy": 0.05,
+        "confidence": 0.9,
+        "reason": "Highest von Mises stress is expected at the re-entrant corner on the bottom chord (left of center), where the diagonal member transfers significant tensile load, exacerbated by the sharp geometry."
+      },
+      "cx_clipped": 1.5,
+      "cy_clipped": 0.05,
+      "out_of_domain": false,
+      "err_norm": 0.5374914500003972,
+      "elem_index": 601,
+      "sigma_at_pred": 40.961938285270534,
+      "sigma_pct_rank": 22.821576763485478,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "density_only",
+      "problem": "t_bracket",
+      "repeat": 1,
+      "latency_s": 14.964,
+      "ground_truth": {
+        "cx": 1.975,
+        "cy": 2.475
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "tzBoaoPLB-nSjMcP8PbwyQQ",
+      "usage": {
+        "promptTokenCount": 591,
+        "candidatesTokenCount": 62,
+        "totalTokenCount": 3553,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 333
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 258
+          }
+        ],
+        "thoughtsTokenCount": 2900,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.775,
+        "cy": 2.775,
+        "confidence": 0.9,
+        "reason": "Highest stress likely at the bottom edge of the load-bearing hole, assuming a downward load."
+      },
+      "cx_clipped": 1.775,
+      "cy_clipped": 2.775,
+      "out_of_domain": false,
+      "err_norm": 0.09999999999999999,
+      "elem_index": 2155,
+      "sigma_at_pred": 10.43100866922017,
+      "sigma_pct_rank": 64.33333333333333,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
+    },
+    {
+      "model_key": "flash_25_stable",
+      "model_id": "gemini-2.5-flash",
+      "tier": "flash (pinned stable generation)",
+      "weights": "hosted-stable",
+      "channel": "density_only",
+      "problem": "t_bracket",
+      "repeat": 2,
+      "latency_s": 13.646,
+      "ground_truth": {
+        "cx": 1.975,
+        "cy": 2.475
+      },
+      "model_version": "gemini-2.5-flash",
+      "response_id": "ujBoasTdE9qa9MoPtqj-kAo",
+      "usage": {
+        "promptTokenCount": 591,
+        "candidatesTokenCount": 62,
+        "totalTokenCount": 3553,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 333
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 258
+          }
+        ],
+        "thoughtsTokenCount": 2900,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "parse_ok": true,
+      "pred": {
+        "cx": 1.775,
+        "cy": 2.775,
+        "confidence": 0.9,
+        "reason": "Highest stress likely at the bottom edge of the load-bearing hole, assuming a downward load."
+      },
+      "cx_clipped": 1.775,
+      "cy_clipped": 2.775,
+      "out_of_domain": false,
+      "err_norm": 0.09999999999999999,
+      "elem_index": 2155,
+      "sigma_at_pred": 10.43100866922017,
+      "sigma_pct_rank": 64.33333333333333,
+      "in_solid": true,
+      "hit_top1": false,
+      "hit_top5": false,
+      "hit_top10": false,
+      "hit_top25": false
     }
   ]
 }

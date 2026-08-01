@@ -313,7 +313,7 @@ def main() -> int:
                 f"  {label:18s} "
                 f"{c['steps_with_all_gates_passing']:.0f}/"
                 f"{c['n_design_steps']:.0f} steps "
-                f"({c['avoidable_call_share_pct']:.0f}% of calls avoidable "
+                f"({c['avoidable_call_share_pct']:.0f}% of steps; avoidable "
                 f"by gate-triggered skipping)")
 
     txt = "\n".join(lines)

@@ -447,7 +447,7 @@ def main() -> int:
 
     for ax, (key, lab) in zip(
             axes[:2],
-            [("mean_err", "mean normalised localization error"),
+            [("mean_err", "mean normalized localization error"),
              ("hit5", "fraction landing in top-5% stress band")]):
         for i, c in enumerate(CHANNEL_ORDER):
             vals = [(summary["no_singular"].get(m, {}).get(c) or {}).get(key,

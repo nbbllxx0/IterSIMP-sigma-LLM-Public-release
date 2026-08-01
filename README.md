@@ -7,7 +7,7 @@ Stress-Aware Topology Optimization**
 
 - arXiv: <https://arxiv.org/abs/2605.19110>
 - DOI: <https://doi.org/10.48550/arXiv.2605.19110>
-- Public repository: <https://github.com/nbbllxx0/IterSIMP-sigma-LLM-Assisted-Spatial-Interventions-for-Stress-Aware-Topology-Optimization>
+- Public repository: <https://github.com/nbbllxx0/IterSIMP-sigma-LLM-Public-release>
 
 This is a code-side release. It provides the solver, benchmark definitions,
 controller implementations, experiment orchestration, analysis scripts, and

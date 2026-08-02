@@ -27,8 +27,10 @@ Three questions are answered from the archived artefacts, with no new runs:
      the LLM condition against that control.
 
 Token prices are supplied on the command line so the arithmetic is transparent
-and can be re-run at whatever the current rate card says; defaults are the
-published Gemini 3.1 Flash-Lite rates in USD per million tokens.
+and can be re-run at whatever the current rate card says.  The defaults are
+the standard-tier Gemini 3.1 Flash-Lite list rates in USD per million tokens,
+$0.25 input and $1.50 output; the retained records carry serviceTier
+"standard", so the batch and flex rates do not apply.
 """
 
 from __future__ import annotations
@@ -101,9 +103,9 @@ def collect_audits(cond_dir: str) -> list[dict]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
-    ap.add_argument("--price-in", type=float, default=0.10,
+    ap.add_argument("--price-in", type=float, default=0.25,
                     help="USD per million input tokens")
-    ap.add_argument("--price-out", type=float, default=0.40,
+    ap.add_argument("--price-out", type=float, default=1.50,
                     help="USD per million output tokens")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)

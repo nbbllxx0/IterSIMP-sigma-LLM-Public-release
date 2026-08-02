@@ -346,10 +346,11 @@ def main() -> int:
     report = {
         "n_records": len(rows),
         "n_salvaged_by_model": dict(n_salvaged),
-        "salvage_note": "responses whose trailing JSON was truncated by the "
-                        "output-token budget but which had already emitted "
-                        "cx/cy; recovered by field extraction and counted "
-                        "separately from strict parses",
+        "salvage_note": "responses that finished normally but were emitted "
+                        "without a closing brace, leaving the object "
+                        "unparseable although cx/cy were already written; "
+                        "recovered by field extraction and counted separately "
+                        "from strict parses",
         "singularity_radius_frac": SINGULARITY_RADIUS_FRAC,
         "n_problems_with_singular_argmax": n_singular,
         "n_problems": len(targets),

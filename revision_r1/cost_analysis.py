@@ -29,8 +29,10 @@ Three questions are answered from the archived artefacts, with no new runs:
 Token prices are supplied on the command line so the arithmetic is transparent
 and can be re-run at whatever the current rate card says.  The defaults are
 the standard-tier Gemini 3.1 Flash-Lite list rates in USD per million tokens,
-$0.25 input and $1.50 output; the retained records carry serviceTier
-"standard", so the batch and flex rates do not apply.
+$0.25 input and $1.50 output.  The token counts are measured; the dollar
+figures are a list-price equivalent computed from them.  The fixed-volume
+records do not carry a billing tier, so the tier is an assumption, not an
+observation, and the batch and flex rates would give lower figures.
 """
 
 from __future__ import annotations

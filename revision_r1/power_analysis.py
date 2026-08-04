@@ -24,7 +24,7 @@ This script replaces that framing with an explicit resolution analysis:
   8. Distribution-free sign test as a secondary diagnostic.
 
 Input is the published aggregate artefact ``results/postfix/final_table4_agg.json``
-(the exact file behind manuscript Table 2), read read-only.  Nothing outside
+(the exact file behind manuscript Table 5), read-only.  Nothing outside
 the revision folder is written.
 """
 
@@ -42,7 +42,7 @@ from scipy import stats
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _ROOT = os.path.abspath(os.path.join(_HERE, ".."))
 
-# The 16 two-dimensional benchmark problems, in manuscript Table 2 order.
+# The 16 two-dimensional benchmark problems, in manuscript Table 5 order.
 PROBLEMS_2D = [
     "asymmetric_low_vf", "bridge_sparse", "bridge_with_hole", "cantilever_15pct",
     "cantilever_basic", "cantilever_two_holes", "deep_beam", "dual_load",

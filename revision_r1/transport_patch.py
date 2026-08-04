@@ -32,7 +32,7 @@ parameters differ from the published pipeline:
 
 Every call additionally appends one JSON line to ``E2_TELEMETRY_PATH`` with the
 pinned model id, the served ``modelVersion``, latency, finish reason and token
-counts, which feeds the cost cost accounting.
+counts, which feeds the cost accounting.
 """
 
 from __future__ import annotations

@@ -19,7 +19,7 @@ compatibility).  No file in the original code base is modified.
 Per-call audit records (pinned model id, redacted request, raw response with
 the served ``modelVersion``, parsed actions, rendered input images) are written
 by the pipeline's own ``llm_audit`` mechanism inside the results directory, and
-a flat telemetry JSONL is accumulated for the cost cost accounting.
+a flat telemetry JSONL is accumulated for the cost accounting.
 """
 
 from __future__ import annotations

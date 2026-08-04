@@ -30,7 +30,7 @@ records and separates three effects that the published layout conflates:
      comparison is not distorted by which slots survived.
 
 The complementary evidence on what the image channel does contribute comes from
-the grounding grounding probe, which measures localization with and without the images
+the grounding probe, which measures localization with and without the images
 directly; this script emits the numbers needed to place the two side by side.
 """
 
@@ -244,10 +244,11 @@ def main() -> int:
         L.append(f"  {m:20s} common to all 8 conditions: "
                  f"{paired_sets[m]['n_common']:2d}/{len(problems)} problems")
     L += ["",
-          "  The published table prints '9/16 paired problems' against all three",
-          "  ratio columns.  That count applies to the feasibility-conditioned",
-          "  columns only; retained-any is paired over all 16 problems because it",
-          "  ignores feasibility by construction.",
+          "  The table as originally submitted printed '9/16 paired problems'",
+          "  against all three ratio columns.  That count applies to the",
+          "  feasibility-conditioned columns only; retained-any is paired over",
+          "  all 16 problems because it ignores feasibility by construction.",
+          "  The revised table reports the two counts separately.",
           "",
           "-" * 100,
           "  (2) Ratios vs rule-based control (geometric mean; lower = lower compliance)",

@@ -153,7 +153,7 @@ def main() -> int:
     gap = llm_t - rule_t
     report["controller_policy_overhead"] = {
         "source": "results/postfix/{llm,rule}_2d[_rest] iteration traces "
-                  "(the trees behind manuscript Table 2)",
+                  "(the trees behind manuscript Table 5)",
         "n_problems": len(keys),
         "total_llm_s": float(llm_t.sum()),
         "total_rule_s": float(rule_t.sum()),

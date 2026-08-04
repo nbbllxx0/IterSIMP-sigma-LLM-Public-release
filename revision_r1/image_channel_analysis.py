@@ -7,16 +7,19 @@ compliance ratio than the full dual-image condition, and the full method is the
 only condition worse than the rule baseline on feasible-final compliance.  If
 removing the images does not hurt, what is the image channel contributing?
 
-The question is fair and the table as published invites exactly this reading.
-This script re-derives every number in that table from the archived per-problem
-records and separates three effects that the published layout conflates:
+The question is fair, and the table as originally submitted invited exactly
+this reading.  This script re-derives every number in that table from the
+archived per-problem records and separates three effects that the submitted
+layout conflated:
 
   1. **Different paired sets.**  The feasibility-conditioned ratios are computed
      over the 9 problems where every compared condition produced an
      all-gate-passing state.  The retained-any ratio is computed over all 16
-     problems, because it ignores feasibility by construction.  The published
-     table prints "9/16" against all three ratio columns, so the retained-any
-     column is being read as though it shared the 9-problem set.  It does not.
+     problems, because it ignores feasibility by construction.  The table as
+     originally submitted printed "9/16" against all three ratio columns, so
+     the retained-any column was read as though it shared the 9-problem set.
+     It does not; the revised table reports the two counts separately, 9/16 for
+     the feasibility-conditioned columns and 16/16 for retained-any.
 
   2. **What retained-any actually rewards.**  Retained-any is the lowest
      compliance seen anywhere along a trace, feasible or not.  A condition that
@@ -100,7 +103,7 @@ def main() -> int:
             "n_common": len(common_all),
         }
 
-    # ------------------------------------ (2) ratios, as published vs common
+    # ------------------------------------ (2) ratios, as submitted vs common
     ratios = {}
     for metric in METRICS:
         common = set(paired_sets[metric]["common_to_all_conditions"])
@@ -312,7 +315,7 @@ def main() -> int:
     L += ["",
           "  On the 9 problems where an all-gate-passing design exists at all,",
           "  every condition is within a fraction of a percent of the rule",
-          "  baseline.  The entire spread in the published C_any column is",
+          "  baseline.  The entire spread in the reported C_any column is",
           "  generated on the 7 problems where NO condition ever produces a",
           "  feasible design, i.e. it measures how far a trace can drive",
           "  compliance while remaining infeasible."]

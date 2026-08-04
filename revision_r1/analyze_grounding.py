@@ -501,9 +501,13 @@ def main() -> int:
                     family="monospace",
                     ha="center" if below else "left", va=va,
                     xytext=(0, -8) if below else (7, -3),
-                    textcoords="offset points")
-    ax.plot([lo - pad, hi + pad], [lo - pad, hi + pad], "k--", lw=1)
-    ax.set_xlim(lo - pad, hi + 3.4 * pad)
+                    textcoords="offset points", zorder=5,
+                    bbox=dict(facecolor="white", edgecolor="none",
+                              boxstyle="square,pad=0.15", alpha=0.85))
+    # Under the captions, not across them.
+    ax.plot([lo - pad, hi + pad], [lo - pad, hi + pad], "k--", lw=1, zorder=1)
+    # The widest caption stack is ~29 monospace characters; leave it room.
+    ax.set_xlim(lo - pad, hi + 4.3 * pad)
     ax.set_ylim(lo - 1.7 * pad, hi + pad)
     ax.set_xlabel("dual-image error", fontsize=9.5)
     ax.set_ylabel("stress-only error", fontsize=9.5)

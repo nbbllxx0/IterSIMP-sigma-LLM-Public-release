@@ -275,7 +275,7 @@ def main() -> int:
     ax.plot(gt_x, gt_y, "kx", ms=11, mew=2.5, label="numerical hotspot")
     ax.add_patch(mpatches.Circle((cx, cy), radius, fill=False, ec="w",
                                  lw=2.5, ls="--"))
-    ax.plot(cx, cy, "wo", ms=7, mec="k", label="proposed centre")
+    ax.plot(cx, cy, "wo", ms=7, mec="k", label="proposed center")
     ax.legend(fontsize=7, loc="lower right")
     ax.set_title(f"(c) Proposal (cx,cy,r) = ({cx}, {cy}, {radius})", fontsize=10)
 
@@ -316,7 +316,7 @@ def main() -> int:
         f"{bands['seed_frac_in_top5pct']:.2f}"
     )
     ax.text(0.0, 0.98, txt, va="top", ha="left", family="monospace",
-            fontsize=8.4, transform=ax.transAxes)
+            fontsize=10.2, transform=ax.transAxes)
     ax.set_title("(f) Audit trail", fontsize=10)
 
     for a in axes.ravel()[:5]:

@@ -77,7 +77,8 @@ CONDITION_DIRS = {
 
 def collect_traces(cond_dir: str) -> list[dict]:
     out = []
-    for p in glob.glob(os.path.join(cond_dir, "*", "*", "iteration_trace.json")):
+    for p in glob.glob(os.path.join(cond_dir, "**", "iteration_trace.json"),
+                       recursive=True):
         try:
             t = json.load(open(p, encoding="utf-8"))
         except Exception:                                      # noqa: BLE001
@@ -90,8 +91,8 @@ def collect_traces(cond_dir: str) -> list[dict]:
 
 def collect_audits(cond_dir: str) -> list[dict]:
     out = []
-    for p in glob.glob(os.path.join(cond_dir, "*", "*", "llm_audit", "*",
-                                    "audit_summary.json")):
+    for p in glob.glob(os.path.join(cond_dir, "**", "llm_audit", "*",
+                                    "audit_summary.json"), recursive=True):
         try:
             a = json.load(open(p, encoding="utf-8"))
         except Exception:                                      # noqa: BLE001
@@ -117,7 +118,7 @@ def main() -> int:
 
     # ---------------------------------------------------------------- (1)
     # Controller-policy benchmark overhead, recomputed from the post-fix traces
-    # that back manuscript Table 2.  Each trace records a total wall time and a
+    # that back manuscript Table 5.  Each trace records a total wall time and a
     # per-step solver wall time, so the gap can be split into solver work and
     # everything outside the solver (rendering, controller, provider call).
     def tree_stats(pats: list[str]) -> dict:

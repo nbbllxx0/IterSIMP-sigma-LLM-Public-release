@@ -168,24 +168,31 @@ ax.errorbar(
 )
 ax.scatter(ratio, y, s=30, c=colors, edgecolors="#222222", linewidths=0.4, zorder=3)
 
+# The annotation columns live outside the data axes: the sparse-bridge
+# whisker reaches the right spine and would otherwise strike through them.
+_ann = ax.get_yaxis_transform()
 for i, dp in enumerate(improvement_pct):
     ax.text(
-        1.39,
+        1.045,
         y[i],
         f"{dp:+.1f}%",
         ha="center",
         va="center",
         fontsize=6.5,
         color="#333333",
+        transform=_ann,
+        clip_on=False,
     )
     ax.text(
-        1.52,
+        1.19,
         y[i],
         f"{llm_pass[i]} / {rule_pass[i]}",
         ha="center",
         va="center",
         fontsize=6.3,
         color="#333333",
+        transform=_ann,
+        clip_on=False,
     )
 
 ax.set_yticks(y)
@@ -200,8 +207,10 @@ ax.set_title(
     fontsize=8.5,
     pad=12,
 )
-ax.text(1.39, -1.0, r"$\Delta C_{\rm rep}$", ha="center", va="bottom", fontsize=6.5)
-ax.text(1.52, -1.0, "Gate pass\nLLM / rule", ha="center", va="bottom", fontsize=6.5)
+ax.text(1.045, -1.0, r"$\Delta C_{\rm rep}$", ha="center", va="bottom",
+        fontsize=6.5, transform=_ann, clip_on=False)
+ax.text(1.19, -1.0, "Gate pass\nLLM / rule", ha="center", va="bottom",
+        fontsize=6.5, transform=_ann, clip_on=False)
 ax.grid(axis="y", alpha=0)
 
 fig.tight_layout(rect=[0, 0, 1, 0.92])
